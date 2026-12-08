@@ -976,6 +976,277 @@ module.exports = [
     },
   },
 
+  // Case studies built from facts already public on the site (project records + news items) -----
+  {
+    slug: 'case-study-psp-samut-sakhon',
+    path: 'guides/psp-specialties-samut-sakhon-526-kwp-solar-ppa-case-study',
+    kind: 'guide',
+    published: '2026-12-08',
+    hero: ph(17, 'banner', 'โรงงาน พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร ที่ติดโซลาร์รูฟท็อป PPA', 'The P.S.P. Specialties plant in Samut Sakhon with a rooftop solar PPA system'),
+    text: {
+      th: {
+        title: 'กรณีศึกษา PSP (บริษัทจดทะเบียนใน SET): โซลาร์รูฟท็อป PPA 526 kWp ลงทุน 0 บาท ที่สมุทรสาคร',
+        description: 'บริษัท พี.เอส.พี.สเปเชียลตี้ส์ จำกัด (มหาชน) บริษัทจดทะเบียนในตลาดหลักทรัพย์ฯ เลือก Power Express ติดตั้งโซลาร์รูฟท็อป 526.08 kWp ที่โรงงานสมุทรสาคร ภายใต้ Private PPA ลงทุน 0 บาท เริ่มเดินระบบปี 2569',
+        intro: 'บริษัท พี.เอส.พี.สเปเชียลตี้ส์ จำกัด (มหาชน) (PSP) บริษัทจดทะเบียนในตลาดหลักทรัพย์แห่งประเทศไทย ผลิตผลิตภัณฑ์น้ำมันเชื้อเพลิง น้ำมันหล่อลื่น และเคมีภัณฑ์ เลือก Power Express เป็นผู้ลงทุนและดูแลระบบโซลาร์รูฟท็อปที่โรงงานจังหวัดสมุทรสาคร ภายใต้รูปแบบ Private PPA โดย PSP ไม่ต้องลงทุน บทความนี้สรุปข้อมูลที่เปิดเผยได้ และสิ่งที่บริษัทมหาชนมักพิจารณาเมื่อเลือกผู้ให้บริการ PPA',
+        sections: [
+          {
+            heading: 'ข้อมูลโครงการโดยสรุป',
+            photo: ph(17, 0, 'แผงโซลาร์บนหลังคาโรงงาน พี.เอส.พี.สเปเชียลตี้ส์ สมุทรสาคร', 'Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon'),
+            body: [],
+            bullets: [
+              'ลูกค้า: บริษัท พี.เอส.พี.สเปเชียลตี้ส์ จำกัด (มหาชน) บริษัทจดทะเบียนใน SET',
+              'ธุรกิจ: ผลิตผลิตภัณฑ์น้ำมันเชื้อเพลิง น้ำมันหล่อลื่น และเคมีภัณฑ์',
+              'สถานที่: จังหวัดสมุทรสาคร',
+              'ขนาดระบบ: 526.08 kWp',
+              'เริ่มเดินระบบเชิงพาณิชย์ (COD): ปี 2569',
+              'อุปกรณ์: แผงโซลาร์มาตรฐาน Tier 1 และอินเวอร์เตอร์ SolarEdge',
+              'รูปแบบ: Private PPA ลูกค้าไม่ต้องลงทุน Power Express เป็นเจ้าของและดูแลระบบ',
+            ],
+          },
+          {
+            heading: 'ทำไมบริษัทมหาชนเลือก PPA แทนการซื้อระบบเอง',
+            body: [
+              'บริษัทจดทะเบียนต้องรายงานการลดการปล่อยก๊าซเรือนกระจกใน One Report และเตรียมรับมาตรการคาร์บอนข้ามพรมแดนของคู่ค้าต่างประเทศ แต่ก็ต้องรักษาเงินทุนไว้สำหรับธุรกิจหลัก Private PPA ช่วยให้ได้ไฟฟ้าพลังงานแสงอาทิตย์โดยไม่ต้องใช้งบลงทุน (CAPEX) และไม่ต้องดูแลระบบเอง',
+              'อ่านเพิ่มเติมเรื่องคาร์บอนที่ [CBAM สำหรับผู้ส่งออกไทย](guides/cbam-thai-exporters-rooftop-solar) และภาพรวมของรูปแบบสัญญาที่ [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)',
+            ],
+          },
+          {
+            heading: 'สิ่งที่เราไม่เผยแพร่',
+            body: ['เราไม่เผยแพร่อัตราค่าไฟตามสัญญาหรือตัวเลขการประหยัดของลูกค้า เพราะเป็นข้อมูลธุรกิจ ผลของแต่ละโรงงานต่างกันตามการใช้ไฟจริง ส่งบิลค่าไฟเพื่อรับรายงานประเมินฟรี'],
+          },
+          {
+            heading: 'ดูโครงการที่เกี่ยวข้อง',
+            body: ['ดูภาพถ่ายจริงที่ [พี.เอส.พี.สเปเชียลตี้ส์](project/17) โครงการอื่นในพื้นที่ที่ [โซลาร์รูฟท็อปสมุทรสาคร](areas/samut-sakhon) และผลงานรวมที่ [ผลงานและผลกระทบ](impact)'],
+          },
+        ],
+        faq: [
+          { q: 'โครงการ PSP ขนาดเท่าไร', a: '526.08 kWp ที่โรงงานจังหวัดสมุทรสาคร' },
+          { q: 'PSP ต้องลงทุนหรือไม่', a: 'ไม่ต้อง โครงการอยู่ภายใต้ Private PPA Power Express เป็นผู้ลงทุน เป็นเจ้าของ และดูแลระบบ' },
+          { q: 'บริษัทมหาชนใช้ PPA ได้หรือไม่', a: 'ได้ PSP เป็นบริษัทจดทะเบียนใน SET ที่เลือกใช้ Private PPA กับ Power Express' },
+        ],
+        cta: cta.th,
+      },
+      en: {
+        title: 'PSP (SET-Listed) Case Study: 526 kWp Rooftop Solar PPA with Zero Investment in Samut Sakhon',
+        description: 'SET-listed P.S.P. Specialties PCL chose Power Express for a 526.08 kWp rooftop solar system at its Samut Sakhon plant under a zero-investment Private PPA, in operation since 2026.',
+        intro: 'P.S.P. Specialties Public Company Limited (PSP), listed on the Stock Exchange of Thailand, makes fuel, lubricant and chemical products. It chose Power Express to fund and run a rooftop solar system at its plant in Samut Sakhon under a Private PPA, with no investment from PSP. This article sets out the facts that can be shared and what listed companies usually weigh when they choose a PPA provider.',
+        sections: [
+          {
+            heading: 'Project facts at a glance',
+            photo: ph(17, 0, 'Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon', 'Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon'),
+            body: [],
+            bullets: [
+              'Client: P.S.P. Specialties Public Company Limited, listed on the SET',
+              'Business: fuel, lubricant and chemical products',
+              'Location: Samut Sakhon Province',
+              'System size: 526.08 kWp',
+              'Commercial operation: 2026',
+              'Equipment: Tier 1 solar panels and SolarEdge inverters',
+              'Model: Private PPA with zero investment from the client; Power Express owns and maintains the system',
+            ],
+          },
+          {
+            heading: 'Why a listed company chose a PPA instead of buying the system',
+            body: [
+              'Listed companies report emission reductions in their One Report and face carbon rules from overseas buyers, but they also want to keep capital for the core business. A Private PPA gives them solar power without capital expenditure and without running the system themselves.',
+              'More on carbon in [CBAM for Thai exporters](guides/cbam-thai-exporters-rooftop-solar), and on the contract model in the [complete private PPA guide](guides/private-ppa-complete-guide).',
+            ],
+          },
+          {
+            heading: 'What we do not publish',
+            body: ['We do not publish the contract tariff or the client’s savings, because they are business information and results differ by real consumption. Send your electricity bill for a free assessment.'],
+          },
+          {
+            heading: 'Related project',
+            body: ['See real photos at [P.S.P. Specialties](project/17), other projects nearby at [rooftop solar in Samut Sakhon](areas/samut-sakhon), and overall figures at [Track record and impact](impact).'],
+          },
+        ],
+        faq: [
+          { q: 'How large is the PSP project?', a: '526.08 kWp at the company’s plant in Samut Sakhon.' },
+          { q: 'Did PSP have to invest?', a: 'No. The project is under a Private PPA. Power Express funds, owns and maintains the system.' },
+          { q: 'Do listed companies use solar PPAs?', a: 'Yes. PSP, listed on the SET, chose a Private PPA with Power Express.' },
+        ],
+        cta: cta.en,
+      },
+    },
+  },
+  {
+    slug: 'case-study-hong-thai-packaging',
+    path: 'guides/hong-thai-packaging-samut-prakan-solar-ppa-phase-2-case-study',
+    kind: 'guide',
+    published: '2026-12-08',
+    hero: ph(5, 'banner', 'โรงงานหงส์ไทยบรรจุภัณฑ์ จังหวัดสมุทรปราการ ที่ติดโซลาร์รูฟท็อป 999.6 kWp', 'The Hong Thai Packaging plant in Samut Prakan with a 999.6 kWp rooftop solar system'),
+    text: {
+      th: {
+        title: 'กรณีศึกษา หงส์ไทยบรรจุภัณฑ์: โซลาร์รูฟท็อป PPA เฟส 1 ขนาด 999.6 kWp และลูกค้ากลับมาขยายเฟส 2',
+        description: 'หงส์ไทยบรรจุภัณฑ์ ผู้ผลิตกล่องกระดาษลูกฟูก จังหวัดสมุทรปราการ ใช้โซลาร์รูฟท็อป PPA กับ Power Express เฟส 1 ขนาด 999.6 kWp (2567) และให้ Power Express ขยายเฟส 2 ในปี 2569',
+        intro: 'บริษัท หงส์ไทยบรรจุภัณฑ์ จำกัด ผู้ผลิตและจำหน่ายกระดาษลูกฟูกและกล่องกระดาษ จังหวัดสมุทรปราการ ติดตั้งโซลาร์รูฟท็อปกับ Power Express ในเฟส 1 ขนาด 999.6 kWp เมื่อปี 2567 หลังจากเห็นผลจริง บริษัทจึงให้ Power Express ขยายระบบเฟส 2 ในปี 2569 เพื่อรองรับไลน์ผลิตที่เพิ่มขึ้น ลูกค้าที่กลับมาขยายโครงการคือหลักฐานที่ดีที่สุดว่าระบบทำงานได้ตามที่ตกลงกัน',
+        sections: [
+          {
+            heading: 'ข้อมูลโครงการโดยสรุป',
+            photo: ph(5, 0, 'แผงโซลาร์บนหลังคาโรงงานหงส์ไทยบรรจุภัณฑ์ สมุทรปราการ', 'Solar panels on the Hong Thai Packaging factory roof in Samut Prakan'),
+            body: [],
+            bullets: [
+              'ลูกค้า: บริษัท หงส์ไทยบรรจุภัณฑ์ จำกัด ผู้ผลิตกระดาษลูกฟูกและกล่องกระดาษ',
+              'สถานที่: จังหวัดสมุทรปราการ',
+              'เฟส 1: 999.6 kWp เดินระบบปี 2567 แผง Tier 1 และอินเวอร์เตอร์ Huawei',
+              'เฟส 2: เริ่มโครงการขยายปี 2569 เพื่อรองรับไลน์ผลิตที่เพิ่มขึ้น',
+              'รูปแบบ: Private PPA ลูกค้าไม่ต้องลงทุน Power Express เป็นเจ้าของและดูแลระบบ',
+            ],
+          },
+          {
+            heading: 'ทำไมโรงงานบรรจุภัณฑ์เหมาะกับโซลาร์รูฟท็อป',
+            photo: ph(5, 1, 'แผงโซลาร์เรียงบนหลังคาโรงงานกล่องกระดาษลูกฟูก', 'Panels laid out on a corrugated box factory roof'),
+            body: ['โรงงานกระดาษลูกฟูกมีหลังคากว้างและเดินเครื่องจักรช่วงกลางวัน ไฟที่ผลิตได้จึงถูกใช้ในโรงงานเกือบทั้งหมด อ่านภาพรวมของอุตสาหกรรมนี้ที่ [โซลาร์รูฟท็อปสำหรับโรงงานพลาสติกและบรรจุภัณฑ์](industries/plastics-packaging)'],
+          },
+          {
+            heading: 'การขยายเฟส 2 ภายใต้ PPA ทำอย่างไร',
+            body: ['เมื่อโรงงานใช้ไฟมากขึ้น ผู้ให้บริการ PPA สามารถติดตั้งระบบเพิ่มบนหลังคาส่วนที่เหลือหรืออาคารใหม่ได้ โดยลูกค้ายังไม่ต้องลงทุนเอง ควรตกลงเงื่อนไขการขยายไว้ในสัญญาตั้งแต่ต้น ดูข้อควรตรวจที่ [เช็กลิสต์สัญญา Solar PPA](guides/solar-ppa-contract-checklist-factories)'],
+          },
+          {
+            heading: 'สิ่งที่เราไม่เผยแพร่',
+            body: ['เราไม่เผยแพร่อัตราค่าไฟตามสัญญาหรือตัวเลขการประหยัดของลูกค้า ขนาดเฟส 2 จะเผยแพร่เมื่อระบบเริ่มเดินเชิงพาณิชย์'],
+          },
+          {
+            heading: 'ดูโครงการที่เกี่ยวข้อง',
+            body: ['ดูภาพถ่ายจริงที่ [หงส์ไทยบรรจุภัณฑ์](project/5) และโครงการอื่นในพื้นที่ที่ [โซลาร์รูฟท็อปสมุทรปราการ](areas/samut-prakan)'],
+          },
+        ],
+        faq: [
+          { q: 'หงส์ไทยบรรจุภัณฑ์ติดโซลาร์ขนาดเท่าไร', a: 'เฟส 1 ขนาด 999.6 kWp เดินระบบปี 2567 และเริ่มขยายเฟส 2 ในปี 2569' },
+          { q: 'ขยายระบบภายใต้ PPA เดิมได้หรือไม่', a: 'ได้ หากมีหลังคาเพิ่มและการใช้ไฟรองรับ ผู้ให้บริการลงทุนในส่วนขยายได้ โดยตกลงเงื่อนไขในสัญญา' },
+          { q: 'ลูกค้าต้องลงทุนหรือไม่', a: 'ไม่ต้อง Power Express เป็นผู้ลงทุน เป็นเจ้าของ และดูแลระบบ' },
+        ],
+        cta: cta.th,
+      },
+      en: {
+        title: 'Hong Thai Packaging Case Study: 999.6 kWp Rooftop Solar PPA, and the Client Came Back for Phase 2',
+        description: 'Corrugated box maker Hong Thai Packaging in Samut Prakan runs a 999.6 kWp rooftop solar PPA with Power Express (Phase 1, 2024) and asked Power Express to build Phase 2 in 2026.',
+        intro: 'Hong Thai Packaging Co., Ltd. makes and sells corrugated board and cartons in Samut Prakan. It installed a 999.6 kWp rooftop solar system with Power Express in Phase 1 in 2024. After seeing the results, it asked Power Express to build Phase 2 in 2026 to support new production lines. A client coming back to expand is the clearest proof that a system performs as agreed.',
+        sections: [
+          {
+            heading: 'Project facts at a glance',
+            photo: ph(5, 0, 'Solar panels on the Hong Thai Packaging factory roof in Samut Prakan', 'Solar panels on the Hong Thai Packaging factory roof in Samut Prakan'),
+            body: [],
+            bullets: [
+              'Client: Hong Thai Packaging Co., Ltd., maker of corrugated board and cartons',
+              'Location: Samut Prakan Province',
+              'Phase 1: 999.6 kWp, in operation since 2024, Tier 1 panels and Huawei inverters',
+              'Phase 2: expansion started in 2026 to support growing production lines',
+              'Model: Private PPA with zero investment from the client; Power Express owns and maintains the system',
+            ],
+          },
+          {
+            heading: 'Why a packaging plant suits rooftop solar',
+            photo: ph(5, 1, 'Panels laid out on a corrugated box factory roof', 'Panels laid out on a corrugated box factory roof'),
+            body: ['Corrugated box plants have wide roofs and run machines in daytime, so nearly all the solar power is used on site. For the wider picture see [Rooftop solar for plastics and packaging plants](industries/plastics-packaging).'],
+          },
+          {
+            heading: 'How a Phase 2 expansion works under a PPA',
+            body: ['When a plant uses more power, the PPA provider can add panels on the remaining roof or on new buildings, still with no investment from the client. Agree the expansion terms in the contract from the start. See the [Solar PPA contract checklist](guides/solar-ppa-contract-checklist-factories).'],
+          },
+          {
+            heading: 'What we do not publish',
+            body: ['We do not publish the contract tariff or the client’s savings. The Phase 2 size will be published once it reaches commercial operation.'],
+          },
+          {
+            heading: 'Related project',
+            body: ['See real photos at [Hong Thai Packaging](project/5) and other projects nearby at [rooftop solar in Samut Prakan](areas/samut-prakan).'],
+          },
+        ],
+        faq: [
+          { q: 'How large is the Hong Thai Packaging system?', a: 'Phase 1 is 999.6 kWp, in operation since 2024. Phase 2 started in 2026.' },
+          { q: 'Can a system be expanded under an existing PPA?', a: 'Yes, if there is roof space and enough daytime use. The provider funds the expansion under terms agreed in the contract.' },
+          { q: 'Did the client have to invest?', a: 'No. Power Express funds, owns and maintains the system.' },
+        ],
+        cta: cta.en,
+      },
+    },
+  },
+  {
+    slug: 'case-study-nakhonchaiair',
+    path: 'guides/nakhonchaiair-bangkok-200-kwp-rooftop-solar-case-study',
+    kind: 'guide',
+    published: '2026-12-08',
+    hero: ph(15, 'banner', 'อาคารของนครชัยแอร์ กรุงเทพฯ ที่ติดโซลาร์รูฟท็อป 200.66 kWp', 'A Nakhonchaiair building in Bangkok with a 200.66 kWp rooftop solar system'),
+    text: {
+      th: {
+        title: 'กรณีศึกษา นครชัยแอร์: โซลาร์รูฟท็อป 200.66 kWp สำหรับธุรกิจขนส่งผู้โดยสาร กรุงเทพฯ',
+        description: 'Power Express ส่งมอบระบบโซลาร์รูฟท็อป 200.66 kWp ให้ บริษัท นครชัยแอร์ จำกัด ผู้ให้บริการรถโดยสารระหว่างจังหวัด ที่กรุงเทพฯ ปี 2569 แผง Tier 1 และอินเวอร์เตอร์ Huawei',
+        intro: 'บริษัท นครชัยแอร์ จำกัด ผู้ให้บริการรถโดยสารประจำทางระหว่างกรุงเทพฯ กับต่างจังหวัด ติดตั้งโซลาร์รูฟท็อปขนาด 200.66 kWp กับ Power Express ที่กรุงเทพฯ ในปี 2569 เพื่อลดค่าไฟของอาคารและลดการปล่อยก๊าซเรือนกระจก ตัวอย่างนี้แสดงว่าโซลาร์รูฟท็อปไม่ได้เหมาะเฉพาะโรงงาน แต่รวมถึงอาคารบริการ อู่ และศูนย์ซ่อมบำรุงที่ใช้ไฟกลางวัน',
+        sections: [
+          {
+            heading: 'ข้อมูลโครงการโดยสรุป',
+            photo: ph(15, 0, 'แผงโซลาร์บนหลังคาอาคารนครชัยแอร์ กรุงเทพฯ', 'Solar panels on a Nakhonchaiair building roof in Bangkok'),
+            body: [],
+            bullets: [
+              'ลูกค้า: บริษัท นครชัยแอร์ จำกัด ผู้ให้บริการรถโดยสารระหว่างจังหวัด',
+              'สถานที่: กรุงเทพมหานคร',
+              'ขนาดระบบ: 200.66 kWp',
+              'ส่งมอบ: ปี 2569',
+              'อุปกรณ์: แผงโซลาร์มาตรฐาน Tier 1 และอินเวอร์เตอร์อัจฉริยะ Huawei',
+            ],
+          },
+          {
+            heading: 'โซลาร์รูฟท็อปสำหรับธุรกิจขนส่งและอาคารบริการ',
+            photo: ph(15, 1, 'แผงโซลาร์เรียงบนหลังคาอาคารของบริษัทขนส่งผู้โดยสาร', 'Panels laid out on a passenger transport company building'),
+            body: ['อาคารสำนักงาน อู่ซ่อม และศูนย์บริการของบริษัทขนส่งใช้ไฟฟ้าในช่วงกลางวันสำหรับระบบปรับอากาศ ไฟส่องสว่าง และเครื่องมือซ่อมบำรุง จึงใช้ไฟจากแผงได้โดยตรง ดูภาพรวมของอาคารประเภทนี้ที่ [โซลาร์รูฟท็อปสำหรับคลังสินค้าและโลจิสติกส์](industries/warehouses-logistics)'],
+          },
+          {
+            heading: 'สิ่งที่เราไม่เผยแพร่',
+            body: ['เราไม่เผยแพร่ราคาหรือตัวเลขการประหยัดของลูกค้า ส่งบิลค่าไฟเพื่อรับรายงานประเมินฟรีสำหรับอาคารของคุณ'],
+          },
+          {
+            heading: 'ดูโครงการที่เกี่ยวข้อง',
+            body: ['ดูภาพถ่ายจริงที่ [นครชัยแอร์](project/15) และผลงานรวมที่ [ผลงานและผลกระทบ](impact)'],
+          },
+        ],
+        faq: [
+          { q: 'โครงการนครชัยแอร์ขนาดเท่าไร', a: '200.66 kWp ที่กรุงเทพฯ ส่งมอบปี 2569' },
+          { q: 'อาคารที่ไม่ใช่โรงงานติดโซลาร์รูฟท็อปได้หรือไม่', a: 'ได้ อาคารที่ใช้ไฟกลางวันมาก เช่น สำนักงาน อู่ คลังสินค้า และศูนย์บริการ เหมาะกับโซลาร์รูฟท็อป' },
+        ],
+        cta: cta.th,
+      },
+      en: {
+        title: 'Nakhonchaiair Case Study: 200.66 kWp Rooftop Solar for a Passenger Transport Company in Bangkok',
+        description: 'Power Express delivered a 200.66 kWp rooftop solar system for Nakhonchaiair Co., Ltd., the inter-provincial bus operator, in Bangkok in 2026, with Tier 1 panels and Huawei inverters.',
+        intro: 'Nakhonchaiair Co., Ltd. runs inter-provincial bus services between Bangkok and other provinces. In 2026 it installed a 200.66 kWp rooftop solar system with Power Express in Bangkok to cut building power costs and emissions. It shows that rooftop solar is not only for factories: service buildings, depots and maintenance centres that use power in daytime benefit too.',
+        sections: [
+          {
+            heading: 'Project facts at a glance',
+            photo: ph(15, 0, 'Solar panels on a Nakhonchaiair building roof in Bangkok', 'Solar panels on a Nakhonchaiair building roof in Bangkok'),
+            body: [],
+            bullets: [
+              'Client: Nakhonchaiair Co., Ltd., inter-provincial passenger bus operator',
+              'Location: Bangkok',
+              'System size: 200.66 kWp',
+              'Delivered: 2026',
+              'Equipment: Tier 1 solar panels and Huawei intelligent inverters',
+            ],
+          },
+          {
+            heading: 'Rooftop solar for transport and service buildings',
+            photo: ph(15, 1, 'Panels laid out on a passenger transport company building', 'Panels laid out on a passenger transport company building'),
+            body: ['Offices, depots and service centres of transport companies use power in daytime for air conditioning, lighting and maintenance tools, so they use solar power directly. For similar buildings see [Rooftop solar for warehouses and logistics](industries/warehouses-logistics).'],
+          },
+          {
+            heading: 'What we do not publish',
+            body: ['We do not publish prices or the client’s savings. Send your electricity bill for a free assessment of your building.'],
+          },
+          {
+            heading: 'Related project',
+            body: ['See real photos at [Nakhonchaiair](project/15) and overall figures at [Track record and impact](impact).'],
+          },
+        ],
+        faq: [
+          { q: 'How large is the Nakhonchaiair project?', a: '200.66 kWp in Bangkok, delivered in 2026.' },
+          { q: 'Can non-factory buildings use rooftop solar?', a: 'Yes. Buildings with high daytime use, such as offices, depots, warehouses and service centres, suit rooftop solar.' },
+        ],
+        cta: cta.en,
+      },
+    },
+  },
+
   // SIFCO case study (client named with written permission under the contract) -----------------
   {
     slug: 'case-study-sifco-ranong',

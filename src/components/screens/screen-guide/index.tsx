@@ -27,6 +27,8 @@ const KIND_LABEL = {
   industry: { th: 'อุตสาหกรรม', en: 'Industry' },
   area: { th: 'พื้นที่ให้บริการ', en: 'Area' },
 };
+const PRESS_LABEL = { th: 'ข่าวประชาสัมพันธ์', en: 'Press release' };
+const CASE_LABEL = { th: 'กรณีศึกษา', en: 'Case study' };
 
 const T = {
   th: {
@@ -277,7 +279,11 @@ const ScreenGuide = () => {
               </Link>
             </nav>
             <span className="self-start px-3 py-1 rounded-full bg-cta-primary text-white text-xs font-medium">
-              {KIND_LABEL[guide.kind][locale]}
+              {(guide.path.startsWith('press/')
+                ? PRESS_LABEL
+                : guide.slug.startsWith('case-study')
+                  ? CASE_LABEL
+                  : KIND_LABEL[guide.kind])[locale]}
             </span>
             <h1 className="text-3xl lg:text-5xl font-medium leading-tight">
               {t.title}
