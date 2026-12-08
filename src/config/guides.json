@@ -6079,6 +6079,136 @@
     }
   },
   {
+    "slug": "press-release-sifco-ranong",
+    "path": "press/sifco-ranong-1-25-mwp-solar-ppa-press-release",
+    "kind": "guide",
+    "published": "2026-12-08",
+    "hero": {
+      "project": 19,
+      "index": "banner",
+      "alt": {
+        "th": "โรงงานอาหารทะเลแช่แข็ง SIFCO จังหวัดระนอง ที่ติดโซลาร์รูฟท็อป PPA ขนาด 1.25 MWp",
+        "en": "The SIFCO frozen seafood plant in Ranong with a 1.25 MWp rooftop solar PPA system"
+      }
+    },
+    "text": {
+      "th": {
+        "title": "ข่าวประชาสัมพันธ์: Power Express ส่งมอบโซลาร์รูฟท็อป PPA 1.25 MWp ให้ SIFCO จังหวัดระนอง โครงการเดี่ยวที่ใหญ่ที่สุดของบริษัท",
+        "description": "กรุงเทพฯ 8 ธันวาคม 2569 บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด ส่งมอบระบบโซลาร์รูฟท็อป 1.25 MWp ให้ บริษัท สยามชัยอาหารสากล จำกัด (SIFCO) จังหวัดระนอง ภายใต้สัญญา Solar PPA ลูกค้าไม่ต้องลงทุน",
+        "intro": "กรุงเทพฯ 8 ธันวาคม 2569 บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด (Power Express) ส่งมอบระบบโซลาร์รูฟท็อปขนาดประมาณ 1.25 MWp (1,253.94 kW) ให้ บริษัท สยามชัยอาหารสากล จำกัด (SIFCO) ผู้ผลิตและส่งออกอาหารทะเลแช่แข็ง จังหวัดระนอง ระบบเริ่มเดินเชิงพาณิชย์ (COD) เมื่อวันที่ 8 กันยายน 2569 และเป็นโครงการเดี่ยวที่ใหญ่ที่สุดของบริษัทจนถึงปัจจุบัน",
+        "sections": [
+          {
+            "heading": "ลูกค้าไม่ต้องลงทุน จ่ายเฉพาะไฟที่ผลิตได้",
+            "photo": {
+              "project": 19,
+              "index": 0,
+              "alt": {
+                "th": "ระบบโซลาร์รูฟท็อปบนหลังคาโรงงานอาหารทะเลแช่แข็ง SIFCO จังหวัดระนอง มองจากด้านบน",
+                "en": "A rooftop solar system on the SIFCO frozen seafood plant in Ranong, seen from above"
+              }
+            },
+            "body": [
+              "โครงการนี้ใช้รูปแบบ Solar PPA (สัญญาซื้อขายไฟฟ้า) Power Express เป็นผู้ลงทุน เป็นเจ้าของ เดินระบบ และบำรุงรักษาระบบตลอดอายุสัญญา SIFCO ไม่ต้องลงทุนก้อนแรก และจ่ายเฉพาะค่าไฟฟ้าที่ระบบผลิตได้จริงในอัตราตามสัญญา",
+              "ระบบใช้แผงโซลาร์ประสิทธิภาพสูงมาตรฐาน Tier 1 และอินเวอร์เตอร์อัจฉริยะ SolarEdge ไฟที่ผลิตได้ป้อนให้โรงงานห้องเย็นซึ่งเดินระบบทำความเย็นตลอด 24 ชั่วโมงโดยตรง"
+            ]
+          },
+          {
+            "heading": "คำกล่าวของประธานเจ้าหน้าที่บริหาร",
+            "body": [
+              "\"โรงงานต้องการลดค่าไฟและลดการปล่อยคาร์บอน แต่ไม่อยากนำเงินทุนไปจมกับอุปกรณ์ที่ไม่ใช่ธุรกิจหลัก ด้วยรูปแบบ PPA เราเป็นผู้รับภาระการลงทุนและความเสี่ยงด้านประสิทธิภาพของระบบ โรงงานห้องเย็นอย่าง SIFCO ใช้ไฟมากในช่วงกลางวัน ซึ่งเป็นช่วงที่โซลาร์รูฟท็อปผลิตไฟได้มากที่สุด\" คุณภานุวัจน์ ทองร่มโพธิ์ ประธานเจ้าหน้าที่บริหาร Power Express กล่าว"
+            ]
+          },
+          {
+            "heading": "ผลงานของ Power Express",
+            "body": [
+              "ณ วันที่ 7 ธันวาคม 2569 Power Express ดำเนินโครงการโซลาร์รูฟท็อป 23 โครงการ กำลังติดตั้งรวมประมาณ 8.8 เมกะวัตต์ ผลิตไฟฟ้าสะอาดสะสมแล้วประมาณ 16.5 ล้านหน่วย (kWh) ตัวเลขล่าสุดดูได้ที่ [ผลงานและผลกระทบ](impact)",
+              "อ่านข้อมูลโครงการโดยละเอียดได้ที่ [กรณีศึกษา SIFCO ระนอง](guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study) และดูภาพถ่ายจริงที่ [สยามชัยอาหารสากล](project/19)"
+            ]
+          },
+          {
+            "heading": "เกี่ยวกับ Power Express",
+            "body": [
+              "บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด (ทะเบียนนิติบุคคล 0835551004531 ทุนจดทะเบียน 40 ล้านบาท) ประสบการณ์กว่า 17 ปี ให้บริการโซลาร์รูฟท็อปแบบ PPA สำหรับโรงงานและธุรกิจในประเทศไทย ลงทุน 0 บาท จ่ายเฉพาะไฟที่ผลิตได้ สำนักงาน 444 อาคารเอ็มบีเค ทาวเวอร์ กรุงเทพฯ",
+              "ติดต่อสื่อมวลชน: คุณภานุวัจน์ ทองร่มโพธิ์ โทร 082-096-6595 อีเมล admin@powerexpress1980.com ขอภาพถ่ายความละเอียดสูงได้ ดูข้อมูลบริษัทเพิ่มเติมที่ [สำหรับสื่อมวลชน](press)"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "โครงการ SIFCO ขนาดเท่าไร",
+            "a": "ประมาณ 1.25 MWp (1,253.94 kW) เป็นโครงการเดี่ยวที่ใหญ่ที่สุดของ Power Express จนถึงปัจจุบัน"
+          },
+          {
+            "q": "SIFCO ต้องลงทุนหรือไม่",
+            "a": "ไม่ต้อง โครงการอยู่ภายใต้สัญญา Solar PPA Power Express เป็นผู้ลงทุน เป็นเจ้าของ เดินระบบ และบำรุงรักษา"
+          },
+          {
+            "q": "สื่อมวลชนติดต่อขอข้อมูลหรือสัมภาษณ์ได้อย่างไร",
+            "a": "ส่งอีเมลมาที่ admin@powerexpress1980.com หรือโทร 082-096-6595"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Press Release: Power Express Completes 1.25 MWp Rooftop Solar PPA for SIFCO in Ranong, Its Largest Single-Site Project",
+        "description": "Bangkok, 8 December 2026. Powerexpress1980 Co., Ltd. has completed a 1.25 MWp rooftop solar system for Siamchai International Food (SIFCO) in Ranong under a Solar PPA with no upfront investment from the client.",
+        "intro": "Bangkok, 8 December 2026. Power Express (Powerexpress1980 Co., Ltd.) has completed a rooftop solar system of about 1.25 MWp (1,253.94 kW) for Siamchai International Food Co., Ltd. (SIFCO), a frozen seafood producer and exporter in Ranong. The system reached commercial operation on 8 September 2026 and is the company’s largest single-site project to date.",
+        "sections": [
+          {
+            "heading": "No upfront investment: the client pays only for the power produced",
+            "photo": {
+              "project": 19,
+              "index": 0,
+              "alt": {
+                "th": "A rooftop solar system on the SIFCO frozen seafood plant in Ranong, seen from above",
+                "en": "A rooftop solar system on the SIFCO frozen seafood plant in Ranong, seen from above"
+              }
+            },
+            "body": [
+              "The project uses a Solar PPA (Power Purchase Agreement). Power Express invested in the system and owns, operates and maintains it for the contract term. SIFCO paid nothing upfront and pays only for the electricity the system produces, at the contract rate.",
+              "The system uses high-efficiency Tier 1 solar panels and SolarEdge intelligent inverters. Its power goes straight to the cold-storage plant, which runs refrigeration around the clock."
+            ]
+          },
+          {
+            "heading": "CEO statement",
+            "body": [
+              "\"Factories want lower power costs and lower emissions, but they don’t want to tie up capital in equipment outside their core business,\" said Panuwat Thongrompo, CEO of Power Express. \"With a PPA we carry the investment and the performance risk. A cold-storage plant like SIFCO uses most of its power in the daytime, exactly when rooftop solar produces the most.\""
+            ]
+          },
+          {
+            "heading": "Power Express track record",
+            "body": [
+              "As of 7 December 2026, Power Express operates 23 rooftop solar projects totalling about 8.8 MW, which have produced about 16.5 million kWh of clean electricity. Latest figures: [Track record and impact](impact).",
+              "Full project details are in the [SIFCO Ranong case study](guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study), with real photos at [Siamchai International Food](project/19)."
+            ]
+          },
+          {
+            "heading": "About Power Express",
+            "body": [
+              "Powerexpress1980 Co., Ltd. (registration no. 0835551004531, registered capital THB 40 million) has more than 17 years of experience and provides rooftop solar PPA for factories and businesses in Thailand: zero investment, pay only for the power produced. Office: 444 MBK Tower, Bangkok.",
+              "Media contact: Panuwat Thongrompo, CEO, 082-096-6595, admin@powerexpress1980.com. High-resolution photos are available on request. More company facts: [press page](press)."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "How large is the SIFCO project?",
+            "a": "About 1.25 MWp (1,253.94 kW), the largest single-site project Power Express has delivered to date."
+          },
+          {
+            "q": "Did SIFCO have to invest?",
+            "a": "No. The project is under a Solar PPA. Power Express funds, owns, operates and maintains the system."
+          },
+          {
+            "q": "How can journalists request information or an interview?",
+            "a": "Email admin@powerexpress1980.com or call 082-096-6595."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
     "slug": "case-study-sifco-ranong",
     "path": "guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study",
     "kind": "guide",
@@ -6146,7 +6276,7 @@
           {
             "heading": "ดูโครงการและข่าวที่เกี่ยวข้อง",
             "body": [
-              "ดูรายละเอียดและภาพถ่ายจริงของโครงการที่ [สยามชัยอาหารสากล](project/19) และอ่านข่าวการส่งมอบที่หน้า [ข่าวและกิจกรรม](activity) หรือดูข้อมูลบริษัทที่ [สำหรับสื่อมวลชน](press)"
+              "ดูรายละเอียดและภาพถ่ายจริงของโครงการที่ [สยามชัยอาหารสากล](project/19) และอ่านข่าวการส่งมอบที่หน้า [ข่าวและกิจกรรม](activity) และ [ข่าวประชาสัมพันธ์](press/sifco-ranong-1-25-mwp-solar-ppa-press-release) หรือดูข้อมูลบริษัทที่ [สำหรับสื่อมวลชน](press)"
             ]
           }
         ],
@@ -6224,7 +6354,7 @@
           {
             "heading": "Related project and news",
             "body": [
-              "See the project record and real photos at [Siamchai International Food](project/19), the delivery announcement under [News and activities](activity), and company details on the [press page](press)."
+              "See the project record and real photos at [Siamchai International Food](project/19), the delivery announcement under [News and activities](activity), the [press release](press/sifco-ranong-1-25-mwp-solar-ppa-press-release), and company details on the [press page](press)."
             ]
           }
         ],
@@ -6367,6 +6497,13 @@
             ]
           },
           {
+            "heading": "ข่าวประชาสัมพันธ์",
+            "body": [],
+            "bullets": [
+              "8 ธันวาคม 2569: [Power Express ส่งมอบโซลาร์รูฟท็อป PPA 1.25 MWp ให้ SIFCO จังหวัดระนอง](press/sifco-ranong-1-25-mwp-solar-ppa-press-release)"
+            ]
+          },
+          {
             "heading": "ติดต่อสื่อ",
             "body": [
               "อีเมล admin@powerexpress1980.com โทร 082-096-6595 ที่อยู่ 444 อาคารเอ็มบีเค ทาวเวอร์ ชั้น 11 ถนนพญาไท เขตปทุมวัน กรุงเทพฯ 10330"
@@ -6419,6 +6556,13 @@
             "heading": "Registered and operating address",
             "body": [
               "Our operating office, where we meet customers, is at MBK Tower as shown on the contact page. The registered address of the legal entity is as recorded with the Department of Business Development (DBD) and may differ from the operating office. For a company certificate, please contact us."
+            ]
+          },
+          {
+            "heading": "Press releases",
+            "body": [],
+            "bullets": [
+              "8 December 2026: [Power Express completes 1.25 MWp rooftop solar PPA for SIFCO in Ranong](press/sifco-ranong-1-25-mwp-solar-ppa-press-release)"
             ]
           },
           {
