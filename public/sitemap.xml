@@ -71,16 +71,6 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/solar-rooftop-factory"/>
   </url>
   <url>
-    <loc>https://powerexpress1980.com/th/faq</loc>
-    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/faq"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/faq"/>
-  </url>
-  <url>
-    <loc>https://powerexpress1980.com/en/faq</loc>
-    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/faq"/>
-    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/faq"/>
-  </url>
-  <url>
     <loc>https://powerexpress1980.com/th/government</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/government"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/government"/>
@@ -99,6 +89,16 @@
     <loc>https://powerexpress1980.com/en/cooling-as-a-service</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/cooling-as-a-service"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/cooling-as-a-service"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/th/faq</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/faq"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/faq</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/faq"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/faq"/>
   </url>
   <url>
     <loc>https://powerexpress1980.com/th/privacy</loc>
@@ -1039,6 +1039,60 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/press"/>
   </url>
   <url>
+    <loc>https://powerexpress1980.com/th/guides/how-to-choose-a-solar-ppa-provider-in-thailand</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/how-to-choose-a-solar-ppa-provider-in-thailand"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/how-to-choose-a-solar-ppa-provider-in-thailand"/>
+    <image:image>
+      <image:loc>https://yttnuerixoafmhpdghdm.supabase.co/storage/v1/object/public/pex/project/005/banner.jpg</image:loc>
+      <image:title>โรงงานบรรจุภัณฑ์ที่สมุทรปราการซึ่งติดโซลาร์รูฟท็อป PPA ขนาด 999.6 kWp</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/guides/how-to-choose-a-solar-ppa-provider-in-thailand</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/how-to-choose-a-solar-ppa-provider-in-thailand"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/how-to-choose-a-solar-ppa-provider-in-thailand"/>
+    <image:image>
+      <image:loc>https://yttnuerixoafmhpdghdm.supabase.co/storage/v1/object/public/pex/project/005/banner.jpg</image:loc>
+      <image:title>A packaging factory in Samut Prakan with a 999.6 kWp rooftop solar PPA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/th/guides/how-solar-ppa-electricity-rate-is-set-thailand</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/how-solar-ppa-electricity-rate-is-set-thailand"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/how-solar-ppa-electricity-rate-is-set-thailand"/>
+    <image:image>
+      <image:loc>https://yttnuerixoafmhpdghdm.supabase.co/storage/v1/object/public/pex/cms/project/1791554560738-figrq3.jpg</image:loc>
+      <image:title>โรงงานที่สมุทรสาครซึ่งซื้อไฟจากระบบโซลาร์รูฟท็อปตามสัญญา PPA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/guides/how-solar-ppa-electricity-rate-is-set-thailand</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/how-solar-ppa-electricity-rate-is-set-thailand"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/how-solar-ppa-electricity-rate-is-set-thailand"/>
+    <image:image>
+      <image:loc>https://yttnuerixoafmhpdghdm.supabase.co/storage/v1/object/public/pex/cms/project/1791554560738-figrq3.jpg</image:loc>
+      <image:title>A Samut Sakhon factory buying rooftop solar power under a PPA</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/th/guides/rooftop-solar-output-degradation-monitoring-performance</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/rooftop-solar-output-degradation-monitoring-performance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/rooftop-solar-output-degradation-monitoring-performance"/>
+    <image:image>
+      <image:loc>https://yttnuerixoafmhpdghdm.supabase.co/storage/v1/object/public/pex/cms/project/1792384047173-hvrynw.jpg</image:loc>
+      <image:title>โรงงานห้องเย็นที่ระนองซึ่งติดโซลาร์รูฟท็อปขนาด 1.25 MWp</image:title>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/guides/rooftop-solar-output-degradation-monitoring-performance</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/rooftop-solar-output-degradation-monitoring-performance"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/rooftop-solar-output-degradation-monitoring-performance"/>
+    <image:image>
+      <image:loc>https://yttnuerixoafmhpdghdm.supabase.co/storage/v1/object/public/pex/cms/project/1792384047173-hvrynw.jpg</image:loc>
+      <image:title>A cold-storage plant in Ranong with a 1.25 MWp rooftop solar system</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://powerexpress1980.com/th/guides/private-ppa-complete-guide</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/guides/private-ppa-complete-guide"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/guides/private-ppa-complete-guide"/>
@@ -1247,6 +1301,36 @@
     <loc>https://powerexpress1980.com/en/areas/ratchaburi</loc>
     <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/ratchaburi"/>
     <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/ratchaburi"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/th/areas/bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/bangkok"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/bangkok"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/areas/bangkok</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/bangkok"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/bangkok"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/th/areas/nakhon-pathom</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/nakhon-pathom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/nakhon-pathom"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/areas/nakhon-pathom</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/nakhon-pathom"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/nakhon-pathom"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/th/areas/ranong</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/ranong"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/ranong"/>
+  </url>
+  <url>
+    <loc>https://powerexpress1980.com/en/areas/ranong</loc>
+    <xhtml:link rel="alternate" hreflang="th" href="https://powerexpress1980.com/th/areas/ranong"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://powerexpress1980.com/en/areas/ranong"/>
   </url>
   <url>
     <loc>https://powerexpress1980.com/th/areas/amata</loc>

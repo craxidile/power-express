@@ -13,6 +13,7 @@ module.exports = [
   ...require('./articles5'),
   ...require('./articles6'),
   ...require('./articles7'),
+  ...require('./articles8'),
   {
     slug: 'guide-private-ppa',
     path: 'guides/private-ppa-complete-guide',
