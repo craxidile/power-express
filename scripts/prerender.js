@@ -137,6 +137,23 @@ const plain = (v) =>
     .replace(/\s+/g, ' ')
     .trim();
 
+// Provinces where Power Express has projects: [match in location text, Thai name, English name].
+const PROVINCES = [
+  ['Samut Sakhon', 'สมุทรสาคร', 'Samut Sakhon'],
+  ['Samut Prakan', 'สมุทรปราการ', 'Samut Prakan'],
+  ['Nakhon Pathom', 'นครปฐม', 'Nakhon Pathom'],
+  ['Nakhon Ratchasima', 'นครราชสีมา', 'Nakhon Ratchasima'],
+  ['Ratchaburi', 'ราชบุรี', 'Ratchaburi'],
+  ['Rayong', 'ระยอง', 'Rayong'],
+  ['Ranong', 'ระนอง', 'Ranong'],
+  ['Bangkok', 'กรุงเทพมหานคร', 'Bangkok'],
+];
+const provinceOf = (p, l) => {
+  const text = `${(p.location && (p.location.en || '')) || ''} ${(p.location && (p.location.th || '')) || ''}`;
+  const hit = PROVINCES.find(([en, th]) => text.includes(en) || text.includes(th));
+  return hit ? (l === 'th' ? hit[1] : hit[2]) : '';
+};
+
 const clip = (v, max = 160) => {
   const t = plain(v);
   return t.length > max ? `${t.slice(0, max - 1)}…` : t;
@@ -658,9 +675,38 @@ const writePage = (rel, html) => {
     }
 
     for (const pr of projects) {
-      const title = plain(loc(pr.title, l));
-      const desc = clip(loc(pr.excerpt, l) || loc(pr.details, l));
+      const name = plain(loc(pr.title, l));
+      const prov = provinceOf(pr, l);
+      const kw = Number(pr.capacity || 0);
+      const kwText = kw ? String(Math.round(kw * 100) / 100) : '';
+      // Descriptive title and description built from the project's own facts.
+      const title = kwText
+        ? l === 'th'
+          ? `${name}: โซลาร์รูฟท็อป ${kwText} kW${prov ? ` ${prov}` : ''}`
+          : `${name}: ${kwText} kW Rooftop Solar${prov ? ` in ${prov}` : ''}`
+        : name;
+      const lead = kwText
+        ? l === 'th'
+          ? `โครงการโซลาร์ ${kwText} kW ของ ${name}${prov ? ` ที่${prov}` : ''} แล้วเสร็จปี ${pr.completion}. `
+          : `${kwText} kW rooftop solar for ${name}${prov ? ` in ${prov}` : ''}, completed ${pr.completion}. `
+        : '';
+      const desc = clip(lead + (loc(pr.excerpt, l) || loc(pr.details, l)));
       const photos = (pr.photos || []).slice(0, 6);
+      const sameProv = projects.filter((x) => x.id !== pr.id && prov && provinceOf(x, l) === prov).slice(0, 5);
+      const glance =
+        kwText
+          ? `<h2>${l === 'th' ? 'ภาพรวมโครงการ' : 'Project at a glance'}</h2><p>${esc(
+              l === 'th'
+                ? `ระบบโซลาร์ขนาด ${kwText} kW ของ ${name}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${pr.completion} เป็นหนึ่งใน ${projects.length} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ ผลงานทั้งหมดรวมประมาณ ${Math.round(projects.reduce((n, x) => n + Number(x.capacity || 0), 0)).toLocaleString('en-US')} kW`
+                : `This ${kwText} kW system for ${name}${prov ? ` in ${prov}` : ''} was completed in ${pr.completion}. It is one of ${projects.length} projects that Power Express designed, installed and maintains, about ${Math.round(projects.reduce((n, x) => n + Number(x.capacity || 0), 0)).toLocaleString('en-US')} kW in total.`
+            )}</p>`
+          : '';
+      const more =
+        `<h2>${l === 'th' ? 'อ่านเพิ่มเติม' : 'Related reading'}</h2><ul>` +
+        `<li><a href="${url(l, 'guides/private-ppa-complete-guide')}">${l === 'th' ? 'Private PPA คืออะไร: คู่มือฉบับสมบูรณ์สำหรับโรงงานไทย' : 'Private PPA explained: a complete guide for Thai factories'}</a></li>` +
+        `<li><a href="${url(l, 'faq')}">${l === 'th' ? 'คำถามที่พบบ่อยเกี่ยวกับโซลาร์รูฟท็อป PPA' : 'Rooftop solar PPA: frequently asked questions'}</a></li>` +
+        sameProv.map((x) => `<li><a href="${url(l, `project/${x.id}`)}">${esc(plain(loc(x.title, l)))} (${esc(x.capacity)} kW)</a></li>`).join('') +
+        `</ul>`;
       pages.push({
         l,
         p: `project/${pr.id}`,
@@ -687,8 +733,9 @@ const writePage = (rel, html) => {
           },
         ],
         bodyHtml:
-          `<h1>${esc(title)}</h1>${projectFacts(pr, l)}<p>${esc(plain(loc(pr.details, l) || loc(pr.excerpt, l)))}</p>` +
+          `<h1>${esc(title)}</h1>${projectFacts(pr, l)}${glance}<p>${esc(plain(loc(pr.details, l) || loc(pr.excerpt, l)))}</p>` +
           photos.map((src) => `<img src="${esc(src)}" alt="${esc(title)}" width="520" loading="lazy"/>`).join('') +
+          more +
           `<p><a href="${url(l, 'free-assessment')}">${esc(t.assessment)}</a></p>`,
       });
     }
