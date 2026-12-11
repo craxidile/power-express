@@ -156,7 +156,24 @@ const provinceOf = (p, l) => {
 
 const clip = (v, max = 160) => {
   const t = plain(v);
-  return t.length > max ? `${t.slice(0, max - 1)}…` : t;
+  if (t.length <= max) return t;
+  const cut = t.slice(0, max - 1);
+  // prefer ending on a full sentence, then on a word boundary, so snippets do not stop mid-word
+  const sentence = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('。'));
+  if (sentence > max * 0.55) return cut.slice(0, sentence + 1);
+  const space = cut.lastIndexOf(' ');
+  return `${(space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:\-–]+$/, '')}…`;
+};
+
+// <title> target: about 60 characters including the brand suffix
+const TITLE_MAX = 62;
+const seoTitle = (title) => {
+  const full = `${title} | ${siteName}`;
+  if (full.length <= TITLE_MAX) return full;
+  if (title.length <= TITLE_MAX) return title;
+  const cut = title.slice(0, TITLE_MAX - 1);
+  const space = cut.lastIndexOf(' ');
+  return `${(space > TITLE_MAX * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:\-–]+$/, '')}…`;
 };
 
 const get = async (fn) => {
@@ -445,8 +462,9 @@ let bootHome = {};
 const bootScript = (isHome) =>
   `<script>window.__PE_API__=${JSON.stringify(isHome ? { ...bootShared, ...bootHome } : bootShared).replace(/</g, '\\u003c')}</script>`;
 const renderPage = (template, page, org, website, service, isHome) => {
-  const { l, p, title, description, image, bodyHtml, extraLd, ogType, runtimeLd } = page;
-  const fullTitle = title === null ? `${seoText.front[l].title} | ${siteName}` : `${title} | ${siteName}`;
+  const { l, p, title, image, bodyHtml, extraLd, ogType, runtimeLd } = page;
+  const description = clip(page.description);
+  const fullTitle = title === null ? `${seoText.front[l].title} | ${siteName}` : seoTitle(title);
   const canonical = url(l, p);
   const head = [
     `<title>${esc(fullTitle)}</title>`,
