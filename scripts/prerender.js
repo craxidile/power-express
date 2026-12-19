@@ -316,7 +316,8 @@ const extraList = (items, l, ordered = false) => {
 };
 const aboutExtra = (l) => {
   const x = pageExtra.about[l];
-  return `<section><h2>${esc(x.howTitle)}</h2>${extraList(x.howSteps, l, true)}</section><section><h2>${esc(x.verifyTitle)}</h2>${extraList(x.verify, l)}</section><section><h2>${esc(x.whereTitle)}</h2>${extraList(x.where, l)}</section>`;
+  const g = pageExtra.glance[l];
+  return `<section><h2>${esc(g.title)}</h2><p>${esc(g.text)}</p><p><a href="${url(l, g.link[1])}">${esc(g.link[0])}</a></p></section><section><h2>${esc(x.howTitle)}</h2>${extraList(x.howSteps, l, true)}</section><section><h2>${esc(x.verifyTitle)}</h2>${extraList(x.verify, l)}</section><section><h2>${esc(x.whereTitle)}</h2>${extraList(x.where, l)}</section>`;
 };
 const assessmentExtra = (l) => {
   const x = pageExtra.assessment[l];
@@ -602,6 +603,7 @@ const writePage = (rel, html) => {
         `<div style="${homeHero ? SR_ONLY : ''}">` +
         `<h1>${esc(t.homeH1)}</h1><p>${esc(t.homeIntro)}</p>` +
         `<p>${esc(homeImpactLine(l))}</p>` +
+        `<h2>${esc(pageExtra.glance[l].title)}</h2><p>${esc(pageExtra.glance[l].text)}</p><p><a href="${url(l, pageExtra.glance[l].link[1])}">${esc(pageExtra.glance[l].link[0])}</a></p>` +
         `<ul>${t.services.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` +
         `<p><a href="${url(l, 'free-assessment')}">${esc(t.assessment)}</a></p>` +
         `<section><h2>${t.projects}</h2>${projectList(projects, l)}</section>` +
@@ -840,6 +842,9 @@ const writePage = (rel, html) => {
     `> ${seoText.front.en.description}`,
     '',
     `${legalName.th} / ${legalName.en} provides rooftop solar PPA (power purchase agreement) for factories and businesses in Thailand. The provider invests in, installs and maintains the system; the customer pays only for electricity produced under the contract. Free assessment: send an electricity bill and receive a report within 48 hours. Contact: admin@powerexpress1980.com, 082-096-6595, 444 MBK Tower 11th Floor, Phaya Thai Road, Pathum Wan, Bangkok 10330. Pages are available in Thai (/th) and English (/en).`,
+    '',
+    '## Facts',
+    pageExtra.glance.en.text,
     '',
     '## Key pages',
     `- [Home](${url('en', '')}): overview of services`,

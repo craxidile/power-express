@@ -1,4 +1,5 @@
 import { useEffect, useMemo } from 'react';
+import { Link } from 'react-router-dom';
 
 import { l } from '../../../utils/localization-utils';
 import { m } from '../../../utils/media-utils';
@@ -70,6 +71,20 @@ const ScreenAbout = () => {
         <section className="py-14 lg:py-20 bg-white">
           <SafeArea>
             <div className="mx-auto w-full max-w-[900px] flex flex-col gap-y-10">
+              <section className="flex flex-col gap-y-3">
+                <h2 className="text-2xl font-medium text-title-dark">
+                  {pageExtra.glance[locale].title}
+                </h2>
+                <p className="text-base text-gray-content">
+                  {pageExtra.glance[locale].text}
+                </p>
+                <Link
+                  to={`/${locale}/${pageExtra.glance[locale].link[1]}`}
+                  className="underline text-green-bullet"
+                >
+                  {pageExtra.glance[locale].link[0]}
+                </Link>
+              </section>
               <ExtraList
                 locale={locale}
                 ordered
