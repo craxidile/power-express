@@ -10,6 +10,8 @@ import LayoutStandard from '../../layouts/layout-standard';
 import SafeArea from '../../_commons/safe-area';
 import Seo from '../../_commons/seo';
 import Turnstile from '../../_commons/turnstile';
+import ExtraList from '../../_commons/extra-list';
+import pageExtra from '../../../config/page-extra.json';
 
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
 const FILE_TYPES = ['application/pdf', 'image/jpeg', 'image/png'];
@@ -260,6 +262,13 @@ const ScreenAssessment = () => {
                 </button>
               </form>
             )}
+
+            <div className="flex flex-col gap-y-8 pt-4">
+              <ExtraList locale={locale} title={pageExtra.assessment[locale].getTitle} items={pageExtra.assessment[locale].get} />
+              <ExtraList locale={locale} title={pageExtra.assessment[locale].needTitle} items={pageExtra.assessment[locale].need} />
+              <ExtraList locale={locale} ordered title={pageExtra.assessment[locale].nextTitle} items={pageExtra.assessment[locale].next} />
+              <ExtraList locale={locale} title={pageExtra.assessment[locale].readTitle} items={pageExtra.assessment[locale].read} />
+            </div>
           </div>
         </SafeArea>
       </div>

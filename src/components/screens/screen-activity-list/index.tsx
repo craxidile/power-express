@@ -10,6 +10,8 @@ import HlActivityBox from '../../_commons/hl-activity-box';
 import Loading from '../../_commons/loading';
 import Seo from '../../_commons/seo';
 import { seoText } from '../../../config/seo-text';
+import pageExtra from '../../../config/page-extra.json';
+import ExtraList from '../../_commons/extra-list';
 
 const ProjectScreen = (props: PropsWithChildren): ReactElement => {
   const { locale = 'th', localizations = [] } = useVmScreen();
@@ -47,6 +49,16 @@ const ProjectScreen = (props: PropsWithChildren): ReactElement => {
                 <span className="text-lg lg:text-base text-title-light">
                   {l(locale, localizations, 'activity-list.excerpt-activities')}
                 </span>
+              </div>
+              <div className="flex flex-col gap-y-4 max-w-[900px]">
+                <p className="text-base text-gray-content">
+                  {pageExtra.activity[locale]}
+                </p>
+                <ExtraList
+                  locale={locale}
+                  title={locale === 'th' ? 'อ่านต่อ' : 'Keep reading'}
+                  items={pageExtra.activity.links[locale]}
+                />
               </div>
               {headActivity && (
                 <div className="flex flex-col justify-start items-stretch">

@@ -11,12 +11,12 @@
   },
   "about": {
     "th": {
-      "title": "เกี่ยวกับเรา",
-      "description": "พาวเวอร์ เอ็กซ์เพรส ผู้ให้บริการโซลาร์รูฟท็อปแบบ PPA สำหรับโรงงานและธุรกิจในประเทศไทย ประสบการณ์จริงจากโครงการที่ติดตั้งแล้ว"
+      "title": "เกี่ยวกับ Power Express ผู้ให้บริการโซลาร์รูฟท็อป PPA",
+      "description": "Power Express ออกแบบ ลงทุน ติดตั้งและดูแลโซลาร์รูฟท็อปแบบ PPA ให้โรงงานไทย นิติบุคคลจดทะเบียน ประสบการณ์กว่า 17 ปี มีโครงการเดินระบบทั่วประเทศ"
     },
     "en": {
-      "title": "About Us",
-      "description": "Power Express provides rooftop solar PPA for factories and businesses in Thailand, backed by operating projects."
+      "title": "About Power Express: Rooftop Solar PPA in Thailand",
+      "description": "Power Express designs, funds, installs and maintains rooftop solar for Thai factories under PPA. Registered company, 17+ years, operating projects nationwide."
     }
   },
   "projects": {
@@ -31,12 +31,12 @@
   },
   "activities": {
     "th": {
-      "title": "ข่าวสารและกิจกรรม",
-      "description": "ข่าวสารและกิจกรรมล่าสุดจาก พาวเวอร์ เอ็กซ์เพรส"
+      "title": "ข่าวสารและกิจกรรมโซลาร์รูฟท็อป ความคืบหน้าโครงการ",
+      "description": "ข่าวสาร กิจกรรม และความคืบหน้าโครงการโซลาร์รูฟท็อปล่าสุดจาก Power Express ผู้ให้บริการโซลาร์ PPA สำหรับโรงงานและธุรกิจในประเทศไทย"
     },
     "en": {
-      "title": "News and Activities",
-      "description": "Latest news and activities from Power Express."
+      "title": "Rooftop Solar News and Project Updates",
+      "description": "Latest news, events and rooftop solar project updates from Power Express, a solar PPA provider for factories and businesses in Thailand."
     }
   }
 }

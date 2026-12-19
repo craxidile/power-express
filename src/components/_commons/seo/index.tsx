@@ -1,6 +1,7 @@
 import { useEffect } from 'react';
 
 import { siteUrl, siteName, defaultOgImage } from '../../../config/constants';
+import { clipText, seoTitle } from '../../../utils/seo-utils';
 
 export interface SeoProps {
   locale: 'th' | 'en';
@@ -47,7 +48,7 @@ const Seo = (props: SeoProps) => {
 
   useEffect(() => {
     if (!title) return;
-    const fullTitle = `${title} | ${siteName}`;
+    const fullTitle = seoTitle(title, siteName);
     const suffix = path ? `/${path}` : '';
     const url = `${siteUrl}/${locale}${suffix}`;
     const ogImage = image || defaultOgImage;
@@ -56,8 +57,9 @@ const Seo = (props: SeoProps) => {
     document.documentElement.lang = locale;
 
     if (description) {
-      upsertMeta('name', 'description', description);
-      upsertMeta('property', 'og:description', description);
+      const desc = clipText(description);
+      upsertMeta('name', 'description', desc);
+      upsertMeta('property', 'og:description', desc);
     }
     upsertMeta('property', 'og:title', fullTitle);
     upsertMeta('property', 'og:type', 'website');
