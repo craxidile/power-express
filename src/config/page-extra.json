@@ -1,0 +1,301 @@
+{
+  "_note": "Extra explanatory text for the About, Free assessment, Activity and Project pages. Shared by the React screens and scripts/prerender.js so visitors and crawlers read the same words. Links are [label, path] with no locale prefix. State only facts already published elsewhere on the site.",
+  "about": {
+    "th": {
+      "howTitle": "ข้อตกลง PPA ของ Power Express ทำงานอย่างไร",
+      "howSteps": [
+        "ประเมินบิลค่าไฟและหลังคาของท่านโดยไม่คิดค่าใช้จ่าย",
+        "เราออกแบบ ลงทุน และติดตั้งระบบโซลาร์รูฟท็อป ท่านไม่ต้องลงทุนล่วงหน้า",
+        "เราดูแลและบำรุงรักษาระบบตลอดสัญญา ท่านจ่ายเฉพาะค่าไฟโซลาร์ที่ใช้ตามอัตราในสัญญา",
+        "เมื่อครบสัญญา กรรมสิทธิ์ระบบโอนให้ท่านเต็มจำนวน"
+      ],
+      "verifyTitle": "ตรวจสอบเราก่อนตัดสินใจ",
+      "verify": [
+        [
+          "ตรวจข้อมูลจดทะเบียนและงบการเงินของบริษัทได้ที่กรมพัฒนาธุรกิจการค้า ด้วยเลขทะเบียนข้างต้น",
+          null
+        ],
+        [
+          "อ่านกรณีศึกษาโครงการจริง: SIFCO ระนอง",
+          "guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study"
+        ],
+        [
+          "อ่านกรณีศึกษา: PSP สมุทรสาคร",
+          "guides/psp-specialties-samut-sakhon-526-kwp-solar-ppa-case-study"
+        ],
+        [
+          "อ่านกรณีศึกษา: หงส์ไทยบรรจุภัณฑ์ สมุทรปราการ (ขยายเฟส 2)",
+          "guides/hong-thai-packaging-samut-prakan-solar-ppa-phase-2-case-study"
+        ],
+        [
+          "เลือกผู้ให้บริการ PPA: 10 คำถามก่อนเซ็นสัญญา",
+          "guides/how-to-choose-a-solar-ppa-provider-in-thailand"
+        ],
+        [
+          "ขอร่างสัญญาและรายชื่อโครงการเมื่อขอรายงานประเมิน",
+          "free-assessment"
+        ]
+      ],
+      "whereTitle": "พื้นที่ที่เรามีโครงการ",
+      "where": [
+        [
+          "กรุงเทพมหานคร",
+          "areas/bangkok"
+        ],
+        [
+          "สมุทรสาคร",
+          "areas/samut-sakhon"
+        ],
+        [
+          "สมุทรปราการ",
+          "areas/samut-prakan"
+        ],
+        [
+          "นครปฐม",
+          "areas/nakhon-pathom"
+        ],
+        [
+          "นครราชสีมา",
+          "areas/nakhon-ratchasima"
+        ],
+        [
+          "ราชบุรี",
+          "areas/ratchaburi"
+        ],
+        [
+          "ระยอง",
+          "areas/rayong"
+        ],
+        [
+          "ระนอง",
+          "areas/ranong"
+        ]
+      ]
+    },
+    "en": {
+      "howTitle": "How a Power Express PPA works",
+      "howSteps": [
+        "We assess your electricity bills and roof at no charge.",
+        "We design, fund and install the rooftop solar system. You invest nothing upfront.",
+        "We operate and maintain it for the whole term. You pay only for the solar electricity you use, at the rate in the contract.",
+        "At the end of the term, ownership of the system is transferred to you in full."
+      ],
+      "verifyTitle": "Check us before you decide",
+      "verify": [
+        [
+          "Verify the company's registration and financial statements with the Department of Business Development, using the registration number above.",
+          null
+        ],
+        [
+          "Read a real project case study: SIFCO, Ranong",
+          "guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study"
+        ],
+        [
+          "Read a case study: PSP, Samut Sakhon",
+          "guides/psp-specialties-samut-sakhon-526-kwp-solar-ppa-case-study"
+        ],
+        [
+          "Read a case study: Hong Thai Packaging, Samut Prakan (Phase 2)",
+          "guides/hong-thai-packaging-samut-prakan-solar-ppa-phase-2-case-study"
+        ],
+        [
+          "How to choose a PPA provider: 10 questions before you sign",
+          "guides/how-to-choose-a-solar-ppa-provider-in-thailand"
+        ],
+        [
+          "Ask for the draft contract and project list when you request an assessment",
+          "free-assessment"
+        ]
+      ],
+      "whereTitle": "Where we have built",
+      "where": [
+        [
+          "Bangkok",
+          "areas/bangkok"
+        ],
+        [
+          "Samut Sakhon",
+          "areas/samut-sakhon"
+        ],
+        [
+          "Samut Prakan",
+          "areas/samut-prakan"
+        ],
+        [
+          "Nakhon Pathom",
+          "areas/nakhon-pathom"
+        ],
+        [
+          "Nakhon Ratchasima",
+          "areas/nakhon-ratchasima"
+        ],
+        [
+          "Ratchaburi",
+          "areas/ratchaburi"
+        ],
+        [
+          "Rayong",
+          "areas/rayong"
+        ],
+        [
+          "Ranong",
+          "areas/ranong"
+        ]
+      ]
+    }
+  },
+  "assessment": {
+    "th": {
+      "getTitle": "สิ่งที่ท่านจะได้รับ",
+      "get": [
+        "รายงานประเมินที่แสดงขนาดระบบที่เหมาะกับหน้างาน ปริมาณไฟที่คาดว่าจะผลิตได้ และเงื่อนไขที่เราเสนอ",
+        "ข้อมูลที่ใช้เทียบกับข้อเสนอของผู้ให้บริการรายอื่นได้",
+        "ผู้ติดต่อที่ตอบคำถามเรื่องสัญญา ใบอนุญาต และการติดตั้งได้โดยตรง"
+      ],
+      "needTitle": "ข้อมูลที่เราต้องการ",
+      "need": [
+        "บิลค่าไฟย้อนหลังประมาณ 12 เดือน (แนบไฟล์ได้ในแบบฟอร์ม)",
+        "ที่ตั้งโรงงานหรืออาคาร และชนิดหลังคา",
+        "วันและเวลาทำงาน และช่วงที่ใช้ไฟมากที่สุด",
+        "ท่านเป็นเจ้าของอาคารหรือเช่า (ถ้าเช่า ต้องขอความยินยอมจากเจ้าของอาคาร)"
+      ],
+      "nextTitle": "หลังจากส่งข้อมูล",
+      "next": [
+        "ทีมงานตรวจข้อมูลและติดต่อกลับ",
+        "เราส่งรายงานประเมินภายใน 48 ชั่วโมงทำการ",
+        "หากท่านสนใจ วิศวกรจะตรวจหน้างานและโครงสร้างหลังคา ก่อนที่ท่านจะตัดสินใจเรื่องสัญญา"
+      ],
+      "readTitle": "อ่านก่อนส่งข้อมูล",
+      "read": [
+        [
+          "อ่านบิลค่าไฟโรงงานก่อนติดโซลาร์",
+          "guides/how-to-read-your-factory-electricity-bill-for-solar"
+        ],
+        [
+          "ขั้นตอนโซลาร์ PPA ตั้งแต่ส่งบิลจนเดินระบบ",
+          "guides/rooftop-solar-ppa-process-from-enquiry-to-operation"
+        ],
+        [
+          "โรงงานเช่าติดโซลาร์ได้ไหม",
+          "guides/rooftop-solar-ppa-leased-factory-landlord-consent"
+        ],
+        [
+          "คำถามที่พบบ่อย",
+          "faq"
+        ],
+        [
+          "นโยบายความเป็นส่วนตัว",
+          "privacy"
+        ]
+      ]
+    },
+    "en": {
+      "getTitle": "What you get",
+      "get": [
+        "An assessment report with a suitable system size for your site, the expected generation and the terms we propose.",
+        "Figures you can compare with offers from other providers.",
+        "A contact who can answer questions about the contract, permits and installation directly."
+      ],
+      "needTitle": "What we need from you",
+      "need": [
+        "About 12 months of electricity bills (you can attach them in the form).",
+        "The location of the plant or building, and the roof type.",
+        "Operating days and hours, and when you use the most power.",
+        "Whether you own or rent the building (if you rent, the owner's consent is needed)."
+      ],
+      "nextTitle": "After you submit",
+      "next": [
+        "Our team reviews your details and contacts you.",
+        "We send the assessment report within 48 working hours.",
+        "If you are interested, an engineer inspects the site and roof structure before you decide on a contract."
+      ],
+      "readTitle": "Read before you submit",
+      "read": [
+        [
+          "How to read your factory electricity bill before going solar",
+          "guides/how-to-read-your-factory-electricity-bill-for-solar"
+        ],
+        [
+          "The solar PPA process from bill to switch-on",
+          "guides/rooftop-solar-ppa-process-from-enquiry-to-operation"
+        ],
+        [
+          "Can a leased factory use a PPA?",
+          "guides/rooftop-solar-ppa-leased-factory-landlord-consent"
+        ],
+        [
+          "Frequently asked questions",
+          "faq"
+        ],
+        [
+          "Privacy policy",
+          "privacy"
+        ]
+      ]
+    }
+  },
+  "activity": {
+    "th": "ข่าวสารและกิจกรรมของ Power Express: ความคืบหน้าโครงการโซลาร์รูฟท็อป การร่วมงาน และบทความจากทีมงาน สำหรับข้อมูลเชิงลึกเรื่อง PPA ใบอนุญาต และสัญญา ดูคู่มือของเรา",
+    "en": "News and activities from Power Express: progress on rooftop solar projects, events and updates from our team. For in-depth material on PPAs, permits and contracts, see our guides.",
+    "links": {
+      "th": [
+        [
+          "คู่มือ Solar PPA สำหรับโรงงาน",
+          "guides"
+        ],
+        [
+          "ผลงานของเรา",
+          "project"
+        ]
+      ],
+      "en": [
+        [
+          "Solar PPA guides for factories",
+          "guides"
+        ],
+        [
+          "Our projects",
+          "project"
+        ]
+      ]
+    }
+  },
+  "project": {
+    "th": {
+      "glanceTitle": "ภาพรวมโครงการ",
+      "relatedTitle": "อ่านเพิ่มเติม",
+      "guide": [
+        "Private PPA คืออะไร: คู่มือฉบับสมบูรณ์สำหรับโรงงานไทย",
+        "guides/private-ppa-complete-guide"
+      ],
+      "faq": [
+        "คำถามที่พบบ่อยเกี่ยวกับโซลาร์รูฟท็อป PPA",
+        "faq"
+      ],
+      "areaPrefix": "โซลาร์รูฟท็อปที่",
+      "caseStudy": "อ่านกรณีศึกษาโครงการนี้อย่างละเอียด",
+      "aboutClient": "ผู้ใช้ไฟและเจ้าของอาคาร"
+    },
+    "en": {
+      "glanceTitle": "Project at a glance",
+      "relatedTitle": "Related reading",
+      "guide": [
+        "Private PPA explained: a complete guide for Thai factories",
+        "guides/private-ppa-complete-guide"
+      ],
+      "faq": [
+        "Rooftop solar PPA: frequently asked questions",
+        "faq"
+      ],
+      "areaPrefix": "Rooftop solar in ",
+      "caseStudy": "Read the full case study for this project",
+      "aboutClient": "Site owner and electricity user"
+    },
+    "caseStudies": {
+      "19": "guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study",
+      "17": "guides/psp-specialties-samut-sakhon-526-kwp-solar-ppa-case-study",
+      "15": "guides/nakhonchaiair-bangkok-200-kwp-rooftop-solar-case-study",
+      "5": "guides/hong-thai-packaging-samut-prakan-solar-ppa-phase-2-case-study"
+    }
+  }
+}

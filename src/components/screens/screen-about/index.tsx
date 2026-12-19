@@ -15,6 +15,8 @@ import SectionCompanyFacts from './sections/section-company-facts';
 import TextLines from '../../_commons/text-lines';
 import Seo from '../../_commons/seo';
 import { seoText } from '../../../config/seo-text';
+import pageExtra from '../../../config/page-extra.json';
+import ExtraList from '../../_commons/extra-list';
 
 const ScreenAbout = () => {
   const { locale = 'th', localizations = [], media } = useVmScreen();
@@ -65,6 +67,28 @@ const ScreenAbout = () => {
         <SectionDetails />
         <SectionGrowth />
         <SectionCompanyFacts />
+        <section className="py-14 lg:py-20 bg-white">
+          <SafeArea>
+            <div className="mx-auto w-full max-w-[900px] flex flex-col gap-y-10">
+              <ExtraList
+                locale={locale}
+                ordered
+                title={pageExtra.about[locale].howTitle}
+                items={pageExtra.about[locale].howSteps}
+              />
+              <ExtraList
+                locale={locale}
+                title={pageExtra.about[locale].verifyTitle}
+                items={pageExtra.about[locale].verify}
+              />
+              <ExtraList
+                locale={locale}
+                title={pageExtra.about[locale].whereTitle}
+                items={pageExtra.about[locale].where}
+              />
+            </div>
+          </SafeArea>
+        </section>
         <SectionPartners
           theme={SectionPartnersTheme.light}
           partners={partners}

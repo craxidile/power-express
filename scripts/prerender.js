@@ -138,20 +138,31 @@ const plain = (v) =>
     .trim();
 
 // Provinces where Power Express has projects: [match in location text, Thai name, English name].
-const PROVINCES = [
-  ['Samut Sakhon', 'สมุทรสาคร', 'Samut Sakhon'],
-  ['Samut Prakan', 'สมุทรปราการ', 'Samut Prakan'],
-  ['Nakhon Pathom', 'นครปฐม', 'Nakhon Pathom'],
-  ['Nakhon Ratchasima', 'นครราชสีมา', 'Nakhon Ratchasima'],
-  ['Ratchaburi', 'ราชบุรี', 'Ratchaburi'],
-  ['Rayong', 'ระยอง', 'Rayong'],
-  ['Ranong', 'ระนอง', 'Ranong'],
-  ['Bangkok', 'กรุงเทพมหานคร', 'Bangkok'],
-];
+const PROVINCES = require('../src/config/provinces.json');
+const areaOf = (p) => {
+  const text = `${(p.location && (p.location.en || '')) || ''} ${(p.location && (p.location.th || '')) || ''}`;
+  const hit = PROVINCES.find(([en, th]) => text.includes(en) || text.includes(th));
+  return hit ? hit[3] : '';
+};
 const provinceOf = (p, l) => {
   const text = `${(p.location && (p.location.en || '')) || ''} ${(p.location && (p.location.th || '')) || ''}`;
   const hit = PROVINCES.find(([en, th]) => text.includes(en) || text.includes(th));
   return hit ? (l === 'th' ? hit[1] : hit[2]) : '';
+};
+
+// Cut at a word boundary. Thai has no spaces, so use the word segmenter (same as src/utils/seo-utils.ts).
+const wordCut = (text, limit) => {
+  try {
+    let out = '';
+    for (const { segment } of new Intl.Segmenter('th', { granularity: 'word' }).segment(text)) {
+      if ((out + segment).length > limit) break;
+      out += segment;
+    }
+    if (out.length >= limit * 0.6) return out;
+  } catch (e) {
+    // fall through
+  }
+  return text.slice(0, limit);
 };
 
 const clip = (v, max = 160) => {
@@ -161,8 +172,7 @@ const clip = (v, max = 160) => {
   // prefer ending on a full sentence, then on a word boundary, so snippets do not stop mid-word
   const sentence = Math.max(cut.lastIndexOf('. '), cut.lastIndexOf('。'));
   if (sentence > max * 0.55) return cut.slice(0, sentence + 1);
-  const space = cut.lastIndexOf(' ');
-  return `${(space > max * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:\-–]+$/, '')}…`;
+  return `${wordCut(cut, max - 1).replace(/[\s,;:\-–]+$/, '')}…`;
 };
 
 // <title> target: about 60 characters including the brand suffix
@@ -172,8 +182,7 @@ const seoTitle = (title) => {
   if (full.length <= TITLE_MAX) return full;
   if (title.length <= TITLE_MAX) return title;
   const cut = title.slice(0, TITLE_MAX - 1);
-  const space = cut.lastIndexOf(' ');
-  return `${(space > TITLE_MAX * 0.6 ? cut.slice(0, space) : cut).replace(/[\s,;:\-–]+$/, '')}…`;
+  return `${wordCut(cut, TITLE_MAX - 1).replace(/[\s,;:\-–]+$/, '')}…`;
 };
 
 const get = async (fn) => {
@@ -296,6 +305,24 @@ const nav = (l) => {
     [url(l === 'th' ? 'en' : 'th', ''), l === 'th' ? 'English' : 'ภาษาไทย'],
   ];
   return `<nav><ul>${links.map(([h, t]) => `<li><a href="${h}">${esc(t)}</a></li>`).join('')}</ul></nav>`;
+};
+
+const pageExtra = require('../src/config/page-extra.json');
+const extraList = (items, l, ordered = false) => {
+  const tag = ordered ? 'ol' : 'ul';
+  return `<${tag}>${items
+    .map((it) => (Array.isArray(it) ? (it[1] ? `<li><a href="${url(l, it[1])}">${esc(it[0])}</a></li>` : `<li>${esc(it[0])}</li>`) : `<li>${esc(it)}</li>`))
+    .join('')}</${tag}>`;
+};
+const aboutExtra = (l) => {
+  const x = pageExtra.about[l];
+  return `<section><h2>${esc(x.howTitle)}</h2>${extraList(x.howSteps, l, true)}</section><section><h2>${esc(x.verifyTitle)}</h2>${extraList(x.verify, l)}</section><section><h2>${esc(x.whereTitle)}</h2>${extraList(x.where, l)}</section>`;
+};
+const assessmentExtra = (l) => {
+  const x = pageExtra.assessment[l];
+  return [['getTitle', 'get', false], ['needTitle', 'need', false], ['nextTitle', 'next', true], ['readTitle', 'read', false]]
+    .map(([t, k, o]) => `<section><h2>${esc(x[t])}</h2>${extraList(x[k], l, o)}</section>`)
+    .join('');
 };
 
 const companyFactsBlock = (l) => {
@@ -464,7 +491,7 @@ const bootScript = (isHome) =>
 const renderPage = (template, page, org, website, service, isHome) => {
   const { l, p, title, image, bodyHtml, extraLd, ogType, runtimeLd } = page;
   const description = clip(page.description);
-  const fullTitle = title === null ? `${seoText.front[l].title} | ${siteName}` : seoTitle(title);
+  const fullTitle = seoTitle(title === null ? seoText.front[l].title : title);
   const canonical = url(l, p);
   const head = [
     `<title>${esc(fullTitle)}</title>`,
@@ -597,7 +624,7 @@ const writePage = (rel, html) => {
       title: seoText.about[l].title,
       description: seoText.about[l].description,
       extraLd: [bc({ name: t.about, url: url(l, 'about') })],
-      bodyHtml: `<h1>${esc(seoText.about[l].title)}</h1><p>${esc(seoText.about[l].description)}</p>${companyFactsBlock(l)}${contactBlock(contacts, l)}`,
+      bodyHtml: `<h1>${esc(seoText.about[l].title)}</h1><p>${esc(seoText.about[l].description)}</p>${companyFactsBlock(l)}${aboutExtra(l)}${contactBlock(contacts, l)}`,
     });
 
     pages.push({
@@ -627,7 +654,7 @@ const writePage = (rel, html) => {
       title: seoText.activities[l].title,
       description: seoText.activities[l].description,
       extraLd: [bc({ name: t.activities, url: url(l, 'activity') })],
-      bodyHtml: `<h1>${esc(seoText.activities[l].title)}</h1><ul>${activities
+      bodyHtml: `<h1>${esc(seoText.activities[l].title)}</h1><p>${esc(pageExtra.activity[l])}</p>${extraList(pageExtra.activity.links[l], l)}<ul>${activities
         .map((a) => `<li><a href="${url(l, `activity/${a.id}`)}">${esc(loc(a.title, l))}</a></li>`)
         .join('')}</ul>`,
     });
@@ -638,7 +665,7 @@ const writePage = (rel, html) => {
       title: t.assessmentTitle,
       description: t.assessmentIntro,
       extraLd: [bc({ name: t.assessment, url: url(l, 'free-assessment') })],
-      bodyHtml: `<h1>${esc(t.assessmentTitle)}</h1><p>${esc(t.assessmentIntro)}</p><p>${esc(t.tel)}: 082-096-6595</p>`,
+      bodyHtml: `<h1>${esc(t.assessmentTitle)}</h1><p>${esc(t.assessmentIntro)}</p><p>${esc(t.tel)}: 082-096-6595</p>${assessmentExtra(l)}`,
     });
 
     for (const g of guides) {
@@ -721,8 +748,10 @@ const writePage = (rel, html) => {
           : '';
       const more =
         `<h2>${l === 'th' ? 'อ่านเพิ่มเติม' : 'Related reading'}</h2><ul>` +
-        `<li><a href="${url(l, 'guides/private-ppa-complete-guide')}">${l === 'th' ? 'Private PPA คืออะไร: คู่มือฉบับสมบูรณ์สำหรับโรงงานไทย' : 'Private PPA explained: a complete guide for Thai factories'}</a></li>` +
-        `<li><a href="${url(l, 'faq')}">${l === 'th' ? 'คำถามที่พบบ่อยเกี่ยวกับโซลาร์รูฟท็อป PPA' : 'Rooftop solar PPA: frequently asked questions'}</a></li>` +
+        (pageExtra.project.caseStudies[pr.id] ? `<li><a href="${url(l, pageExtra.project.caseStudies[pr.id])}">${esc(pageExtra.project[l].caseStudy)}</a></li>` : '') +
+        (areaOf(pr) && guidePathSet.has(`areas/${areaOf(pr)}`) ? `<li><a href="${url(l, `areas/${areaOf(pr)}`)}">${esc(pageExtra.project[l].areaPrefix + prov)}</a></li>` : '') +
+        `<li><a href="${url(l, pageExtra.project[l].guide[1])}">${esc(pageExtra.project[l].guide[0])}</a></li>` +
+        `<li><a href="${url(l, pageExtra.project[l].faq[1])}">${esc(pageExtra.project[l].faq[0])}</a></li>` +
         sameProv.map((x) => `<li><a href="${url(l, `project/${x.id}`)}">${esc(plain(loc(x.title, l)))} (${esc(x.capacity)} kW)</a></li>`).join('') +
         `</ul>`;
       pages.push({

@@ -12,6 +12,10 @@ import ContentTitle from '../../../../_commons/content-title';
 import ContentItem from '../../../../_commons/content-item';
 import PhotoGallery from '../../../../_commons/photo-gallery';
 import TextLines from '../../../../_commons/text-lines';
+import ExtraList from '../../../../_commons/extra-list';
+import pageExtra from '../../../../../config/page-extra.json';
+import impact from '../../../../../config/impact.json';
+import { provinceOf } from '../../../../../utils/seo-utils';
 
 const SectionDetails = () => {
   const vmScreen = useVmScreen();
@@ -148,6 +152,36 @@ const SectionDetails = () => {
     treesPlanted,
   ]);
 
+  const related = useMemo(() => {
+    if (!project) return null;
+    const x = pageExtra.project[locale];
+    const { name: prov, area } = provinceOf(project.location, locale);
+    const caseStudy = (pageExtra.project.caseStudies as { [k: string]: string })[
+      String(project.id)
+    ];
+    const kw = Math.round(Number(capacity || 0) * 100) / 100;
+    const glance = kw
+      ? locale === 'th'
+        ? `ระบบโซลาร์ขนาด ${kw} kW ของ ${localizedTitle}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${completion} เป็นหนึ่งใน ${impact.sites} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ`
+        : `This ${kw} kW system for ${localizedTitle}${prov ? ` in ${prov}` : ''} was completed in ${completion}. It is one of ${impact.sites} projects that Power Express designed, installed and maintains.`
+      : '';
+    const links: [string, string][] = [];
+    if (caseStudy) links.push([x.caseStudy, caseStudy]);
+    if (area) links.push([`${x.areaPrefix}${prov}`, `areas/${area}`]);
+    links.push(x.guide as [string, string], x.faq as [string, string]);
+    return (
+      <div className="flex flex-col gap-y-6">
+        {glance && (
+          <section className="flex flex-col gap-y-3">
+            <h2 className="text-2xl font-medium text-title-dark">{x.glanceTitle}</h2>
+            <p className="text-base text-gray-content">{glance}</p>
+          </section>
+        )}
+        <ExtraList locale={locale} title={x.relatedTitle} items={links} />
+      </div>
+    );
+  }, [project, locale, capacity, completion, localizedTitle]);
+
   if (!project) return null;
   return (
     <div className="pt-20 pb-16 flex flex-col justify-start items-stretch">
@@ -157,6 +191,7 @@ const SectionDetails = () => {
             {localizedDetails}
           </p>
           <PhotoGallery locale={locale} photos={photos} />
+          {related}
           <div className="p-8 rounded-2xl bg-pale border border-sep-smoke flex flex-col items-start gap-y-3">
             <h2 className="text-2xl font-medium text-title-dark">
               {leadText[locale].projectCtaTitle}

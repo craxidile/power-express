@@ -9,7 +9,7 @@ import SectionDetails from './sections/section-details';
 import SectionNext from '../../sections/section-next';
 import { l } from '../../../utils/localization-utils';
 import Seo from '../../_commons/seo';
-import { stripText } from '../../../config/seo-text';
+import { projectSeo } from '../../../utils/seo-utils';
 
 const ScreenProject = () => {
   const params = useParams();
@@ -36,10 +36,8 @@ const ScreenProject = () => {
       {project && (
         <Seo
           locale={locale}
-          title={project.title[locale]}
-          description={stripText(
-            project.excerpt[locale] || project.details[locale]
-          )}
+          title={projectSeo(project, locale).title}
+          description={projectSeo(project, locale).description}
           path={`project/${project.id}`}
           image={project.banner || project.thumbnail}
         />
