@@ -358,6 +358,8 @@
             "body": [],
             "bullets": [
               "[Private PPA: คู่มือฉบับสมบูรณ์](guides/private-ppa-complete-guide)",
+              "[PPA เทียบกับซื้อเองและเช่า](guides/ppa-vs-buy-vs-lease)",
+              "[โซลาร์ PPA สำหรับโรงงานขนาดเล็กและกลาง](guides/solar-ppa-for-small-and-mid-size-factories-thailand)",
               "[เลือกผู้ให้บริการ PPA: 10 คำถามก่อนเซ็นสัญญา](guides/how-to-choose-a-solar-ppa-provider-in-thailand)",
               "[อัตราค่าไฟ PPA กำหนดอย่างไร](guides/how-solar-ppa-electricity-rate-is-set-thailand)",
               "[เช็กลิสต์สัญญา PPA 12 ข้อ](guides/solar-ppa-contract-checklist-factories)",
@@ -432,6 +434,38 @@
           {
             "q": "ลดคาร์บอนหรือรายงาน Scope 2 ได้หรือไม่",
             "a": "ไฟที่ผลิตเองจากโซลาร์ช่วยลดไฟฟ้าที่ซื้อจากโครงข่าย ซึ่งเกี่ยวข้องกับการรายงาน Scope 2 ดู Scope 2 สำหรับโรงงาน"
+          },
+          {
+            "q": "โรงงานขนาดเล็กทำโซลาร์ PPA ได้หรือไม่",
+            "a": "ได้ ถ้าหลังคาแข็งแรง ใช้ไฟช่วงกลางวันสม่ำเสมอ และมีสิทธิ์ใช้หลังคาตลอดสัญญา โครงการของเรามีตั้งแต่ประมาณ 50 kW ถึงมากกว่า 1.2 MW ส่งบิลค่าไฟเพื่อขอประเมินฟรี"
+          },
+          {
+            "q": "PPA ต่างจากการซื้อระบบโซลาร์เองอย่างไร",
+            "a": "ถ้าซื้อเอง (EPC) ท่านลงทุนและเป็นเจ้าของระบบตั้งแต่วันแรก และรับผิดชอบการดูแลเอง ถ้าเป็น PPA ผู้ให้บริการลงทุนและดูแลระบบ ท่านจ่ายเฉพาะค่าไฟโซลาร์ตามสัญญา และกรรมสิทธิ์โอนให้ท่านเมื่อครบสัญญา"
+          },
+          {
+            "q": "โรงงานเช่าติดโซลาร์ PPA ได้หรือไม่",
+            "a": "ได้ แต่ต้องได้รับความยินยอมจากเจ้าของอาคาร และสัญญาเช่าควรครอบคลุมระยะเวลาของสัญญา PPA"
+          },
+          {
+            "q": "ถ้าย้ายโรงงานหรือขายอาคารระหว่างสัญญาจะเป็นอย่างไร",
+            "a": "ขึ้นกับสัญญาแต่ละฉบับ ควรตกลงตั้งแต่ต้นว่าจะโอนสัญญาให้ผู้ซื้อหรือผู้เช่ารายใหม่ได้หรือไม่ และมีเงื่อนไขอย่างไรหากยกเลิกก่อนครบสัญญา"
+          },
+          {
+            "q": "สัญญา PPA โดยทั่วไปยาวนานเท่าไร",
+            "a": "เป็นสัญญาระยะยาว มักนานเป็นสิบปีขึ้นไป ระยะเวลาและเงื่อนไขการปรับอัตราจริงกำหนดในสัญญาแต่ละฉบับ"
+          },
+          {
+            "q": "ถ้าระบบผลิตไฟได้น้อยกว่าที่คาดจะเป็นอย่างไร",
+            "a": "ควรระบุในสัญญาว่าใครรับความเสี่ยงเรื่องผลผลิต และมีการติดตามผลการผลิตอย่างไร ดูบทความเรื่องผลผลิตโซลาร์ที่ลดลงตามอายุและการติดตามประสิทธิภาพ"
+          },
+          {
+            "q": "ใครขออนุญาตและเชื่อมต่อการไฟฟ้า",
+            "a": "ภายใต้ PPA ของเรา ผู้ให้บริการดำเนินการเรื่องใบอนุญาตและการเชื่อมต่อการไฟฟ้า ท่านเตรียมข้อมูลและลงนามเอกสารที่จำเป็น"
+          },
+          {
+            "q": "ควรถามอะไรผู้ให้บริการ PPA ก่อนเซ็นสัญญา",
+            "a": "ถามเรื่องส่วนลดเทียบอัตราการไฟฟ้า ระยะสัญญา การปรับอัตรา การโอนกรรมสิทธิ์เมื่อครบสัญญา ความเสี่ยงเรื่องผลผลิต และเงื่อนไขเรื่องหลังคาและประกัน"
           }
         ],
         "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
@@ -446,6 +480,8 @@
             "body": [],
             "bullets": [
               "[Private PPA explained: a complete guide](guides/private-ppa-complete-guide)",
+              "[PPA vs buying vs leasing](guides/ppa-vs-buy-vs-lease)",
+              "[Solar PPA for small and mid-size factories](guides/solar-ppa-for-small-and-mid-size-factories-thailand)",
               "[How to choose a PPA provider: 10 questions](guides/how-to-choose-a-solar-ppa-provider-in-thailand)",
               "[How a PPA electricity rate is set](guides/how-solar-ppa-electricity-rate-is-set-thailand)",
               "[PPA contract checklist: 12 items](guides/solar-ppa-contract-checklist-factories)",
@@ -520,6 +556,38 @@
           {
             "q": "Can rooftop solar help with carbon and Scope 2 reporting?",
             "a": "Power generated on site reduces electricity bought from the grid, which relates to Scope 2 reporting. See Scope 2 for factories."
+          },
+          {
+            "q": "Can a small factory use a solar PPA?",
+            "a": "Yes, if the roof is sound, daytime power use is steady, and you have the right to use the roof for the whole term. Our projects range from about 50 kW to over 1.2 MW. Send a bill for a free assessment."
+          },
+          {
+            "q": "How is a PPA different from buying a solar system?",
+            "a": "If you buy the system (EPC), you fund and own it from day one and handle its upkeep. Under a PPA the provider funds and maintains it, you pay only for the solar electricity under the contract, and ownership transfers to you at the end of the term."
+          },
+          {
+            "q": "Can a leased factory use a solar PPA?",
+            "a": "Yes, but the building owner must consent, and the lease should cover the length of the PPA."
+          },
+          {
+            "q": "What happens if I move or sell the building during the contract?",
+            "a": "It depends on the contract. Agree at the start whether the contract can be assigned to a buyer or new tenant, and what applies if it ends early."
+          },
+          {
+            "q": "How long is a typical PPA contract?",
+            "a": "It is a long-term contract, often a decade or more. The term and any rate escalation are set in each contract."
+          },
+          {
+            "q": "What if the system produces less than expected?",
+            "a": "The contract should say who carries the output risk and how production is monitored. See rooftop solar output degradation and monitoring."
+          },
+          {
+            "q": "Who handles permits and the utility connection?",
+            "a": "Under our PPA the provider handles permits and the utility connection. You provide information and sign the necessary documents."
+          },
+          {
+            "q": "What should I ask a PPA provider before signing?",
+            "a": "Ask about the discount against the utility tariff, the term, rate escalation, ownership at the end, who carries output risk, and the roof and insurance terms."
           }
         ],
         "cta": "Send your bill, get a free assessment"
