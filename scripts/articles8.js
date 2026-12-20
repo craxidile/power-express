@@ -68,7 +68,7 @@ module.exports = [
         faq: [
           { q: 'ควรเทียบผู้ให้บริการ PPA กี่ราย', a: 'อย่างน้อย 2–3 ราย โดยใช้ข้อมูลชุดเดียวกัน คือบิลค่าไฟย้อนหลัง 12 เดือนและข้อมูลหลังคา เพื่อให้ข้อเสนอเทียบกันได้' },
           { q: 'ตรวจสอบบริษัทผู้ให้บริการได้ที่ไหน', a: 'ตรวจข้อมูลจดทะเบียนและงบการเงินได้ที่กรมพัฒนาธุรกิจการค้า และขอรายชื่อโครงการที่ติดตั้งแล้วเพื่อไปเยี่ยมชมหรือสอบถามลูกค้า' },
-          { q: 'Power Express มีกี่โครงการ', a: '23 โครงการ กำลังติดตั้งรวมประมาณ 8.8 เมกะวัตต์ ตั้งแต่ประมาณ 53 กิโลวัตต์ถึง 1.25 เมกะวัตต์ (ข้อมูล ธันวาคม 2569)' },
+          { q: 'Power Express มีกี่โครงการ', a: '23 โครงการ กำลังติดตั้งรวมประมาณ 8.8 เมกะวัตต์ ตั้งแต่ประมาณ 50 kW ถึง 1.25 MW และออกแบบได้ทุกขนาด (ข้อมูล ธันวาคม 2569)' },
         ],
         cta: cta.th,
       },
@@ -124,7 +124,7 @@ module.exports = [
         faq: [
           { q: 'How many PPA providers should I compare?', a: 'At least two or three, using the same inputs (12 months of bills and the roof details) so the offers are comparable.' },
           { q: 'Where can I verify a provider company?', a: 'Registration data and financial statements are available from the Department of Business Development. Also ask for a list of operating projects so you can visit or call clients.' },
-          { q: 'How many projects does Power Express have?', a: '23 projects, about 8.8 MW in total, from roughly 53 kW up to 1.25 MW (as of December 2026).' },
+          { q: 'How many projects does Power Express have?', a: '23 projects, about 8.8 MW in total, from about 50 kW to 1.25 MW, and we design systems of any size (as of December 2026).' },
         ],
         cta: cta.en,
       },

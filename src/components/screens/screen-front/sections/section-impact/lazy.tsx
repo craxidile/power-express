@@ -5,14 +5,18 @@ import { useLocation } from 'react-router-dom';
 // It is fetched only when the placeholder is within ~1200px of the viewport, or at once when the
 // address is /#impact, so the first load carries none of it. The placeholder keeps id="impact" and
 // roughly the final height, so anchor links and the layout below it do not move.
-const SectionImpact = lazy(() => import('./index'));
+
+// The hero chip fires this so the section starts loading the moment someone asks for it.
+export const OPEN_IMPACT_EVENT = 'pe-open-impact';
+export const loadImpactSection = () => import('./index');
+const SectionImpact = lazy(loadImpactSection);
 
 const Placeholder = React.forwardRef<HTMLElement>((_props, ref) => (
   <section
     id="impact"
     ref={ref}
     aria-hidden="true"
-    className="min-h-[900px] lg:min-h-[1500px]"
+    className="min-h-[900px] lg:min-h-[1500px] bg-gray-50"
   />
 ));
 Placeholder.displayName = 'ImpactPlaceholder';
@@ -21,6 +25,12 @@ const LazySectionImpact = () => {
   const { hash } = useLocation();
   const ref = useRef<HTMLElement>(null);
   const [on, setOn] = useState(hash === '#impact');
+
+  useEffect(() => {
+    const open = () => setOn(true);
+    window.addEventListener(OPEN_IMPACT_EVENT, open);
+    return () => window.removeEventListener(OPEN_IMPACT_EVENT, open);
+  }, []);
 
   useEffect(() => {
     const el = ref.current;

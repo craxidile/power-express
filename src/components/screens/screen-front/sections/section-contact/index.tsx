@@ -10,6 +10,7 @@ import { useVmScreen } from '../../../../../stores/vm-screen';
 import SafeArea from '../../../../_commons/safe-area';
 import ContactRow from '../../../../_commons/contact-row';
 import TextLines from '../../../../_commons/text-lines';
+import { pickImage, bannerWidth } from '../../../../../utils/image-utils';
 
 const SectionContact = () => {
   const { locale = 'th', localizations = [], media } = useVmScreen();
@@ -46,7 +47,7 @@ const SectionContact = () => {
     <div
       className="h-screen lg:h-auto py-10 lg:py-[80px] flex flex-col justify-start items-stretch"
       style={{
-        background: `url(${m(media, 'front.banner-contact')}) no-repeat center/cover`,
+        background: `url(${pickImage(m(media, 'front.banner-contact'), bannerWidth())}) no-repeat center/cover`,
       }}
     >
       <SafeArea>

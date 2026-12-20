@@ -2,7 +2,8 @@ import { Link } from 'react-router-dom';
 
 import { l } from '../../../utils/localization-utils';
 import { m } from '../../../utils/media-utils';
-import { randomWithDigits } from '../../../utils/number-utils';
+import { fixContactUrl, menuHref, scrollIfSamePage } from '../../../utils/menu-utils';
+import { useLocation } from 'react-router-dom';
 import { MenuItem } from '../../../models/menu';
 import { useVmScreen } from '../../../stores/vm-screen';
 import { useMemo } from 'react';
@@ -16,6 +17,8 @@ const Footer = () => {
     contacts,
     media,
   } = useVmScreen();
+
+  const { pathname } = useLocation();
 
   const footerMenuItems = useMemo((): MenuItem[] => {
     if (!footerMenu) return [];
@@ -65,7 +68,8 @@ const Footer = () => {
                           </a>
                         ) : (
                           <Link
-                            to={`/${locale}/${url.replace(/\{\{random}}/g, String(randomWithDigits(8)))}`}
+                            to={menuHref(locale, url)}
+                            onClick={(e) => scrollIfSamePage(e, locale, url, pathname)}
                           >
                             {label}
                           </Link>
@@ -83,12 +87,13 @@ const Footer = () => {
               {/*</span>*/}
               <div className="gap-x-4 flex flex-row justify-start items-stretch">
                 {socialContacts.map((contact) => {
-                  const { id, icon, url, text } = contact;
+                  const { id, icon, text, type } = contact;
+                  const url = fixContactUrl(type, contact.url);
                   return (
                     <a
                       key={id}
                       target="_blank"
-                      href={url ?? '/'}
+                      href={url}
                       rel="noreferrer"
                     >
                       <div className="rounded-full bg-white-a10 w-10 h-10 flex flex-col justify-center items-center">

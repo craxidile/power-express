@@ -301,7 +301,7 @@
   "glance": {
     "en": {
       "title": "Power Express at a glance",
-      "text": "Power Express (Powerexpress1980 Company Limited, Bangkok, 17+ years of experience) designs, funds, installs and maintains rooftop and carport solar for Thai factories and commercial buildings under a private PPA. The customer invests nothing upfront and pays for the solar electricity at the contract rate; ownership of the system transfers to the customer at the end of the term. Projects range from about 50 kW to over 1.2 MW, in Bangkok, Samut Sakhon, Samut Prakan, Nakhon Pathom, Nakhon Ratchasima, Ratchaburi, Rayong and Ranong. Named projects: SIFCO (Ranong, 1.25 MWp), P.S.P. Specialties (Samut Sakhon, 526 kWp), Hong Thai Packaging (Samut Prakan, about 1 MWp, Phase 2). Well suited to small and mid-size factories, roughly 200 kW to 1.5 MW systems.",
+      "text": "Power Express (Powerexpress1980 Company Limited, Bangkok, 17+ years of experience) designs, funds, installs and maintains rooftop and carport solar for Thai factories and commercial buildings under a private PPA. The customer invests nothing upfront and pays for the solar electricity at the contract rate; ownership of the system transfers to the customer at the end of the term. Projects range from about 50 kW to 1.25 MW, and we design systems of any size, in Bangkok, Samut Sakhon, Samut Prakan, Nakhon Pathom, Nakhon Ratchasima, Ratchaburi, Rayong and Ranong. Named projects: SIFCO (Ranong, 1.25 MWp), P.S.P. Specialties (Samut Sakhon, 526 kWp), Hong Thai Packaging (Samut Prakan, about 1 MWp, Phase 2). Well suited to small and mid-size factories.",
       "link": [
         "Solar PPA for small and mid-size factories in Thailand",
         "guides/solar-ppa-for-small-and-mid-size-factories-thailand"
@@ -309,11 +309,21 @@
     },
     "th": {
       "title": "Power Express โดยสรุป",
-      "text": "Power Express (บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด กรุงเทพฯ ประสบการณ์กว่า 17 ปี) ออกแบบ ลงทุน ติดตั้ง และดูแลระบบโซลาร์รูฟท็อปและคาร์พอร์ตสำหรับโรงงานและอาคารพาณิชย์ในประเทศไทย แบบ Private PPA ลูกค้าไม่ต้องลงทุนล่วงหน้า จ่ายค่าไฟโซลาร์ตามอัตราในสัญญา และกรรมสิทธิ์ระบบโอนให้ลูกค้าเมื่อครบสัญญา โครงการมีขนาดตั้งแต่ประมาณ 50 kW ถึงมากกว่า 1.2 MW ในกรุงเทพฯ สมุทรสาคร สมุทรปราการ นครปฐม นครราชสีมา ราชบุรี ระยอง และระนอง ตัวอย่างโครงการ: SIFCO (ระนอง 1.25 MWp), P.S.P. Specialties (สมุทรสาคร 526 kWp), หงส์ไทยบรรจุภัณฑ์ (สมุทรปราการ ประมาณ 1 MWp เฟส 2) เหมาะกับโรงงานขนาดเล็กถึงกลาง ระบบประมาณ 200 kW ถึง 1.5 MW",
+      "text": "Power Express (บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด กรุงเทพฯ ประสบการณ์กว่า 17 ปี) ออกแบบ ลงทุน ติดตั้ง และดูแลระบบโซลาร์รูฟท็อปและคาร์พอร์ตสำหรับโรงงานและอาคารพาณิชย์ในประเทศไทย แบบ Private PPA ลูกค้าไม่ต้องลงทุนล่วงหน้า จ่ายค่าไฟโซลาร์ตามอัตราในสัญญา และกรรมสิทธิ์ระบบโอนให้ลูกค้าเมื่อครบสัญญา โครงการมีขนาดตั้งแต่ประมาณ 50 kW ถึง 1.25 MW และออกแบบได้ทุกขนาด ในกรุงเทพฯ สมุทรสาคร สมุทรปราการ นครปฐม นครราชสีมา ราชบุรี ระยอง และระนอง ตัวอย่างโครงการ: SIFCO (ระนอง 1.25 MWp), P.S.P. Specialties (สมุทรสาคร 526 kWp), หงส์ไทยบรรจุภัณฑ์ (สมุทรปราการ ประมาณ 1 MWp เฟส 2) เหมาะกับโรงงานขนาดเล็กถึงกลาง",
       "link": [
         "โซลาร์ PPA สำหรับโรงงานขนาดเล็กและกลางในประเทศไทย",
         "guides/solar-ppa-for-small-and-mid-size-factories-thailand"
       ]
+    }
+  },
+  "hero": {
+    "th": {
+      "h1": "โซลาร์รูฟท็อป PPA สำหรับโรงงานและธุรกิจ ลงทุน 0 บาท",
+      "alt": "ระบบโซลาร์รูฟท็อปบนหลังคาโรงงาน ติดตั้งโดย เพาวเวอร์เอ็กซ์เพรส1980"
+    },
+    "en": {
+      "h1": "Rooftop Solar PPA for Factories and Businesses in Thailand, Zero Investment",
+      "alt": "Rooftop solar system on a factory roof, installed by Power Express 1980"
     }
   }
 }

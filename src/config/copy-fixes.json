@@ -1,0 +1,18 @@
+{
+  "_note": "Wording fixes applied to CMS text (localizations, projects, activities, benefits) when it is loaded, in the app and in scripts/prerender.js. Fix the source in the CMS when convenient; these keep the site correct until then. 'replace' rules are [regex, replacement] applied to every string. 'localizations' replace a localization row's text by key.",
+  "replace": [
+    ["โซล่าเอจ", "SolarEdge"],
+    ["โซล่า", "โซลา"],
+    ["Our experience team", "Our experienced team"],
+    ["All right reserved", "All rights reserved"],
+    ["Headquarter(?!s)", "Headquarters"]
+  ],
+  "localizations": {
+    "about.caption-established": { "th": "ก่อตั้ง" },
+    "about.text-established": { "th": "12 พ.ค. 2551" },
+    "about.caption-capital": { "th": "ทุนจดทะเบียน" },
+    "about.text-capital": { "th": "40 ล้านบาท" },
+    "about.caption-headquarter": { "th": "สำนักงานใหญ่" },
+    "about.text-headquarter": { "th": "กรุงเทพฯ" }
+  }
+}

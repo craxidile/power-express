@@ -51,15 +51,23 @@ const SectionBusiness = () => {
             })}
           </div>
         </div>
-        <ul className="absolute left-0 bottom-10 lg:bottom-20 w-full gap-x-3 flex flex-row justify-center items-center">
+        <ul className="absolute left-0 bottom-10 lg:bottom-20 w-full gap-x-6 flex flex-row justify-center items-center">
           {heroBanners.map((heroBanner: HeroBanner, index: number) => {
             const { id } = heroBanner;
             return (
               <li key={id} className="relative w-2 h-2">
                 <button
-                  className={`w-full h-full  rounded-full ${currentIndex !== index ? 'bg-white-a20' : 'bg-white'}`}
+                  type="button"
+                  aria-label={`${locale === 'th' ? 'สไลด์ที่' : 'Slide'} ${index + 1}`}
+                  aria-current={currentIndex === index}
+                  className="absolute -inset-3 flex items-center justify-center"
                   onClick={() => emblaApi?.scrollTo(index)}
-                />
+                >
+                  <span
+                    aria-hidden="true"
+                    className={`block w-2 h-2 rounded-full ${currentIndex !== index ? 'bg-white-a20' : 'bg-white'}`}
+                  />
+                </button>
               </li>
             );
           })}

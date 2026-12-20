@@ -4,6 +4,7 @@ import { apiPrefix, apiKey } from '../../config/constants';
 import { Project } from '../../models/project';
 import { ProjectSummary } from '../../models/project-summary';
 import mockProjects from './mock/projects';
+import { portfolioFromProjects } from '../../utils/portfolio';
 
 export const countProjects = async (): Promise<Project[]> => {
   // return Promise.resolve(mockProjects.slice(0, 6));
@@ -79,18 +80,15 @@ export const findProjectById = async (id: number): Promise<Project | null> => {
   return data;
 };
 
+// Counts come from the project list and project-status.json, not from a server-side total,
+// so "in operation" and "installed" can never disagree with the list on the page.
 export const findProjectSummary = async (): Promise<ProjectSummary> => {
-  // const { length: totalProjects } = mockProjects;
-  // const totalCapacities =
-  //   mockProjects.reduce((acc, p) => acc + p.capacity, 0) / 1000;
-  // return Promise.resolve({ totalProjects, totalCapacities });
-  const response = await axios.get<ProjectSummary>(
-    `${apiPrefix}/summarize-projects`,
-    {
-      headers: { apiKey },
-    }
-  );
-  const { data } = response;
-  data.totalCapacities /= 1000;
-  return data || { totalProjects: 0, totalCapacities: 0 };
+  const projects = await listProjects();
+  const p = portfolioFromProjects(projects);
+  return {
+    totalProjects: p.operatingSites,
+    totalCapacities: p.operatingKWp / 1000,
+    installedProjects: p.installedSites,
+    installedCapacities: p.installedKWp / 1000,
+  };
 };

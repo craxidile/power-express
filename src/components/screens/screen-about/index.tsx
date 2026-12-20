@@ -18,6 +18,7 @@ import Seo from '../../_commons/seo';
 import { seoText } from '../../../config/seo-text';
 import pageExtra from '../../../config/page-extra.json';
 import ExtraList from '../../_commons/extra-list';
+import { pickImage, bannerWidth } from '../../../utils/image-utils';
 
 const ScreenAbout = () => {
   const { locale = 'th', localizations = [], media } = useVmScreen();
@@ -35,7 +36,7 @@ const ScreenAbout = () => {
       <div
         className="flex-1 flex flex-col justify-start items-stretch transition-all delay-700"
         style={{
-          background: `#ccc url(${m(media, 'about.banner-main')}) no-repeat center/cover`,
+          background: `#ccc url(${pickImage(m(media, 'about.banner-main'), bannerWidth())}) no-repeat center/cover`,
         }}
       >
         <div className="py-16 lg:py-[84px] bg-black-a40 absolute left-0 top-0 w-full h-full flex flex-col justify-start items-start">

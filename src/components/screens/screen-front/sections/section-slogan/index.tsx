@@ -8,14 +8,14 @@ import { useVmScreen } from '../../../../../stores/vm-screen';
 import { useVmScreenFront } from '../../../../../stores/vm-screen-front';
 import Nav from '../../../../_commons/nav';
 import ScrollStrip from '../../../../_commons/scroll-strip';
-import TextLines from '../../../../_commons/text-lines';
 import Loading from '../../../../_commons/loading';
 import ImpactChip from './impact-chip';
+import pageExtra from '../../../../../config/page-extra.json';
 
 // The CMS hero is a 970 KB JPEG; we serve resized WebP copies of it and fall
 // back to whatever the CMS points at if the image is ever replaced.
 const ORIGINAL_HERO = 'media/front/bg-slogan.jpg';
-const heroSrcSet = [640, 1024, 1600, 2200]
+const heroSrcSet = [640, 1024, 1600, 1707]
   .map((w) => `/img/hero-${w}.webp ${w}w`)
   .join(', ');
 
@@ -34,9 +34,9 @@ const SectionSlogan = () => {
           src="/img/hero-1024.webp"
           srcSet={heroSrcSet}
           sizes="100vw"
-          alt=""
-          width={2500}
-          height={1503}
+          alt={pageExtra.hero[locale].alt}
+          width={1707}
+          height={960}
           fetchPriority="high"
           decoding="async"
           className="absolute left-0 top-0 w-full h-full object-cover"
@@ -44,7 +44,7 @@ const SectionSlogan = () => {
       ) : (
         <img
           src={heroUrl}
-          alt=""
+          alt={pageExtra.hero[locale].alt}
           className="absolute left-0 top-0 w-full h-full object-cover"
         />
       )}
@@ -55,13 +55,13 @@ const SectionSlogan = () => {
           <>
             {/* min height = the headline's final height (3 lines on a phone, 2 on desktop), so
                 the button and chip below do not jump down when the CMS text arrives */}
-            <div className="min-h-[130px] lg:min-h-[144px] flex flex-col justify-start items-stretch">
-              <h1 className="hidden lg:block text-4xl lg:text-6xl text-white lg:text-center !leading-[1.2] font-normal">
-                <TextLines text={l(locale, localizations, 'front.cta')} />
+            <div className="min-h-[190px] lg:min-h-[190px] flex flex-col justify-start items-stretch">
+              <h1 className="max-w-[1100px] text-3xl lg:text-5xl text-white text-center !leading-[1.25] font-normal">
+                {pageExtra.hero[locale].h1}
               </h1>
-              <h1 className="lg:hidden text-4xl lg:text-6xl text-white text-center !leading-[1.2] font-normal">
+              <p className="mt-4 text-lg lg:text-2xl text-white text-center !leading-[1.3] font-normal">
                 {l(locale, localizations, 'front.cta')}
-              </h1>
+              </p>
             </div>
             <Link
               to={`/${locale}/free-assessment`}

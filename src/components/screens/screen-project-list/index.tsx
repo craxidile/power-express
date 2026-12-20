@@ -15,6 +15,7 @@ import TextLines from '../../_commons/text-lines';
 import Loading from '../../_commons/loading';
 import Seo from '../../_commons/seo';
 import { seoText } from '../../../config/seo-text';
+import { pickImage, bannerWidth } from '../../../utils/image-utils';
 
 const ScreenProjectList = () => {
   const { locale = 'th', localizations = [], media } = useVmScreen();
@@ -38,7 +39,7 @@ const ScreenProjectList = () => {
       <div
         className="flex-1 flex flex-col justify-start items-stretch transition-all delay-700"
         style={{
-          background: `#ccc url(${m(media, 'project-list.banner-main')}) no-repeat center/cover`,
+          background: `#ccc url(${pickImage(m(media, 'project-list.banner-main'), bannerWidth())}) no-repeat center/cover`,
         }}
       >
         {projectSummary ? (

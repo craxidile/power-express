@@ -26,13 +26,29 @@ const author = {
 const authorLinkedIn = 'https://www.linkedin.com/in/panuwat-thongrompo-18760b15/';
 const impact = require('../src/config/impact.json');
 const companyFacts = require('../src/config/company-facts.json');
+const projectStatus = require('../src/config/project-status.json');
+// Installed vs in operation (mirrors src/utils/portfolio.ts). impact.json counts every installed site.
+const pendingList = projectStatus.installed || [];
+const portfolio = {
+  installedSites: impact.sites,
+  installedKWp: impact.kWp,
+  operatingSites: impact.sites - pendingList.length,
+  operatingKWp: impact.kWp - pendingList.reduce((n, e) => n + e.kWp, 0),
+};
+const isOperatingId = (id) => !pendingList.some((e) => String(e.id) === String(id));
+const codText = (cod, l) => {
+  const [y, m] = cod.split('-').map(Number);
+  const th = ['ม.ค.', 'ก.พ.', 'มี.ค.', 'เม.ย.', 'พ.ค.', 'มิ.ย.', 'ก.ค.', 'ส.ค.', 'ก.ย.', 'ต.ค.', 'พ.ย.', 'ธ.ค.'];
+  const en = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
+  return l === 'th' ? `ติดตั้งแล้ว เริ่มเดินระบบ ${th[m - 1]} ${y + 543}` : `Installed, commercial operation from ${en[m - 1]} ${y}`;
+};
 
 // Live portfolio facts for the impact/press pages and the author box.
 const impactFacts = (projects, l) => {
-  const kw = projects.reduce((n, p) => n + Number(p.capacity || 0), 0);
+  const kw = portfolio.installedKWp;
   const years = projects.map((p) => Number(p.completion)).filter(Boolean);
   const facts = [
-    l === 'th' ? `จำนวนโครงการที่ติดตั้งแล้ว: ${projects.length} โครงการ` : `Projects installed: ${projects.length}`,
+    l === 'th' ? `จำนวนโครงการที่ติดตั้งแล้ว: ${portfolio.installedSites} โครงการ (เดินระบบแล้ว ${portfolio.operatingSites} โครงการ)` : `Projects installed: ${portfolio.installedSites} (${portfolio.operatingSites} in operation)`,
     l === 'th' ? `กำลังติดตั้งรวม: ${(kw / 1000).toFixed(2)} MW (${Math.round(kw).toLocaleString('en-US')} kW)` : `Total installed capacity: ${(kw / 1000).toFixed(2)} MW (${Math.round(kw).toLocaleString('en-US')} kW)`,
   ];
   if (years.length) facts.push(l === 'th' ? `ปีที่เริ่มดำเนินงานโครงการ: ${Math.min(...years)} ถึง ${Math.max(...years)}` : `Projects completed: ${Math.min(...years)} to ${Math.max(...years)}`);
@@ -50,10 +66,11 @@ const impactFacts = (projects, l) => {
 const homeImpactLine = (l) => {
   const n = (v) => Math.round(v).toLocaleString('en-US');
   const t = (impact.kwh * impact.factors.co2KgPerKwh) / 1000;
-  const mw = (impact.kWp / 1000).toFixed(2);
+  const mw = (portfolio.operatingKWp / 1000).toFixed(2);
+  const imw = (portfolio.installedKWp / 1000).toFixed(2);
   return l === 'th'
-    ? `ไฟฟ้าสะอาดที่ผลิตแล้ว ${n(impact.kwh)} kWh ลด CO₂ ได้ ${n(t)} ตัน จาก ${impact.sites} โครงการที่เปิดดำเนินการแล้ว รวม ${mw} เมกะวัตต์ (ข้อมูล ณ ${impact.asof} อัปเดตทุกวัน)`
-    : `Clean electricity generated: ${n(impact.kwh)} kWh, avoiding ${n(t)} tonnes of CO₂, from ${impact.sites} sites in operation totalling ${mw} MW (data as of ${impact.asof}, updated daily).`;
+    ? `ไฟฟ้าสะอาดที่ผลิตแล้ว ${n(impact.kwh)} kWh ลด CO₂ ได้ ${n(t)} ตัน จาก ${portfolio.operatingSites} โครงการที่เปิดดำเนินการแล้ว (COD) รวม ${mw} เมกะวัตต์ ติดตั้งแล้ว ${portfolio.installedSites} โครงการ รวม ${imw} เมกะวัตต์ (ข้อมูล ณ ${impact.asof} อัปเดตทุกวัน)`
+    : `Clean electricity generated: ${n(impact.kwh)} kWh, avoiding ${n(t)} tonnes of CO₂, from ${portfolio.operatingSites} sites in operation (COD) totalling ${mw} MW; ${portfolio.installedSites} projects installed, ${imw} MW in total (data as of ${impact.asof}, updated daily).`;
 };
 
 const authorLd = (l) => ({
@@ -185,11 +202,27 @@ const seoTitle = (title) => {
   return `${wordCut(cut, TITLE_MAX - 1).replace(/[\s,;:\-–]+$/, '')}…`;
 };
 
+// Wording fixes for CMS text (src/config/copy-fixes.json); mirrored in src/utils/text-fixes.ts.
+const copyFixes = require('../src/config/copy-fixes.json');
+const fixRules = copyFixes.replace.map(([re, to]) => [new RegExp(re, 'g'), to]);
+const fixDeep = (v) => {
+  if (typeof v === 'string') return fixRules.reduce((acc, [re, to]) => acc.replace(re, to), v);
+  if (Array.isArray(v)) return v.map(fixDeep);
+  if (v && typeof v === 'object') {
+    const out = {};
+    for (const k of Object.keys(v)) out[k] = fixDeep(v[k]);
+    const ov = typeof v.key === 'string' ? copyFixes.localizations[v.key] : undefined;
+    if (ov && out.text && typeof out.text === 'object') out.text = { ...out.text, ...ov };
+    return out;
+  }
+  return v;
+};
+
 const get = async (fn) => {
   try {
     const res = await fetch(`${apiPrefix}/${fn}`, { headers: { apiKey } });
     if (!res.ok) throw new Error(String(res.status));
-    return await res.json();
+    return fixDeep(await res.json());
   } catch (error) {
     console.warn(`prerender: could not load ${fn} (${error.message})`);
     return [];
@@ -206,20 +239,24 @@ const buildOrg = (contacts, l) => {
   const address = find('address');
   const facebook = find('facebook');
   const linkedin = find('linkedin');
-  const sameAs = [facebook, linkedin]
-    .map((c) => c && c.url)
-    .filter((u) => u && !/^https:\/\/www\.(facebook|linkedin)\.com\/?$/.test(u));
-  [companyFacts.linkedinCompany, companyFacts.googleMaps].forEach((u) => u && !sameAs.includes(u) && sameAs.push(u));
+  const sameAs = [facebook && facebook.url, `${companyFacts.linkedinCompany}/`, companyFacts.googleMaps].filter(Boolean);
   const telText = tel ? loc(tel.text, 'en') : '';
   return {
     '@context': 'https://schema.org',
-    '@type': 'Organization',
+    '@type': ['Organization', 'LocalBusiness'],
     '@id': `${siteUrl}/#organization`,
-    name: siteName,
+    name: legalName.th,
     legalName: legalName[l],
-    alternateName: [legalName.th, legalName.en],
+    alternateName: [siteName, legalName.en],
     url: siteUrl,
-    logo: ogImageDefault,
+    logo: `${siteUrl}/logo512.png`,
+    image: ogImageDefault,
+    openingHoursSpecification: {
+      '@type': 'OpeningHoursSpecification',
+      dayOfWeek: ['Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday'],
+      opens: '09:30',
+      closes: '18:30',
+    },
     description: seoText.front[l].description,
     ...(telText && {
       telephone: `+66${telText.replace(/\D/g, '').replace(/^0/, '')}`,
@@ -329,14 +366,14 @@ const assessmentExtra = (l) => {
 const companyFactsBlock = (l) => {
   const f = companyFacts;
   const th = l === 'th';
-  const mw = (impact.kWp / 1000).toFixed(1);
+  const mw = (portfolio.installedKWp / 1000).toFixed(1);
   const rows = [
     [th ? 'ชื่อนิติบุคคล' : 'Legal name', f.legalName[l]],
     [th ? 'เลขทะเบียนนิติบุคคล' : 'Registration no.', f.registrationNo],
     [th ? 'ทุนจดทะเบียน' : 'Registered capital', th ? `${f.registeredCapitalMillionBaht} ล้านบาท` : `THB ${f.registeredCapitalMillionBaht} million`],
     [th ? 'ประสบการณ์' : 'Experience', th ? `มากกว่า ${f.experienceYears.replace('+', '')} ปี` : `${f.experienceYears} years`],
     [th ? 'ผู้บริหาร' : 'Leadership', `${f.ceo[l]}, ${f.ceoTitle[l]}`],
-    [th ? 'ผลงาน' : 'Track record', th ? `${impact.sites} โครงการ กำลังติดตั้งรวมประมาณ ${mw} เมกะวัตต์` : `${impact.sites} projects, about ${mw} MW installed`],
+    [th ? 'ผลงาน' : 'Track record', th ? `${portfolio.installedSites} โครงการ ติดตั้งรวมประมาณ ${mw} เมกะวัตต์ เดินระบบแล้ว ${portfolio.operatingSites} โครงการ` : `${portfolio.installedSites} projects installed, about ${mw} MW in total; ${portfolio.operatingSites} in operation`],
   ];
   return `<section><h2>${th ? 'ข้อมูลบริษัท' : 'Company facts'}</h2><ul>${rows.map(([k, v]) => `<li>${esc(k)}: ${esc(v)}</li>`).join('')}</ul></section>`;
 };
@@ -354,7 +391,7 @@ const contactBlock = (contacts, l) => {
 };
 
 const projectFacts = (p, l) =>
-  `<ul><li>${ui[l].capacity}: ${esc(p.capacity)} kW</li><li>${ui[l].location}: ${esc(loc(p.location, l))}</li><li>${ui[l].client}: ${esc(loc(p.client, l))}</li><li>${ui[l].completion}: ${esc(p.completion)}</li></ul>`;
+  `<ul><li>${ui[l].capacity}: ${esc(p.capacity)} kW</li><li>${ui[l].location}: ${esc(loc(p.location, l))}</li><li>${ui[l].client}: ${esc(loc(p.client, l))}</li><li>${ui[l].completion}: ${esc(isOperatingId(p.id) ? p.completion : codText((pendingList.find((e) => String(e.id) === String(p.id)) || {}).cod || '', l))}</li></ul>`;
 
 const projectList = (projects, l) =>
   `<ul>${projects
@@ -438,8 +475,8 @@ const guideBody = (g, l, projects) => {
     (g.kind === 'guide' && g.published && projects.length
       ? `<aside><h2>${l === 'th' ? 'เกี่ยวกับผู้เขียน' : 'About the author'}</h2><p>${esc(author.name[l])}, ${esc(author.title[l])}, ${siteName} · <a href="${authorLinkedIn}">LinkedIn</a></p><p>${
           l === 'th'
-            ? `ทีมของเราออกแบบ ติดตั้ง และดูแลระบบโซลาร์รูฟท็อปและคาร์พอร์ตสำหรับโรงงานและธุรกิจ ปัจจุบันมี ${projects.length} โครงการ กำลังติดตั้งรวมประมาณ ${Math.round(projects.reduce((n, p) => n + Number(p.capacity || 0), 0)).toLocaleString('en-US')} kW เนื้อหาในบทความอ้างอิงจากงานจริงหน้างาน`
-            : `Our team designs, installs and maintains rooftop and carport solar for factories and businesses. We now have ${projects.length} projects with about ${Math.round(projects.reduce((n, p) => n + Number(p.capacity || 0), 0)).toLocaleString('en-US')} kW installed in total. What you read here comes from real site work.`
+            ? `ทีมของเราออกแบบ ติดตั้ง และดูแลระบบโซลาร์รูฟท็อปและคาร์พอร์ตสำหรับโรงงานและธุรกิจ ปัจจุบันติดตั้งแล้ว ${portfolio.installedSites} โครงการ กำลังติดตั้งรวมประมาณ ${Math.round(portfolio.installedKWp).toLocaleString('en-US')} kW เนื้อหาในบทความอ้างอิงจากงานจริงหน้างาน`
+            : `Our team designs, installs and maintains rooftop and carport solar for factories and businesses. We now have ${portfolio.installedSites} projects installed, with about ${Math.round(portfolio.installedKWp).toLocaleString('en-US')} kW in total. What you read here comes from real site work.`
         }</p></aside>`
       : '') +
     `<p><a href="${url(l, 'free-assessment')}">${esc(t.cta)}</a></p>` +
@@ -478,17 +515,31 @@ const guidePathSet = new Set(require('../src/config/guides.json').map((g) => g.p
 const SR_ONLY = 'position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0';
 // Same hero as the React front page (image + headline + button) so the first paint is styled
 // and the hero image is part of the HTML; the SEO text follows, visually hidden.
-const heroShell = (l, headline, ctaText, ctaHref) =>
+const heroShell = (l, h1, headline, ctaText, ctaHref) =>
   '<section style="position:relative;height:100vh;min-height:100svh;background:#ccc;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden">' +
-  '<img src="/img/hero-1024.webp" srcset="/img/hero-640.webp 640w, /img/hero-1024.webp 1024w, /img/hero-1600.webp 1600w, /img/hero-2200.webp 2200w" sizes="100vw" alt="" width="2500" height="1503" fetchpriority="high" decoding="async" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"/>' +
+  `<img src="/img/hero-1024.webp" srcset="/img/hero-640.webp 640w, /img/hero-1024.webp 1024w, /img/hero-1600.webp 1600w, /img/hero-1707.webp 1707w" sizes="100vw" alt="${esc(pageExtra.hero[l].alt)}" width="1707" height="960" fetchpriority="high" decoding="async" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"/>` +
   '<div style="position:absolute;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.3)"></div>' +
-  `<div style="position:relative;z-index:1;padding:0 24px;text-align:center;color:#fff"><p style="margin:0 0 32px;font-size:36px;line-height:1.2;font-weight:400">${esc(headline).replace(/\n/g, '<br/>')}</p>` +
+  `<div style="position:relative;z-index:1;padding:0 24px;text-align:center;color:#fff"><h1 style="margin:0 auto;max-width:1100px;font-size:34px;line-height:1.25;font-weight:400">${esc(h1)}</h1><p style="margin:16px 0 32px;font-size:20px;line-height:1.3;font-weight:400">${esc(headline).replace(/\n/g, '<br/>')}</p>` +
   `<a href="${ctaHref}" style="display:inline-block;background:#ff7a3d;color:#fff;border-radius:999px;padding:12px 28px;text-decoration:none">${esc(ctaText)}</a></div></section>`;
 let homeHero = null;
 let bootShared = {};
 let bootHome = {};
 const bootScript = (isHome) =>
   `<script>window.__PE_API__=${JSON.stringify(isHome ? { ...bootShared, ...bootHome } : bootShared).replace(/</g, '\\u003c')}</script>`;
+// Inline critical CSS: the prerendered text of inner pages is shown styled (logo bar, readable column,
+// headings, lists) from the first paint, so a direct visit never shows a raw browser-default page
+// while the app loads, and the text can still be the first thing painted (fast LCP).
+const criticalCss =
+  '<style id="pe-critical">html,body{margin:0}body{font-family:Inter,"Noto Sans Thai",system-ui,sans-serif;background:#fff;color:#1f2937;-webkit-font-smoothing:antialiased}' +
+  '.pe-pre-bar{display:flex;align-items:center;height:72px;padding:0 24px;background:#0f1a12}.pe-pre-bar img{height:44px;width:auto}' +
+  'main.pe-pre{max-width:960px;margin:0 auto;padding:40px 24px 80px;line-height:1.7;font-size:17px;overflow-wrap:anywhere}' +
+  'main.pe-pre h1{font-size:34px;line-height:1.25;font-weight:600;margin:0 0 20px;color:#111}main.pe-pre h2{font-size:25px;line-height:1.3;font-weight:600;margin:40px 0 12px;color:#111}' +
+  'main.pe-pre h3{font-size:19px;line-height:1.35;font-weight:600;margin:24px 0 8px;color:#111}main.pe-pre p{margin:0 0 14px}main.pe-pre ul,main.pe-pre ol{margin:0 0 16px;padding-left:24px}main.pe-pre li{margin:4px 0}' +
+  'main.pe-pre a{color:#c2410c}main.pe-pre img{max-width:100%;height:auto}main.pe-pre table{border-collapse:collapse;max-width:100%}main.pe-pre td,main.pe-pre th{border:1px solid #e5e7eb;padding:6px 10px;text-align:left}' +
+  '@media (max-width:640px){main.pe-pre{padding-top:28px;font-size:16px}main.pe-pre h1{font-size:28px}main.pe-pre h2{font-size:22px}}</style>';
+const preBar = (l) =>
+  `<div class="pe-pre-bar"><a href="/${l}"><img src="/logo-light.png" alt="Power Express" width="165" height="44"/></a></div>`;
+
 const renderPage = (template, page, org, website, service, isHome) => {
   const { l, p, title, image, bodyHtml, extraLd, ogType, runtimeLd } = page;
   const description = clip(page.description);
@@ -516,7 +567,7 @@ const renderPage = (template, page, org, website, service, isHome) => {
     ...(isHome && homeHero
       ? [
           homeHero.endsWith('media/front/bg-slogan.jpg')
-            ? '<link rel="preload" as="image" type="image/webp" href="/img/hero-1024.webp" imagesrcset="/img/hero-640.webp 640w, /img/hero-1024.webp 1024w, /img/hero-1600.webp 1600w, /img/hero-2200.webp 2200w" imagesizes="100vw" fetchpriority="high"/>'
+            ? '<link rel="preload" as="image" type="image/webp" href="/img/hero-1024.webp" imagesrcset="/img/hero-640.webp 640w, /img/hero-1024.webp 1024w, /img/hero-1600.webp 1600w, /img/hero-1707.webp 1707w" imagesizes="100vw" fetchpriority="high"/>'
             : `<link rel="preload" as="image" href="${esc(homeHero)}" fetchpriority="high"/>`,
         ]
       : []),
@@ -530,8 +581,13 @@ const renderPage = (template, page, org, website, service, isHome) => {
   html = html.replace('</head>', `${head}</head>`);
   html = html.replace(
     '<div id="root"></div>',
-    `<div id="root"><header${isHome ? ` style="${SR_ONLY}"` : ''}>${nav(l)}</header><main>${bodyHtml}</main></div>`
+    `<div id="root">${
+      isHome
+        ? `<header style="${SR_ONLY}">${nav(l)}</header><main>${bodyHtml}</main>`
+        : `${preBar(l)}<header style="${SR_ONLY}">${nav(l)}</header><main class="pe-pre">${bodyHtml}</main>`
+    }</div>`
   );
+  html = html.replace('</head>', `${criticalCss}</head>`);
   return html;
 };
 
@@ -561,7 +617,6 @@ const writePage = (rel, html) => {
     'list-all-benefits',
     'list-all-hero-banners',
     'list-latest-projects',
-    'summarize-projects',
     'list-latest-activities',
     'list-all-partners',
   ];
@@ -574,6 +629,8 @@ const writePage = (rel, html) => {
   homeKeys.forEach((k, i) => {
     bootHome[k] = homeData[i];
   });
+  // The project summary (counts, MW) is now worked out in the browser from the full project list.
+  bootHome['list-all-projects'] = projects;
   homeHero = ((media || []).find((x) => x.key === 'front.banner-slogan') || {}).url || null;
   if (!projects.length || !contacts.length) {
     console.error('prerender: API data missing, refusing to write incomplete pages');
@@ -595,13 +652,14 @@ const writePage = (rel, html) => {
         (homeHero && homeHero.endsWith('media/front/bg-slogan.jpg')
           ? heroShell(
               l,
+              t.homeH1,
               (((bootShared['list-all-localizations'] || []).find((x) => x.key === 'front.cta') || {}).text || {})[l] || t.homeH1,
               t.assessment,
               url(l, 'free-assessment')
             )
           : '') +
         `<div style="${homeHero ? SR_ONLY : ''}">` +
-        `<h1>${esc(t.homeH1)}</h1><p>${esc(t.homeIntro)}</p>` +
+        `${homeHero && homeHero.endsWith('media/front/bg-slogan.jpg') ? '' : `<h1>${esc(t.homeH1)}</h1>`}<p>${esc(t.homeIntro)}</p>` +
         `<p>${esc(homeImpactLine(l))}</p>` +
         `<h2>${esc(pageExtra.glance[l].title)}</h2><p>${esc(pageExtra.glance[l].text)}</p><p><a href="${url(l, pageExtra.glance[l].link[1])}">${esc(pageExtra.glance[l].link[0])}</a></p>` +
         `<ul>${t.services.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` +
@@ -744,8 +802,8 @@ const writePage = (rel, html) => {
         kwText
           ? `<h2>${l === 'th' ? 'ภาพรวมโครงการ' : 'Project at a glance'}</h2><p>${esc(
               l === 'th'
-                ? `ระบบโซลาร์ขนาด ${kwText} kW ของ ${name}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${pr.completion} เป็นหนึ่งใน ${projects.length} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ ผลงานทั้งหมดรวมประมาณ ${Math.round(projects.reduce((n, x) => n + Number(x.capacity || 0), 0)).toLocaleString('en-US')} kW`
-                : `This ${kwText} kW system for ${name}${prov ? ` in ${prov}` : ''} was completed in ${pr.completion}. It is one of ${projects.length} projects that Power Express designed, installed and maintains, about ${Math.round(projects.reduce((n, x) => n + Number(x.capacity || 0), 0)).toLocaleString('en-US')} kW in total.`
+                ? `ระบบโซลาร์ขนาด ${kwText} kW ของ ${name}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${pr.completion} เป็นหนึ่งใน ${portfolio.installedSites} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ ผลงานทั้งหมดรวมประมาณ ${Math.round(portfolio.installedKWp).toLocaleString('en-US')} kW`
+                : `This ${kwText} kW system for ${name}${prov ? ` in ${prov}` : ''} was completed in ${pr.completion}. It is one of ${portfolio.installedSites} projects that Power Express designed, installed and maintains, about ${Math.round(portfolio.installedKWp).toLocaleString('en-US')} kW in total.`
             )}</p>`
           : '';
       const more =
@@ -850,7 +908,7 @@ const writePage = (rel, html) => {
     `- [Home](${url('en', '')}): overview of services`,
     `- [Free rooftop solar assessment](${url('en', 'free-assessment')}): submit a bill for a free assessment`,
     ...guides.map((g) => `- [${g.text.en.title}](${url('en', g.path)}): ${g.text.en.description}`),
-    `- [Projects](${url('en', 'project')}): ${projects.length} operating rooftop and carport solar projects`,
+    `- [Projects](${url('en', 'project')}): ${portfolio.operatingSites} operating and ${portfolio.installedSites - portfolio.operatingSites} installed rooftop and carport solar projects`,
     `- [About](${url('en', 'about')})`,
     `- [Thai version](${url('th', '')})`,
     '',
