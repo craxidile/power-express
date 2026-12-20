@@ -10,18 +10,18 @@ import {
 
 import ScreenFront from './components/screens/screen-front';
 const ScreenActivityList = lazy(
-  () => import('./components/screens/screen-activity-list')
+  () => import(/* webpackChunkName: "screen-activity-list" */ './components/screens/screen-activity-list')
 );
 const ScreenProjectList = lazy(
-  () => import('./components/screens/screen-project-list')
+  () => import(/* webpackChunkName: "screen-project-list" */ './components/screens/screen-project-list')
 );
-const ScreenAbout = lazy(() => import('./components/screens/screen-about'));
-const ScreenProject = lazy(() => import('./components/screens/screen-project'));
+const ScreenAbout = lazy(() => import(/* webpackChunkName: "screen-about" */ './components/screens/screen-about'));
+const ScreenProject = lazy(() => import(/* webpackChunkName: "screen-project" */ './components/screens/screen-project'));
 const ScreenActivity = lazy(
-  () => import('./components/screens/screen-activity')
+  () => import(/* webpackChunkName: "screen-activity" */ './components/screens/screen-activity')
 );
 const ScreenAssessment = lazy(
-  () => import('./components/screens/screen-assessment')
+  () => import(/* webpackChunkName: "screen-assessment" */ './components/screens/screen-assessment')
 );
 import CookieBanner from './components/_commons/cookie-banner';
 const ScreenGuide = lazy(() => import('./components/screens/screen-guide'));
