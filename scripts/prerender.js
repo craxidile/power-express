@@ -511,6 +511,19 @@ const guideChunk = (() => {
   files.sort((a, b) => fs.statSync(path.join(dir, b)).size - fs.statSync(path.join(dir, a)).size);
   return files[0] ? `/static/js/${files[0]}` : null;
 })();
+// Each route's screen is a lazy chunk (named in App.tsx). Preload it from the HTML so it downloads
+// alongside main.js instead of after it runs.
+const assetFiles = require('../build/asset-manifest.json').files;
+const screenChunkFor = (p) => {
+  let name = null;
+  if (p === 'about') name = 'about';
+  else if (p === 'free-assessment') name = 'assessment';
+  else if (p === 'project') name = 'project-list';
+  else if (/^project\/\d+$/.test(p)) name = 'project';
+  else if (p === 'activity') name = 'activity-list';
+  else if (/^activity\/\d+$/.test(p)) name = 'activity';
+  return name && assetFiles[`screen-${name}.js`] ? assetFiles[`screen-${name}.js`] : null;
+};
 const guidePathSet = new Set(require('../src/config/guides.json').map((g) => g.path));
 const SR_ONLY = 'position:absolute;width:1px;height:1px;margin:-1px;padding:0;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0';
 // Same hero as the React front page (image + headline + button) so the first paint is styled
@@ -563,6 +576,7 @@ const renderPage = (template, page, org, website, service, isHome) => {
     ldScript('ld-organization', org),
     ldScript('ld-website', website),
     bootScript(isHome),
+    ...(screenChunkFor(p) ? [`<link rel="preload" as="script" href="${screenChunkFor(p)}"/>`] : []),
     ...(guideChunk && guidePathSet.has(p) ? [`<link rel="preload" as="script" href="${guideChunk}"/>`] : []),
     ...(isHome && homeHero
       ? [
