@@ -57,6 +57,7 @@ const NowLine = ({ locale }: { locale: string }) => {
 
 const SectionImpact = () => {
   const { locale = 'th', localizations = [], media } = useVmScreen();
+  const liveTenthMillions = useTicker((s) => Math.round(s.liveKwh / 1e5));
   const c = impactCopy(locale);
   const data = useImpact();
   const { ref, revealed } = useReveal<HTMLDivElement>('stats', 0.3);
@@ -80,12 +81,18 @@ const SectionImpact = () => {
               <h2 className="text-title-light text-sm lg:text-2xl font-medium uppercase">
                 {l(locale, localizations, 'front.title-impact')}
               </h2>
-              <h6 className="text-4xl lg:text-5xl font-medium leading-[1.2]">
+              <h3 className="text-4xl lg:text-5xl font-medium leading-[1.2]">
                 <TextLines
                   text={l(locale, localizations, 'front.cta-impact')}
                 />
-              </h6>
+              </h3>
               <p className="text-lg text-gray-excerpt">{c.excerpt}</p>
+              <p className="text-base text-gray-excerpt">
+                {c.installed(
+                  Math.round(data.sites),
+                  (data.kWp / 1000).toFixed(2)
+                )}
+              </p>
               <div className="pe-stats" ref={ref} data-revealed={revealed}>
                 <div className="pe-st pe-big">
                   <div className="pe-bar bg-cta-primary" />
@@ -93,7 +100,7 @@ const SectionImpact = () => {
                     <LiveFigure select={selKwh} reserve={8.9} />
                     <small>kWh</small>
                   </span>
-                  <span className="sr-only">{srMillions(data.kwh, locale)}</span>
+                  <span className="sr-only">{srMillions(liveTenthMillions * 1e5, locale)}</span>
                   <span className="pe-c">{c.kwh}</span>
                   <NowLine locale={locale} />
                 </div>

@@ -11,7 +11,7 @@ const ProjectDetailRow = (props: PropsWithChildren<ProjectDetailRowProps>) => {
   const { title, text, isCta, isLongText } = props;
   return (
     <div className="flex flex-col justify-start items-start">
-      <h6 className="title-pale text-xs uppercase text-title-pale">{title}</h6>
+      <span className="block title-pale text-xs uppercase text-title-pale">{title}</span>
       <p
         className={`line-clamp-2 title-pale text-sm ${!isCta ? '' : 'text-cta-primary'} ${!isLongText ? '' : 'min-h-10'}`}
       >

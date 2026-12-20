@@ -8,6 +8,7 @@ import {
   liveKwh,
   treeEquivalent,
 } from './impact-clock';
+import { portfolioFromImpact } from './portfolio';
 
 // One shared clock for every live figure on the page. Components subscribe once;
 // the ticker computes a snapshot per frame and the figures write their own text,
@@ -20,6 +21,7 @@ export interface ImpactSnapshot {
   daylight: boolean;
   kw: number;
   heroKwh: number;
+  liveKwh: number; // true live estimate, not eased: for screen-reader labels
   heroCo2: number;
   kwh: number;
   co2: number;
@@ -27,8 +29,10 @@ export interface ImpactSnapshot {
   cars: number;
   treesNow: number; // true equivalent, not eased: drives the drawing
   carsNow: number;
-  sites: number;
-  mw: number;
+  sites: number; // in operation (COD)
+  mw: number; // in operation (COD)
+  installedSites: number;
+  installedMw: number;
   ytd: number;
   easeEq: number;
 }
@@ -84,6 +88,7 @@ export const snapshot = (now = Date.now()): ImpactSnapshot => {
     daylight: c.daylight,
     kw: Math.round(c.kw / 10) * 10,
     heroKwh: kwhHero,
+    liveKwh: c.kwh,
     heroCo2: rising('heroCo2', Math.floor(co2Tonnes(data, c.kwh) * eHero)),
     kwh: kwhStats,
     co2: rising('co2', Math.floor(co2Tonnes(data, c.kwh) * eStats)),
@@ -91,8 +96,10 @@ export const snapshot = (now = Date.now()): ImpactSnapshot => {
     cars: rising('cars', Math.floor(carEquivalent(data, c.kwh) * eEq)),
     treesNow: treeEquivalent(data, c.kwh),
     carsNow: carEquivalent(data, c.kwh),
-    sites: Math.round(data.sites * eStats),
-    mw: Math.round((data.kWp / 10) * eStats) / 100,
+    sites: Math.round(portfolioFromImpact(data.sites, data.kWp).operatingSites * eStats),
+    mw: Math.round((portfolioFromImpact(data.sites, data.kWp).operatingKWp / 10) * eStats) / 100,
+    installedSites: data.sites,
+    installedMw: Math.round(data.kWp / 10) / 100,
     ytd: rising(
       'ytd',
       Math.floor((ytdBase + Math.max(0, c.kwh - data.kwh)) * eYr)

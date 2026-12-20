@@ -5,6 +5,7 @@ import { localizedDate } from '../../../utils/date-utils';
 import { Locale } from '../../../models/_commons/localized';
 import { Activity } from '../../../models/activity';
 import ActivityTag, { ActivityTagSize } from '../activity-tag';
+import { pickImage } from '../../../utils/image-utils';
 
 export interface MiniActivityBoxProps {
   locale?: Locale;
@@ -25,7 +26,7 @@ const MiniActivityBox = (props: PropsWithChildren<MiniActivityBoxProps>) => {
       <div className="gap-x-3 flex flex-row justify-start items-stretch">
         <div
           className="flex-1 max-w-[154px] aspect-[154/105]"
-          style={{ background: `url(${thumbnail}) no-repeat center/cover` }}
+          style={{ background: `url(${pickImage(thumbnail, 240)}) no-repeat center/cover` }}
         />
         <div className="gap-y-2 flex-1 flex flex-col justify-start items-stretch">
           {tag && (

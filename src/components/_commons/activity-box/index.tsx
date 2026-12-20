@@ -4,6 +4,7 @@ import { Link } from 'react-router-dom';
 import ActivityBoxDetails from '../activity-box-details';
 import { Locale } from '../../../models/_commons/localized';
 import { Activity } from '../../../models/activity';
+import { pickImage } from '../../../utils/image-utils';
 
 export interface ActivityBoxProps {
   locale?: Locale;
@@ -19,7 +20,7 @@ const ActivityBox = (props: PropsWithChildren<ActivityBoxProps>) => {
       <div className="flex flex-col justify-start items-stretch">
         <div
           className="aspect-[0.8291] bg-gray-300"
-          style={{ background: `url(${thumbnail}) no-repeat center/cover` }}
+          style={{ background: `url(${pickImage(thumbnail, 480)}) no-repeat center/cover` }}
         />
         <ActivityBoxDetails locale={locale} activity={activity} />
       </div>

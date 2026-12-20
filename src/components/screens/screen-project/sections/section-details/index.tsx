@@ -16,6 +16,12 @@ import ExtraList from '../../../../_commons/extra-list';
 import pageExtra from '../../../../../config/page-extra.json';
 import impact from '../../../../../config/impact.json';
 import { provinceOf } from '../../../../../utils/seo-utils';
+import {
+  codLabel,
+  installedEntries,
+  isOperating,
+  portfolioFromImpact,
+} from '../../../../../utils/portfolio';
 
 const SectionDetails = () => {
   const vmScreen = useVmScreen();
@@ -87,7 +93,14 @@ const SectionDetails = () => {
             />
             <ContentItem
               title={l(locale, localizations, 'project-box.completion')}
-              text={`${completion ?? 0}`}
+              text={
+                project && !isOperating(project.id)
+                  ? codLabel(
+                      installedEntries.find((e) => e.id === project.id)?.cod ?? '',
+                      locale
+                    )
+                  : `${completion ?? 0}`
+              }
             />
           </li>
         </ul>
@@ -150,6 +163,7 @@ const SectionDetails = () => {
     completion,
     energy,
     treesPlanted,
+    project,
   ]);
 
   const related = useMemo(() => {
@@ -162,8 +176,8 @@ const SectionDetails = () => {
     const kw = Math.round(Number(capacity || 0) * 100) / 100;
     const glance = kw
       ? locale === 'th'
-        ? `ระบบโซลาร์ขนาด ${kw} kW ของ ${localizedTitle}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${completion} เป็นหนึ่งใน ${impact.sites} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ`
-        : `This ${kw} kW system for ${localizedTitle}${prov ? ` in ${prov}` : ''} was completed in ${completion}. It is one of ${impact.sites} projects that Power Express designed, installed and maintains.`
+        ? `ระบบโซลาร์ขนาด ${kw} kW ของ ${localizedTitle}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${completion} เป็นหนึ่งใน ${portfolioFromImpact(impact.sites, impact.kWp).installedSites} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ`
+        : `This ${kw} kW system for ${localizedTitle}${prov ? ` in ${prov}` : ''} was completed in ${completion}. It is one of ${portfolioFromImpact(impact.sites, impact.kWp).installedSites} projects that Power Express designed, installed and maintains.`
       : '';
     const links: [string, string][] = [];
     if (caseStudy) links.push([x.caseStudy, caseStudy]);

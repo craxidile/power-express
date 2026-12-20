@@ -13,6 +13,7 @@ import {
 } from '../../../../_commons/impact-number';
 import { impactCopy } from '../section-impact/copy';
 import '../section-impact/impact.css';
+import { OPEN_IMPACT_EVENT, loadImpactSection } from '../section-impact/lazy';
 
 const selHeroKwh = (s: { heroKwh: number }) => s.heroKwh;
 const selHeroCo2 = (s: { heroCo2: number }) => s.heroCo2;
@@ -25,6 +26,8 @@ const ImpactChip = ({ locale }: { locale: string }) => {
   startStage('hero', true);
   const data = useImpact();
   const daylight = useTicker((s) => s.daylight);
+  // Same live value the visible counter reaches, rounded to 0.1 million so the label rarely changes.
+  const liveTenthMillions = useTicker((s) => Math.round(s.liveKwh / 1e5));
 
   useEffect(() => {
     loadImpact();
@@ -34,7 +37,15 @@ const ImpactChip = ({ locale }: { locale: string }) => {
     const el = document.getElementById('impact');
     if (!el) return;
     e.preventDefault();
+    // The section is a lazy chunk: start loading it now, show its reserved space straight away,
+    // and settle on the real section once it has rendered so the visitor never lands on blank space.
+    window.dispatchEvent(new Event(OPEN_IMPACT_EVENT));
     el.scrollIntoView({ behavior: reducedMotion() ? 'auto' : 'smooth' });
+    loadImpactSection().then(() =>
+      window.setTimeout(() => {
+        document.getElementById('impact')?.scrollIntoView({ behavior: 'auto' });
+      }, 350)
+    );
   }, []);
 
   return (
@@ -42,12 +53,12 @@ const ImpactChip = ({ locale }: { locale: string }) => {
       href="#impact"
       onClick={onClick}
       className={`pe-chip ${daylight ? 'pe-day' : 'pe-night'}`}
-      aria-label={`${c.chipLabel} ${srMillions(data.kwh, locale)}. ${c.chipAria}`}
     >
+      <span className="sr-only">{`${c.chipLabel} ${srMillions(liveTenthMillions * 1e5, locale)}. ${c.chipAria}`}</span>
       <span className="pe-dot" aria-hidden="true" />
       <span aria-hidden="true" className="pe-lbl">{c.chipLabel}</span>
       <span aria-hidden="true" className="pe-lbl-s">{c.chipLabelShort}</span>
-      <b>
+      <b aria-hidden="true">
         <LiveFigure select={selHeroKwh} reserve={8.9} /> kWh
       </b>
       <em aria-hidden="true">

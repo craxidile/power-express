@@ -6,7 +6,7 @@ import {
   useSearchParams,
 } from 'react-router-dom';
 
-import { randomWithDigits } from '../../../utils/number-utils';
+import { menuHref, scrollIfSamePage } from '../../../utils/menu-utils';
 import { p } from '../../../utils/path-utils';
 import { m } from '../../../utils/media-utils';
 import { useVmScreen } from '../../../stores/vm-screen';
@@ -146,7 +146,8 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
                     className={!isCta ? '' : 'font-semibold text-cta-primary'}
                   >
                     <Link
-                      to={`/${locale}/${url.replace(/\{\{random}}/g, String(randomWithDigits(8)))}`}
+                      to={menuHref(locale, url)}
+                      onClick={(e) => scrollIfSamePage(e, locale, url, pathname)}
                     >
                       <span className={!isSamePath(url) ? '' : 'underline'}>
                         {l(locale, localizations, title)}
@@ -156,7 +157,10 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
                 );
               })}
               <li>
-                <button onClick={onClickLocale}>
+                <button
+                  onClick={onClickLocale}
+                  aria-label={locale === 'th' ? 'Switch to English' : 'เปลี่ยนเป็นภาษาไทย'}
+                >
                   <span className="opacity-50">{locale.toUpperCase()}</span>
                 </button>
               </li>
@@ -189,7 +193,8 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
                   className={`py-4 ${!isCta ? '' : 'font-semibold text-cta-primary'}`}
                 >
                   <Link
-                    to={`/${locale}/${url.replace(/\{\{random}}/g, String(randomWithDigits(8)))}`}
+                    to={menuHref(locale, url)}
+                    onClick={(e) => scrollIfSamePage(e, locale, url, pathname)}
                   >
                     <span
                       className={`text-2xl ${!isSamePath(url) ? '' : 'font-semibold'}`}
@@ -204,7 +209,10 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
               <div className="h-px bg-sep-pale" />
             </li>
             <li>
-              <button onClick={onClickLocale}>
+              <button
+                  onClick={onClickLocale}
+                  aria-label={locale === 'th' ? 'Switch to English' : 'เปลี่ยนเป็นภาษาไทย'}
+                >
                 <span className="font-medium text-2xl">
                   {locale.toUpperCase()}
                 </span>

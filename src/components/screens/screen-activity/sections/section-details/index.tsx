@@ -9,6 +9,7 @@ import ActivityBoxDetails, {
 import SafeArea from '../../../../_commons/safe-area';
 import MiniActivityBox from '../../../../_commons/mini-activity-box';
 import TextLines from '../../../../_commons/text-lines';
+import { pickImage, bannerWidth } from '../../../../../utils/image-utils';
 
 const SectionDetails = () => {
   const { locale = 'th', localizations = [] } = useVmScreen();
@@ -39,13 +40,13 @@ const SectionDetails = () => {
               <div
                 className="hidden lg:block h-[644px]"
                 style={{
-                  background: `url(${bannerUrl}) no-repeat center/cover`,
+                  background: `url(${pickImage(bannerUrl, bannerWidth())}) no-repeat center/cover`,
                 }}
               />
               <img loading="lazy" decoding="async"
                 alt="Banner"
                 className="block lg:hidden w-full h-auto"
-                src={thumbnailUrl}
+                src={pickImage(thumbnailUrl, 480)}
               />
             </div>
           </div>

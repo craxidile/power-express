@@ -1,0 +1,6 @@
+{
+  "_note": "Single source for project status. Every project is 'operating' (in commercial operation, COD) unless listed here. 'installed' projects are built but not yet in commercial operation: they count in the installed totals, not in the operating totals, and not in generated kWh. kWp is used only while the project is missing from the project table (the table is read-only for the site); once the row exists, its own capacity is used. Project 20: installed, COD January 2027. Its kWp (615.5) is the dashboard installed total (8,834.3) minus the 22 operating projects (8,218.8). Remove the entry when the project reaches COD.",
+  "installed": [
+    { "id": 20, "cod": "2027-01", "kWp": 615.5 }
+  ]
+}

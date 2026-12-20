@@ -5,6 +5,7 @@ import { HeroBanner } from '../../../models/hero-banner';
 import TextLines from '../text-lines';
 
 import s from './styles.module.css';
+import { pickImage, bannerWidth } from '../../../utils/image-utils';
 
 export interface BusinessBannerProps {
   locale?: Locale;
@@ -22,7 +23,7 @@ const BusinessBanner = (props: PropsWithChildren<BusinessBannerProps>) => {
   return (
     <div
       className="embla__slide relative w-screen h-full flex flex-col justify-start items-stretch"
-      style={{ background: `url(${banner}) no-repeat center/cover` }}
+      style={{ background: `url(${pickImage(banner, bannerWidth())}) no-repeat center/cover` }}
     >
       <div className="absolute left-0 top-0 w-full h-full bg-gradient-to-b from-[rgba(0,0,0,0)] to-black" />
       <div className="relative w-full h-full px-6 py-10 lg:pt-[160px] lg:pb-[80px] flex flex-col justify-start items-stretch">

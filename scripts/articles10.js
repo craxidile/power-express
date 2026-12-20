@@ -1,4 +1,4 @@
-// Articles 10: a guide for small and mid-size factories (roughly 200 kW to 1.5 MW).
+// Articles 10: a guide for small and mid-size factories (factories of all sizes).
 // General educational content plus facts from published Power Express projects only:
 // no rates, savings or durations are stated.
 const published = '2026-12-19';
@@ -16,9 +16,9 @@ module.exports = [
     hero: ph(17, 'banner', 'ระบบโซลาร์รูฟท็อปบนโรงงานในสมุทรสาคร', 'A rooftop solar system on a factory in Samut Sakhon'),
     text: {
       th: {
-        title: 'โซลาร์ PPA สำหรับโรงงานขนาดเล็กและกลางในประเทศไทย (ระบบ 200 kW ถึง 1.5 MW)',
-        description: 'โรงงานที่ไม่ใช่รายใหญ่ก็ทำโซลาร์ PPA ได้ แนวทางเลือกขนาดระบบ สิ่งที่ผู้ให้บริการต้องตรวจ และตัวอย่างโครงการจริงของ Power Express ขนาด 200 kW ถึง 1.25 MWp',
-        intro: 'ผู้ให้บริการ PPA รายใหญ่จำนวนมากให้ความสำคัญกับโครงการระดับหลาย MW แต่โรงงานส่วนใหญ่ในประเทศไทยมีหลังคาและการใช้ไฟที่เหมาะกับระบบประมาณ 200 kW ถึง 1.5 MW หน้านี้อธิบายว่าโรงงานขนาดนี้ทำ PPA ได้หรือไม่ ต้องเตรียมอะไร และควรถามผู้ให้บริการว่าอย่างไร',
+        title: 'โซลาร์ PPA สำหรับโรงงานขนาดเล็กและกลางในประเทศไทย',
+        description: 'โรงงานที่ไม่ใช่รายใหญ่ก็ทำโซลาร์ PPA ได้ แนวทางเลือกขนาดระบบ สิ่งที่ผู้ให้บริการต้องตรวจ และตัวอย่างโครงการจริงของ Power Express ขนาดประมาณ 200 kW ถึง 1.25 MWp',
+        intro: 'ผู้ให้บริการ PPA รายใหญ่จำนวนมากให้ความสำคัญกับโครงการระดับหลาย MW แต่โรงงานส่วนใหญ่ในประเทศไทยมีหลังคาและการใช้ไฟที่เหมาะกับระบบขนาดเล็กถึงกลาง หน้านี้อธิบายว่าโรงงานขนาดนี้ทำ PPA ได้หรือไม่ ต้องเตรียมอะไร และควรถามผู้ให้บริการว่าอย่างไร',
         sections: [
           {
             heading: 'โรงงานขนาดเล็กและกลางทำ PPA ได้หรือไม่',
@@ -62,15 +62,15 @@ module.exports = [
         ],
         faq: [
           { q: 'โรงงานเล็กทำ PPA คุ้มหรือไม่', a: 'ขึ้นกับการใช้ไฟกลางวัน สภาพหลังคา และเงื่อนไขในสัญญา เราประเมินให้ฟรีจากบิลค่าไฟของท่าน' },
-          { q: 'ระบบขนาดเท่าไรที่เหมาะกับโรงงานขนาดกลาง', a: 'โครงการของเรามีตั้งแต่ประมาณ 50 kW ถึงมากกว่า 1.2 MW โรงงานขนาดกลางมักอยู่ในช่วงประมาณ 200 kW ถึง 1.5 MW ขนาดที่เหมาะต้องดูจากการใช้ไฟกลางวันของท่าน' },
+          { q: 'ระบบขนาดเท่าไรที่เหมาะกับโรงงานขนาดกลาง', a: 'โครงการของเรามีตั้งแต่ประมาณ 50 kW ถึง 1.25 MW และออกแบบได้ทุกขนาด ขนาดที่เหมาะต้องดูจากการใช้ไฟกลางวันของท่าน' },
           { q: 'ต้องลงทุนเองหรือไม่', a: 'ภายใต้ PPA ผู้ให้บริการเป็นผู้ลงทุนและดูแลระบบ ท่านจ่ายเฉพาะค่าไฟโซลาร์ตามสัญญา และกรรมสิทธิ์ระบบโอนให้ท่านเมื่อครบสัญญา' },
         ],
         cta: cta.th,
       },
       en: {
-        title: 'Solar PPA for small and mid-size factories in Thailand (200 kW to 1.5 MW)',
+        title: 'Solar PPA for small and mid-size factories in Thailand',
         description: 'Factories that are not the largest can use a solar PPA too. How to size the system, what a provider must check, and real Power Express projects from 200 kW to 1.25 MWp.',
-        intro: 'Many large PPA providers focus on multi-megawatt projects, but most factories in Thailand have roofs and daytime loads suited to systems of roughly 200 kW to 1.5 MW. This page explains whether a factory of that size can use a PPA, what to prepare, and what to ask a provider.',
+        intro: 'Many large PPA providers focus on multi-megawatt projects, but most factories in Thailand have roofs and daytime loads suited to small and mid-size systems. This page explains whether a factory of that size can use a PPA, what to prepare, and what to ask a provider.',
         sections: [
           {
             heading: 'Can a small or mid-size factory use a PPA?',
@@ -114,7 +114,7 @@ module.exports = [
         ],
         faq: [
           { q: 'Is a PPA worthwhile for a small factory?', a: 'It depends on daytime consumption, roof condition and the contract terms. We assess your bill for free.' },
-          { q: 'What system size suits a mid-size factory?', a: 'Our projects range from about 50 kW to over 1.2 MW. Mid-size factories often fall in the range of about 200 kW to 1.5 MW. The right size depends on your daytime load.' },
+          { q: 'What system size suits a mid-size factory?', a: 'Our projects range from about 50 kW to 1.25 MW, and we design systems of any size. The right size depends on your daytime load.' },
           { q: 'Do I have to invest anything?', a: 'Under a PPA the provider funds and maintains the system. You pay only for the solar electricity at the contract rate, and ownership transfers to you at the end of the term.' },
         ],
         cta: cta.en,

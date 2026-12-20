@@ -22,6 +22,7 @@ const copy = {
     co2: 'ตัน CO₂ ที่ลดการปล่อยได้',
     sites: 'โครงการที่เปิดดำเนินการแล้ว (COD)',
     mw: 'กำลังการผลิตที่เปิดดำเนินการแล้ว',
+    installed: (sites: number, mw: string) => `ติดตั้งแล้ว ${sites} โครงการ รวม ${mw} MW`,
     mapAlt: (provinces: string) =>
       `แผนที่ประเทศไทย จังหวัดที่มีโครงการแสดงเป็นสีส้ม: ${provinces}`,
     mapCaption: (sites: number, provinces: number) =>
@@ -66,6 +67,7 @@ const copy = {
     co2: 'tonnes of CO₂ avoided',
     sites: 'sites in operation (COD)',
     mw: 'capacity in operation',
+    installed: (sites: number, mw: string) => `${sites} projects installed, ${mw} MW in total`,
     mapAlt: (provinces: string) =>
       `Map of Thailand; provinces with our sites are shown in orange: ${provinces}`,
     mapCaption: (sites: number, provinces: number) =>

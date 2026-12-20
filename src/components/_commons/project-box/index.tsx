@@ -6,6 +6,8 @@ import { Project } from '../../../models/project';
 import { useVmScreen } from '../../../stores/vm-screen';
 import ProjectDetailRow from '../project-detail-row';
 import { l } from '../../../utils/localization-utils';
+import { codLabel, installedEntries, isOperating } from '../../../utils/portfolio';
+import { pickImage } from '../../../utils/image-utils';
 
 export interface ProjectBoxProps {
   locale?: Locale;
@@ -61,7 +63,7 @@ const ProjectBox = (props: PropsWithChildren<ProjectBoxProps>) => {
       <div className="h-full flex flex-col justify-start items-stretch">
         <div
           className="flex-shrink-0 aspect-[0.8291] bg-gray-300"
-          style={{ background: `url(${thumbnail}) no-repeat center/cover` }}
+          style={{ background: `url(${pickImage(thumbnail, 480)}) no-repeat center/cover` }}
         />
         <h2 className="flex-shrink-0 block mt-6 text-3hxl font-medium leading-[1.2]">
           {localizedTitle}
@@ -96,7 +98,14 @@ const ProjectBox = (props: PropsWithChildren<ProjectBoxProps>) => {
           <li>
             <ProjectDetailRow
               title={l(locale, localizations, 'project-box.completion')}
-              text={`${completion}`}
+              text={
+                isOperating(id)
+                  ? `${completion}`
+                  : codLabel(
+                      installedEntries.find((e) => e.id === id)?.cod ?? '',
+                      locale
+                    )
+              }
             />
           </li>
         </ul>

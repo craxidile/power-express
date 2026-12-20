@@ -2,6 +2,7 @@ import facts from '../../../../../config/company-facts.json';
 import impact from '../../../../../config/impact.json';
 import { useVmScreen } from '../../../../../stores/vm-screen';
 import SafeArea from '../../../../_commons/safe-area';
+import { portfolioFromImpact } from '../../../../../utils/portfolio';
 
 const T = {
   th: {
@@ -14,8 +15,8 @@ const T = {
     expValue: (y: string) => `มากกว่า ${y.replace('+', '')} ปี`,
     ceo: 'ผู้บริหาร',
     track: 'ผลงาน',
-    trackValue: (s: number, mw: string) =>
-      `${s} โครงการ กำลังติดตั้งรวมประมาณ ${mw} เมกะวัตต์`,
+    trackValue: (s: number, mw: string, op: number) =>
+      `${s} โครงการ ติดตั้งรวมประมาณ ${mw} เมกะวัตต์ เดินระบบแล้ว ${op} โครงการ`,
     address: 'ที่อยู่',
     contact: 'ติดต่อ',
   },
@@ -29,8 +30,8 @@ const T = {
     expValue: (y: string) => `${y} years`,
     ceo: 'Leadership',
     track: 'Track record',
-    trackValue: (s: number, mw: string) =>
-      `${s} projects, about ${mw} MW installed`,
+    trackValue: (s: number, mw: string, op: number) =>
+      `${s} projects installed, about ${mw} MW in total; ${op} in operation`,
     address: 'Address',
     contact: 'Contact',
   },
@@ -39,7 +40,8 @@ const T = {
 const SectionCompanyFacts = () => {
   const { locale = 'th' } = useVmScreen();
   const t = T[locale];
-  const mw = (impact.kWp / 1000).toFixed(1);
+  const port = portfolioFromImpact(impact.sites, impact.kWp);
+  const mw = (port.installedKWp / 1000).toFixed(1);
   const rows: [string, React.ReactNode][] = [
     [t.legal, facts.legalName[locale]],
     [t.reg, facts.registrationNo],
@@ -60,7 +62,7 @@ const SectionCompanyFacts = () => {
         )
       </>,
     ],
-    [t.track, t.trackValue(impact.sites, mw)],
+    [t.track, t.trackValue(port.installedSites, mw, port.operatingSites)],
     [t.address, facts.address[locale]],
     [
       t.contact,
