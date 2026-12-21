@@ -346,6 +346,34 @@ const nav = (l) => {
 
 const pageExtra = require('../src/config/page-extra.json');
 
+// Project list as a summary line plus a table (project, province, kW, year completed), built
+// only from the project table, so search engines and answer engines can quote the portfolio.
+const portfolioTable = (projects, l) => {
+  const th = l === 'th';
+  const rows = projects.map((pr) => ({
+    id: pr.id,
+    name: plain(loc(pr.title, l)),
+    prov: provinceOf(pr, l),
+    kw: Number(pr.capacity || 0),
+    year: pr.completion,
+  }));
+  const totalKw = rows.reduce((a, r) => a + r.kw, 0);
+  const provs = new Set(rows.map((r) => r.prov).filter(Boolean));
+  const years = rows.map((r) => Number(r.year)).filter(Boolean);
+  const fmt = (n) => (Math.round(n * 100) / 100).toLocaleString('en-US');
+  const summary = th
+    ? `โครงการที่เดินระบบแล้ว ${rows.length} โครงการ รวมประมาณ ${fmt(totalKw)} kW ใน ${provs.size} จังหวัด แล้วเสร็จระหว่างปี ${Math.min(...years)}–${Math.max(...years)}`
+    : `${rows.length} operating projects, about ${fmt(totalKw)} kW in total, across ${provs.size} provinces, completed ${Math.min(...years)}–${Math.max(...years)}.`;
+  const head = th ? ['โครงการ', 'จังหวัด', 'กำลังติดตั้ง (kW)', 'ปีที่แล้วเสร็จ'] : ['Project', 'Province', 'Capacity (kW)', 'Completed'];
+  return `<p>${esc(summary)}</p><table><thead><tr>${head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${rows
+    .map(
+      (r) =>
+        `<tr><td><a href="${url(l, `project/${r.id}`)}">${esc(r.name)}</a></td><td>${esc(r.prov)}</td><td>${esc(fmt(r.kw))}</td><td>${esc(r.year)}</td></tr>`
+    )
+    .join('')}</tbody></table>`;
+};
+
+
 // "How your PPA rate is set" box (src/config/rate-box.json): visible text for crawlers that
 // do not run JavaScript, plus a FAQPage entry so answer engines can quote it.
 const rateBox = require('../src/config/rate-box.json');
@@ -744,7 +772,7 @@ const writePage = (rel, html) => {
           })),
         },
       ],
-      bodyHtml: `<h1>${esc(seoText.projects[l].title)}</h1><p>${esc(seoText.projects[l].description)}</p>${projectList(projects, l)}`,
+      bodyHtml: `<h1>${esc(seoText.projects[l].title)}</h1><p>${esc(seoText.projects[l].description)}</p>${portfolioTable(projects, l)}`,
     });
 
     pages.push({
