@@ -1,4 +1,5 @@
 import { FormEvent, ReactNode, useState } from 'react';
+import { Link } from 'react-router-dom';
 
 import { useVmScreen } from '../../../stores/vm-screen';
 import { leadText } from '../../../config/lead-text';
@@ -28,9 +29,37 @@ const Field = (props: { label: string; hint?: string; children: ReactNode }) => 
   </label>
 );
 
+const rateText = {
+  th: {
+    title: 'อัตราค่าไฟ PPA ของคุณกำหนดอย่างไร',
+    lead: 'คุณจ่ายเฉพาะไฟที่ระบบโซลาร์ผลิตและคุณใช้จริง ตามอัตราที่ระบุในสัญญา ส่วนที่เหลือซื้อจากการไฟฟ้าตามปกติ อัตราไม่ได้เป็นตัวเลขเดียวสำหรับทุกโรงงาน แต่อ้างอิงจาก:',
+    points: [
+      'อัตราค่าไฟของการไฟฟ้าที่โรงงานคุณใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) เป็นตัวเทียบหลัก',
+      'ต้นทุนของระบบ ซึ่งขึ้นกับขนาด ชนิดหลังคา และงานโครงสร้าง',
+      'ปริมาณไฟโซลาร์ที่โรงงานใช้ได้จริงในช่วงกลางวัน',
+      'อายุสัญญาและเงื่อนไขเมื่อครบสัญญา',
+    ],
+    outro: 'ส่งบิลค่าไฟมา แล้วเราจะประเมินให้ฟรีภายใน 48 ชั่วโมงทำการ ตัวเลขจริงของคุณจะอยู่ในรายงานประเมิน ไม่มีค่าใช้จ่าย',
+    link: 'อ่านรายละเอียดวิธีกำหนดอัตรา PPA',
+  },
+  en: {
+    title: 'How your PPA rate is set',
+    lead: 'You pay only for the electricity the solar system produces and your factory uses, at the rate written in the contract. Anything extra still comes from the utility as usual. There is no single rate for every factory; it is based on:',
+    points: [
+      'Your current utility tariff (business type, voltage and TOU), the main benchmark',
+      'The cost of the system, which depends on size, roof type and structural work',
+      'How much of the solar output your site can use in the daytime',
+      'The contract term and what happens at the end of it',
+    ],
+    outro: 'Send your electricity bill and we will assess it free of charge within 48 business hours. Your actual figures are in the assessment report, at no cost.',
+    link: 'Read how a PPA rate is set',
+  },
+};
+
 const ScreenAssessment = () => {
   const { locale = 'th' } = useVmScreen();
   const t = leadText[locale];
+  const rate = rateText[locale];
 
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -118,6 +147,31 @@ const ScreenAssessment = () => {
               </p>
               <LineButton place="assessment" className="self-start px-6 py-3 text-base" />
             </div>
+
+            <section
+              aria-labelledby="rate-title"
+              className="p-6 lg:p-8 rounded-2xl bg-white border border-sep-smoke flex flex-col justify-start items-stretch gap-y-4"
+            >
+              <h2 id="rate-title" className="text-xl lg:text-2xl font-medium text-title-dark">
+                {rate.title}
+              </h2>
+              <p className="text-base text-gray-content">{rate.lead}</p>
+              <ul className="flex flex-col gap-y-2">
+                {rate.points.map((point) => (
+                  <li key={point} className="flex flex-row items-start gap-x-3 text-base text-gray-content">
+                    <span aria-hidden="true" className="mt-2 w-2 h-2 shrink-0 rounded-full bg-green-tag" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-base text-gray-content">{rate.outro}</p>
+              <Link
+                to={`/${locale}/guides/how-solar-ppa-electricity-rate-is-set-thailand`}
+                className="self-start text-base font-medium text-green-bullet underline"
+              >
+                {rate.link}
+              </Link>
+            </section>
 
             {done ? (
               <div

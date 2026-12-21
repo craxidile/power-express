@@ -913,7 +913,7 @@ const writePage = (rel, html) => {
     '',
     `> ${seoText.front.en.description}`,
     '',
-    `${legalName.th} / ${legalName.en} provides rooftop solar PPA (power purchase agreement) for factories and businesses in Thailand. The provider invests in, installs and maintains the system; the customer pays only for electricity produced under the contract. Free assessment: send an electricity bill and receive a report within 48 hours. Contact: admin@powerexpress1980.com, 082-096-6595, 444 MBK Tower 11th Floor, Phaya Thai Road, Pathum Wan, Bangkok 10330. Pages are available in Thai (/th) and English (/en).`,
+    `${legalName.th} / ${legalName.en} provides rooftop solar PPA (power purchase agreement) for factories and businesses in Thailand. The provider invests in, installs and maintains the system; the customer pays only for electricity produced under the contract. Free assessment: send an electricity bill and receive a report within 48 hours. Contact: am@powerexpress1980.com, 082-096-6595, 444 MBK Tower 11th Floor, Phaya Thai Road, Pathum Wan, Bangkok 10330. Pages are available in Thai (/th) and English (/en).`,
     '',
     '## Facts',
     pageExtra.glance.en.text,

@@ -138,8 +138,8 @@ const autoReply = async (lead: Record<string, unknown>) => {
     ? "Power Express ได้รับข้อมูลของคุณแล้ว"
     : "Power Express has received your request";
   const html = th
-    ? `<p>เรียน ${esc(lead.name)}</p><p>ขอบคุณที่ส่งข้อมูลเพื่อประเมินโซลาร์รูฟท็อปฟรี ทีมงานจะติดต่อกลับโดยเร็วที่สุด และส่งรายงานประเมินภายใน 48 ชั่วโมงทำการ</p><p>หากต้องการติดต่อด่วน โทร 082-096-6595 หรืออีเมล admin@powerexpress1980.com</p><p>บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด</p>`
-    : `<p>Dear ${esc(lead.name)},</p><p>Thank you for requesting a free rooftop solar assessment. Our team will contact you shortly and send your assessment within 48 business hours.</p><p>For anything urgent, call 082-096-6595 or email admin@powerexpress1980.com.</p><p>Powerexpress1980 Company Limited</p>`;
+    ? `<p>เรียน ${esc(lead.name)}</p><p>ขอบคุณที่ส่งข้อมูลเพื่อประเมินโซลาร์รูฟท็อปฟรี ทีมงานจะติดต่อกลับโดยเร็วที่สุด และส่งรายงานประเมินภายใน 48 ชั่วโมงทำการ</p><p>หากต้องการติดต่อด่วน โทร 082-096-6595 หรืออีเมล am@powerexpress1980.com</p><p>บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด</p>`
+    : `<p>Dear ${esc(lead.name)},</p><p>Thank you for requesting a free rooftop solar assessment. Our team will contact you shortly and send your assessment within 48 business hours.</p><p>For anything urgent, call 082-096-6595 or email am@powerexpress1980.com.</p><p>Powerexpress1980 Company Limited</p>`;
   try {
     const res = await fetch("https://api.resend.com/emails", {
       method: "POST",
@@ -147,7 +147,7 @@ const autoReply = async (lead: Record<string, unknown>) => {
       body: JSON.stringify({
         from,
         to: [email],
-        reply_to: "admin@powerexpress1980.com",
+        reply_to: "am@powerexpress1980.com",
         subject,
         html,
       }),

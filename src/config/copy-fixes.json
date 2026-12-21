@@ -5,7 +5,8 @@
     ["โซล่า", "โซลา"],
     ["Our experience team", "Our experienced team"],
     ["All right reserved", "All rights reserved"],
-    ["Headquarter(?!s)", "Headquarters"]
+    ["Headquarter(?!s)", "Headquarters"],
+    ["admin@powerexpress1980\\.com", "am@powerexpress1980.com"]
   ],
   "localizations": {
     "about.caption-established": { "th": "ก่อตั้ง" },
