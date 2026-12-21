@@ -33,7 +33,7 @@ const PartnerStrip = (props: PropsWithChildren<PartnerStripProps>) => {
     (partners: Partner[]) => {
       return (
         <ul
-          key={partners[0]?.id ?? Math.random()}
+          key={partners.map((x) => x.id).join('-')}
           className={`embla__slide w-full gap-6 grid grid-cols-3 lg:grid-cols-5 justify-center`}
         >
           {partners.map((partner) => {
@@ -42,7 +42,7 @@ const PartnerStrip = (props: PropsWithChildren<PartnerStripProps>) => {
             return (
               // every logo on the same white square tile, whatever background its image has
               <li
-                key={id}
+                key={`${id}`}
                 className="relative aspect-square bg-white ring-1 ring-black/5 p-3 lg:p-5 flex flex-col justify-center items-center"
               >
                 <img loading="lazy" decoding="async"
@@ -72,9 +72,13 @@ const PartnerStrip = (props: PropsWithChildren<PartnerStripProps>) => {
           {[...Array(Math.ceil(partners.length / itemsPerCard))].map(
             (_, index) => {
               const start = index * itemsPerCard;
-              return createPartnerList(
-                partners.slice(start, start + itemsPerCard)
+              // Fill a short last page from the start of the list, so no slide shows one
+              // lonely logo and a wide empty row.
+              const page = Array.from(
+                { length: itemsPerCard },
+                (_, i) => partners[(start + i) % partners.length]
               );
+              return createPartnerList(page);
             }
           )}
         </div>
