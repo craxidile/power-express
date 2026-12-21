@@ -9590,6 +9590,370 @@
     }
   },
   {
+    "slug": "industry-textiles-garments",
+    "path": "industries/textiles-garments",
+    "kind": "industry",
+    "text": {
+      "th": {
+        "title": "โซลาร์รูฟท็อปสำหรับโรงงานสิ่งทอและเครื่องนุ่งห่ม",
+        "description": "โซลาร์รูฟท็อป PPA สำหรับโรงงานสิ่งทอและเครื่องนุ่งห่ม: ลักษณะการใช้ไฟที่เหมาะ สิ่งที่ต้องตรวจสอบก่อนติดตั้ง และวิธีขอรับรายงานประเมินฟรี",
+        "intro": "โรงงานสิ่งทอและเย็บผ้ามักทำงานกะกลางวัน มีเครื่องจักรและระบบปรับอากาศทำงานต่อเนื่อง และมีหลังคาโรงงานกว้าง จึงเหมาะกับการใช้ไฟจากโซลาร์ในช่วงกลางวัน หน้านี้สรุปสิ่งที่ควรพิจารณาก่อนติดตั้งโซลาร์รูฟท็อปแบบ PPA ซึ่งผู้ให้บริการลงทุนติดตั้งและดูแลระบบ โดยไม่ต้องลงทุนก้อนแรก",
+        "sections": [
+          {
+            "heading": "ทำไมเหมาะกับการใช้โซลาร์",
+            "body": [
+              "โรงงานสิ่งทอและเย็บผ้ามักทำงานกะกลางวัน มีเครื่องจักรและระบบปรับอากาศทำงานต่อเนื่อง และมีหลังคาโรงงานกว้าง จึงเหมาะกับการใช้ไฟจากโซลาร์ในช่วงกลางวัน"
+            ]
+          },
+          {
+            "heading": "สิ่งที่ควรตรวจสอบก่อนติดตั้ง",
+            "body": [],
+            "bullets": [
+              "กราฟโหลดรายชั่วโมงของสายการผลิตและระบบปรับอากาศ",
+              "โครงสร้างหลังคาและอายุของแผ่นหลังคา",
+              "ข้อกำหนดด้านพลังงานสะอาดจากแบรนด์ผู้ซื้อ"
+            ]
+          },
+          {
+            "heading": "ข้อมูลที่ใช้ประเมิน",
+            "body": [],
+            "bullets": [
+              "บิลค่าไฟย้อนหลังอย่างน้อย 12 เดือน",
+              "ข้อมูลพื้นที่และโครงสร้างหลังคา",
+              "เอกสารกรรมสิทธิ์อาคารหรือสัญญาเช่า"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "โซลาร์รูฟท็อป PPA เหมาะกับโรงงานสิ่งทอและเครื่องนุ่งห่มหรือไม่",
+            "a": "ขึ้นกับโหลดไฟฟ้า หลังคา และสัญญาของแต่ละแห่ง ส่งบิลค่าไฟให้เราเพื่อรับรายงานประเมินฟรีภายใน 48 ชั่วโมง"
+          },
+          {
+            "q": "ต้องลงทุนเองหรือไม่",
+            "a": "ในรูปแบบ PPA ผู้ให้บริการเป็นผู้ลงทุนติดตั้งระบบ ผู้ใช้ไฟไม่ต้องจ่ายเงินลงทุนก้อนแรก รายละเอียดขึ้นกับสัญญา"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Rooftop Solar for Textile and Garment Factories",
+        "description": "Rooftop solar PPA for textile and garment factories: what makes the load a good fit, what to check before installing, and how to get a free assessment.",
+        "intro": "Textile and sewing plants often run daytime shifts with machinery and air conditioning working continuously, and they have wide roofs, so a good share of solar output can be used on site. This page covers what to consider before a rooftop solar PPA, where the provider funds and maintains the system so you need no upfront capital.",
+        "sections": [
+          {
+            "heading": "Why it can suit solar",
+            "body": [
+              "Textile and sewing plants often run daytime shifts with machinery and air conditioning working continuously, and they have wide roofs, so a good share of solar output can be used on site."
+            ]
+          },
+          {
+            "heading": "What to check before installing",
+            "body": [],
+            "bullets": [
+              "hourly load profile of production lines and air conditioning",
+              "roof structure and the age of the roof sheets",
+              "clean-energy requirements from brand buyers"
+            ]
+          },
+          {
+            "heading": "What we need to assess your site",
+            "body": [],
+            "bullets": [
+              "at least 12 months of electricity bills",
+              "roof area and structure details",
+              "proof of building ownership or the lease"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a rooftop solar PPA right for textile and garment factories?",
+            "a": "It depends on each site’s load, roof and contract. Send us your bill and get a free assessment within 48 hours."
+          },
+          {
+            "q": "Do I have to invest?",
+            "a": "Under a PPA the provider funds the installation, so there is no upfront capital. Details depend on the contract."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
+    "slug": "industry-metal-machinery",
+    "path": "industries/metal-machinery",
+    "kind": "industry",
+    "text": {
+      "th": {
+        "title": "โซลาร์รูฟท็อปสำหรับโรงงานโลหะและเครื่องจักรกล",
+        "description": "โซลาร์รูฟท็อป PPA สำหรับโรงงานโลหะและเครื่องจักรกล: ลักษณะการใช้ไฟที่เหมาะ สิ่งที่ต้องตรวจสอบก่อนติดตั้ง และวิธีขอรับรายงานประเมินฟรี",
+        "intro": "โรงงานโลหะ ปั๊มขึ้นรูป และเครื่องจักรกลใช้ไฟฟ้าสูงในช่วงเวลาทำงาน มักมีอาคารโรงงานโครงสร้างเหล็กที่มีพื้นที่หลังคามาก หน้านี้สรุปสิ่งที่ควรพิจารณาก่อนติดตั้งโซลาร์รูฟท็อปแบบ PPA ซึ่งผู้ให้บริการลงทุนติดตั้งและดูแลระบบ โดยไม่ต้องลงทุนก้อนแรก",
+        "sections": [
+          {
+            "heading": "ทำไมเหมาะกับการใช้โซลาร์",
+            "body": [
+              "โรงงานโลหะ ปั๊มขึ้นรูป และเครื่องจักรกลใช้ไฟฟ้าสูงในช่วงเวลาทำงาน มักมีอาคารโรงงานโครงสร้างเหล็กที่มีพื้นที่หลังคามาก"
+            ]
+          },
+          {
+            "heading": "สิ่งที่ควรตรวจสอบก่อนติดตั้ง",
+            "body": [],
+            "bullets": [
+              "ความสามารถของโครงสร้างเหล็กในการรับน้ำหนักแผง",
+              "ภาระไฟที่ผันผวนจากเครื่องจักรหนัก",
+              "ระยะห่างจากปล่องหรือเครื่องดูดอากาศที่ทำให้เกิดเงา"
+            ]
+          },
+          {
+            "heading": "ข้อมูลที่ใช้ประเมิน",
+            "body": [],
+            "bullets": [
+              "บิลค่าไฟย้อนหลังอย่างน้อย 12 เดือน",
+              "ข้อมูลพื้นที่และโครงสร้างหลังคา",
+              "เอกสารกรรมสิทธิ์อาคารหรือสัญญาเช่า"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "โซลาร์รูฟท็อป PPA เหมาะกับโรงงานโลหะและเครื่องจักรกลหรือไม่",
+            "a": "ขึ้นกับโหลดไฟฟ้า หลังคา และสัญญาของแต่ละแห่ง ส่งบิลค่าไฟให้เราเพื่อรับรายงานประเมินฟรีภายใน 48 ชั่วโมง"
+          },
+          {
+            "q": "ต้องลงทุนเองหรือไม่",
+            "a": "ในรูปแบบ PPA ผู้ให้บริการเป็นผู้ลงทุนติดตั้งระบบ ผู้ใช้ไฟไม่ต้องจ่ายเงินลงทุนก้อนแรก รายละเอียดขึ้นกับสัญญา"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Rooftop Solar for Metal and Machinery Factories",
+        "description": "Rooftop solar PPA for metal and machinery factories: what makes the load a good fit, what to check before installing, and how to get a free assessment.",
+        "intro": "Metal-working, stamping and machinery plants draw high power during working hours and often have large steel-frame buildings with plenty of roof area. This page covers what to consider before a rooftop solar PPA, where the provider funds and maintains the system so you need no upfront capital.",
+        "sections": [
+          {
+            "heading": "Why it can suit solar",
+            "body": [
+              "Metal-working, stamping and machinery plants draw high power during working hours and often have large steel-frame buildings with plenty of roof area."
+            ]
+          },
+          {
+            "heading": "What to check before installing",
+            "body": [],
+            "bullets": [
+              "load capacity of the steel structure for panels",
+              "fluctuating load from heavy machines",
+              "shading from stacks and exhaust fans"
+            ]
+          },
+          {
+            "heading": "What we need to assess your site",
+            "body": [],
+            "bullets": [
+              "at least 12 months of electricity bills",
+              "roof area and structure details",
+              "proof of building ownership or the lease"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a rooftop solar PPA right for metal and machinery factories?",
+            "a": "It depends on each site’s load, roof and contract. Send us your bill and get a free assessment within 48 hours."
+          },
+          {
+            "q": "Do I have to invest?",
+            "a": "Under a PPA the provider funds the installation, so there is no upfront capital. Details depend on the contract."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
+    "slug": "industry-electronics-components",
+    "path": "industries/electronics-components",
+    "kind": "industry",
+    "text": {
+      "th": {
+        "title": "โซลาร์รูฟท็อปสำหรับโรงงานอิเล็กทรอนิกส์และชิ้นส่วน",
+        "description": "โซลาร์รูฟท็อป PPA สำหรับโรงงานอิเล็กทรอนิกส์และชิ้นส่วน: ลักษณะการใช้ไฟที่เหมาะ สิ่งที่ต้องตรวจสอบก่อนติดตั้ง และวิธีขอรับรายงานประเมินฟรี",
+        "intro": "โรงงานอิเล็กทรอนิกส์ใช้ไฟต่อเนื่องและมีห้องสะอาดกับระบบทำความเย็น และลูกค้าระดับโลกมักขอข้อมูลการลดการปล่อยก๊าซเรือนกระจก หน้านี้สรุปสิ่งที่ควรพิจารณาก่อนติดตั้งโซลาร์รูฟท็อปแบบ PPA ซึ่งผู้ให้บริการลงทุนติดตั้งและดูแลระบบ โดยไม่ต้องลงทุนก้อนแรก",
+        "sections": [
+          {
+            "heading": "ทำไมเหมาะกับการใช้โซลาร์",
+            "body": [
+              "โรงงานอิเล็กทรอนิกส์ใช้ไฟต่อเนื่องและมีห้องสะอาดกับระบบทำความเย็น และลูกค้าระดับโลกมักขอข้อมูลการลดการปล่อยก๊าซเรือนกระจก"
+            ]
+          },
+          {
+            "heading": "สิ่งที่ควรตรวจสอบก่อนติดตั้ง",
+            "body": [],
+            "bullets": [
+              "ความต่อเนื่องของไฟฟ้าและคุณภาพไฟ",
+              "ข้อกำหนดการรายงานการปล่อยก๊าซเรือนกระจกจากลูกค้า",
+              "พื้นที่หลังคาเทียบกับโหลดทั้งหมดของโรงงาน"
+            ]
+          },
+          {
+            "heading": "ข้อมูลที่ใช้ประเมิน",
+            "body": [],
+            "bullets": [
+              "บิลค่าไฟย้อนหลังอย่างน้อย 12 เดือน",
+              "ข้อมูลพื้นที่และโครงสร้างหลังคา",
+              "เอกสารกรรมสิทธิ์อาคารหรือสัญญาเช่า"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "โซลาร์รูฟท็อป PPA เหมาะกับโรงงานอิเล็กทรอนิกส์และชิ้นส่วนหรือไม่",
+            "a": "ขึ้นกับโหลดไฟฟ้า หลังคา และสัญญาของแต่ละแห่ง ส่งบิลค่าไฟให้เราเพื่อรับรายงานประเมินฟรีภายใน 48 ชั่วโมง"
+          },
+          {
+            "q": "ต้องลงทุนเองหรือไม่",
+            "a": "ในรูปแบบ PPA ผู้ให้บริการเป็นผู้ลงทุนติดตั้งระบบ ผู้ใช้ไฟไม่ต้องจ่ายเงินลงทุนก้อนแรก รายละเอียดขึ้นกับสัญญา"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Rooftop Solar for Electronics and Components Factories",
+        "description": "Rooftop solar PPA for electronics and components factories: what makes the load a good fit, what to check before installing, and how to get a free assessment.",
+        "intro": "Electronics plants run around the clock with clean rooms and cooling, and global customers often ask for greenhouse-gas reduction data. This page covers what to consider before a rooftop solar PPA, where the provider funds and maintains the system so you need no upfront capital.",
+        "sections": [
+          {
+            "heading": "Why it can suit solar",
+            "body": [
+              "Electronics plants run around the clock with clean rooms and cooling, and global customers often ask for greenhouse-gas reduction data."
+            ]
+          },
+          {
+            "heading": "What to check before installing",
+            "body": [],
+            "bullets": [
+              "power continuity and quality",
+              "greenhouse-gas reporting requirements from customers",
+              "roof area compared with the total plant load"
+            ]
+          },
+          {
+            "heading": "What we need to assess your site",
+            "body": [],
+            "bullets": [
+              "at least 12 months of electricity bills",
+              "roof area and structure details",
+              "proof of building ownership or the lease"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a rooftop solar PPA right for electronics and components factories?",
+            "a": "It depends on each site’s load, roof and contract. Send us your bill and get a free assessment within 48 hours."
+          },
+          {
+            "q": "Do I have to invest?",
+            "a": "Under a PPA the provider funds the installation, so there is no upfront capital. Details depend on the contract."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
+    "slug": "industry-agro-food-processing",
+    "path": "industries/agro-food-processing",
+    "kind": "industry",
+    "text": {
+      "th": {
+        "title": "โซลาร์รูฟท็อปสำหรับโรงสี โรงงานอาหารสัตว์ และแปรรูปเกษตร",
+        "description": "โซลาร์รูฟท็อป PPA สำหรับโรงสี โรงงานอาหารสัตว์ และแปรรูปเกษตร: ลักษณะการใช้ไฟที่เหมาะ สิ่งที่ต้องตรวจสอบก่อนติดตั้ง และวิธีขอรับรายงานประเมินฟรี",
+        "intro": "โรงสี โรงงานอาหารสัตว์ และโรงงานแปรรูปเกษตรใช้ไฟช่วงกลางวันสูงตามฤดูกาลผลผลิต และมีหลังคาโกดังกว้าง หน้านี้สรุปสิ่งที่ควรพิจารณาก่อนติดตั้งโซลาร์รูฟท็อปแบบ PPA ซึ่งผู้ให้บริการลงทุนติดตั้งและดูแลระบบ โดยไม่ต้องลงทุนก้อนแรก",
+        "sections": [
+          {
+            "heading": "ทำไมเหมาะกับการใช้โซลาร์",
+            "body": [
+              "โรงสี โรงงานอาหารสัตว์ และโรงงานแปรรูปเกษตรใช้ไฟช่วงกลางวันสูงตามฤดูกาลผลผลิต และมีหลังคาโกดังกว้าง"
+            ]
+          },
+          {
+            "heading": "สิ่งที่ควรตรวจสอบก่อนติดตั้ง",
+            "body": [],
+            "bullets": [
+              "ความต่างของการใช้ไฟระหว่างฤดูกาลผลผลิตกับนอกฤดู",
+              "ฝุ่นและความสะอาดของแผง",
+              "ความแข็งแรงของหลังคาโกดังเก่า"
+            ]
+          },
+          {
+            "heading": "ข้อมูลที่ใช้ประเมิน",
+            "body": [],
+            "bullets": [
+              "บิลค่าไฟย้อนหลังอย่างน้อย 12 เดือน",
+              "ข้อมูลพื้นที่และโครงสร้างหลังคา",
+              "เอกสารกรรมสิทธิ์อาคารหรือสัญญาเช่า"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "โซลาร์รูฟท็อป PPA เหมาะกับโรงสี โรงงานอาหารสัตว์ และแปรรูปเกษตรหรือไม่",
+            "a": "ขึ้นกับโหลดไฟฟ้า หลังคา และสัญญาของแต่ละแห่ง ส่งบิลค่าไฟให้เราเพื่อรับรายงานประเมินฟรีภายใน 48 ชั่วโมง"
+          },
+          {
+            "q": "ต้องลงทุนเองหรือไม่",
+            "a": "ในรูปแบบ PPA ผู้ให้บริการเป็นผู้ลงทุนติดตั้งระบบ ผู้ใช้ไฟไม่ต้องจ่ายเงินลงทุนก้อนแรก รายละเอียดขึ้นกับสัญญา"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Rooftop Solar for Rice Mills, Feed Mills and Agro-Processing",
+        "description": "Rooftop solar PPA for rice mills, feed mills and agro-processing: what makes the load a good fit, what to check before installing, and how to get a free assessment.",
+        "intro": "Rice mills, feed mills and agro-processing plants use a lot of power in the daytime, following the harvest season, and have wide warehouse roofs. This page covers what to consider before a rooftop solar PPA, where the provider funds and maintains the system so you need no upfront capital.",
+        "sections": [
+          {
+            "heading": "Why it can suit solar",
+            "body": [
+              "Rice mills, feed mills and agro-processing plants use a lot of power in the daytime, following the harvest season, and have wide warehouse roofs."
+            ]
+          },
+          {
+            "heading": "What to check before installing",
+            "body": [],
+            "bullets": [
+              "difference in consumption between harvest and off season",
+              "dust and panel cleaning",
+              "strength of older warehouse roofs"
+            ]
+          },
+          {
+            "heading": "What we need to assess your site",
+            "body": [],
+            "bullets": [
+              "at least 12 months of electricity bills",
+              "roof area and structure details",
+              "proof of building ownership or the lease"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Is a rooftop solar PPA right for rice mills, feed mills and agro-processing?",
+            "a": "It depends on each site’s load, roof and contract. Send us your bill and get a free assessment within 48 hours."
+          },
+          {
+            "q": "Do I have to invest?",
+            "a": "Under a PPA the provider funds the installation, so there is no upfront capital. Details depend on the contract."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
     "slug": "area-chonburi",
     "path": "areas/chonburi",
     "kind": "area",
