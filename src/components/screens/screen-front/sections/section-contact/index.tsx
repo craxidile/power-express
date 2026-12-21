@@ -11,6 +11,7 @@ import SafeArea from '../../../../_commons/safe-area';
 import ContactRow from '../../../../_commons/contact-row';
 import TextLines from '../../../../_commons/text-lines';
 import { pickImage, bannerWidth } from '../../../../../utils/image-utils';
+import LineButton from '../../../../_commons/line-button';
 
 const SectionContact = () => {
   const { locale = 'th', localizations = [], media } = useVmScreen();
@@ -71,6 +72,10 @@ const SectionContact = () => {
             >
               {leadText[locale].title}
             </Link>
+            <LineButton
+              place="contact"
+              className="mt-6 ml-0 lg:ml-3 px-6 py-3 text-base"
+            />
             <ul className="mt-8 gap-y-4 flex flex-col justify-start items-start">
               {addressContact && (
                 <li>

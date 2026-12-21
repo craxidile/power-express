@@ -12,6 +12,7 @@ import Seo from '../../_commons/seo';
 import Turnstile from '../../_commons/turnstile';
 import ExtraList from '../../_commons/extra-list';
 import pageExtra from '../../../config/page-extra.json';
+import LineButton from '../../_commons/line-button';
 
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
 const FILE_TYPES = ['application/pdf', 'image/jpeg', 'image/png'];
@@ -110,6 +111,12 @@ const ScreenAssessment = () => {
                   </li>
                 ))}
               </ol>
+              <p className="mt-2 text-base text-gray-content">
+                {locale === 'th'
+                  ? 'ไม่สะดวกกรอกฟอร์ม? ถ่ายรูปบิลค่าไฟแล้วส่งให้ทีมงานทาง LINE ได้เลย'
+                  : 'Prefer not to fill in a form? Take a photo of your bill and send it to our team on LINE.'}
+              </p>
+              <LineButton place="assessment" className="self-start px-6 py-3 text-base" />
             </div>
 
             {done ? (
