@@ -14,6 +14,7 @@ import Turnstile from '../../_commons/turnstile';
 import ExtraList from '../../_commons/extra-list';
 import pageExtra from '../../../config/page-extra.json';
 import LineButton from '../../_commons/line-button';
+import rateBox from '../../../config/rate-box.json';
 
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
 const FILE_TYPES = ['application/pdf', 'image/jpeg', 'image/png'];
@@ -29,37 +30,11 @@ const Field = (props: { label: string; hint?: string; children: ReactNode }) => 
   </label>
 );
 
-const rateText = {
-  th: {
-    title: 'อัตราค่าไฟ PPA ของคุณกำหนดอย่างไร',
-    lead: 'คุณจ่ายเฉพาะไฟที่ระบบโซลาร์ผลิตและคุณใช้จริง ตามอัตราที่ระบุในสัญญา ส่วนที่เหลือซื้อจากการไฟฟ้าตามปกติ อัตราไม่ได้เป็นตัวเลขเดียวสำหรับทุกโรงงาน แต่อ้างอิงจาก:',
-    points: [
-      'อัตราค่าไฟของการไฟฟ้าที่โรงงานคุณใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) เป็นตัวเทียบหลัก',
-      'ต้นทุนของระบบ ซึ่งขึ้นกับขนาด ชนิดหลังคา และงานโครงสร้าง',
-      'ปริมาณไฟโซลาร์ที่โรงงานใช้ได้จริงในช่วงกลางวัน',
-      'อายุสัญญาและเงื่อนไขเมื่อครบสัญญา',
-    ],
-    outro: 'ส่งบิลค่าไฟมา แล้วเราจะประเมินให้ฟรีภายใน 48 ชั่วโมงทำการ ตัวเลขจริงของคุณจะอยู่ในรายงานประเมิน ไม่มีค่าใช้จ่าย',
-    link: 'อ่านรายละเอียดวิธีกำหนดอัตรา PPA',
-  },
-  en: {
-    title: 'How your PPA rate is set',
-    lead: 'You pay only for the electricity the solar system produces and your factory uses, at the rate written in the contract. Anything extra still comes from the utility as usual. There is no single rate for every factory; it is based on:',
-    points: [
-      'Your current utility tariff (business type, voltage and TOU), the main benchmark',
-      'The cost of the system, which depends on size, roof type and structural work',
-      'How much of the solar output your site can use in the daytime',
-      'The contract term and what happens at the end of it',
-    ],
-    outro: 'Send your electricity bill and we will assess it free of charge within 48 business hours. Your actual figures are in the assessment report, at no cost.',
-    link: 'Read how a PPA rate is set',
-  },
-};
 
 const ScreenAssessment = () => {
   const { locale = 'th' } = useVmScreen();
   const t = leadText[locale];
-  const rate = rateText[locale];
+  const rate = rateBox[locale];
 
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -166,7 +141,7 @@ const ScreenAssessment = () => {
               </ul>
               <p className="text-base text-gray-content">{rate.outro}</p>
               <Link
-                to={`/${locale}/guides/how-solar-ppa-electricity-rate-is-set-thailand`}
+                to={`/${locale}/${rateBox.guide}`}
                 className="self-start text-base font-medium text-green-bullet underline"
               >
                 {rate.link}

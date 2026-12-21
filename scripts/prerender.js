@@ -345,6 +345,31 @@ const nav = (l) => {
 };
 
 const pageExtra = require('../src/config/page-extra.json');
+
+// "How your PPA rate is set" box (src/config/rate-box.json): visible text for crawlers that
+// do not run JavaScript, plus a FAQPage entry so answer engines can quote it.
+const rateBox = require('../src/config/rate-box.json');
+const rateBoxHtml = (l) => {
+  const r = rateBox[l];
+  return `<section><h2>${esc(r.title)}</h2><p>${esc(r.lead)}</p><ul>${r.points
+    .map((x) => `<li>${esc(x)}</li>`)
+    .join('')}</ul><p>${esc(r.outro)}</p><p><a href="${url(l, rateBox.guide)}">${esc(r.link)}</a></p></section>`;
+};
+const rateFaqLd = (l) => {
+  const r = rateBox[l];
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'FAQPage',
+    mainEntity: [
+      {
+        '@type': 'Question',
+        name: r.title,
+        acceptedAnswer: { '@type': 'Answer', text: `${r.lead} ${r.points.join('; ')}. ${r.outro}` },
+      },
+    ],
+  };
+};
+
 const extraList = (items, l, ordered = false) => {
   const tag = ordered ? 'ol' : 'ul';
   return `<${tag}>${items
@@ -738,8 +763,8 @@ const writePage = (rel, html) => {
       p: 'free-assessment',
       title: t.assessmentTitle,
       description: t.assessmentIntro,
-      extraLd: [bc({ name: t.assessment, url: url(l, 'free-assessment') })],
-      bodyHtml: `<h1>${esc(t.assessmentTitle)}</h1><p>${esc(t.assessmentIntro)}</p><p>${esc(t.tel)}: 082-096-6595</p>${assessmentExtra(l)}`,
+      extraLd: [bc({ name: t.assessment, url: url(l, 'free-assessment') }), rateFaqLd(l)],
+      bodyHtml: `<h1>${esc(t.assessmentTitle)}</h1><p>${esc(t.assessmentIntro)}</p><p>${esc(t.tel)}: 082-096-6595</p>${rateBoxHtml(l)}${assessmentExtra(l)}`,
     });
 
     for (const g of guides) {
