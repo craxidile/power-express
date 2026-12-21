@@ -1,4 +1,5 @@
 import { FormEvent, ReactNode, useState } from 'react';
+import { Link } from 'react-router-dom';
 
 import { useVmScreen } from '../../../stores/vm-screen';
 import { leadText } from '../../../config/lead-text';
@@ -13,6 +14,7 @@ import Turnstile from '../../_commons/turnstile';
 import ExtraList from '../../_commons/extra-list';
 import pageExtra from '../../../config/page-extra.json';
 import LineButton from '../../_commons/line-button';
+import rateBox from '../../../config/rate-box.json';
 
 const MAX_FILE_BYTES = 10 * 1024 * 1024;
 const FILE_TYPES = ['application/pdf', 'image/jpeg', 'image/png'];
@@ -28,9 +30,11 @@ const Field = (props: { label: string; hint?: string; children: ReactNode }) => 
   </label>
 );
 
+
 const ScreenAssessment = () => {
   const { locale = 'th' } = useVmScreen();
   const t = leadText[locale];
+  const rate = rateBox[locale];
 
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -118,6 +122,31 @@ const ScreenAssessment = () => {
               </p>
               <LineButton place="assessment" className="self-start px-6 py-3 text-base" />
             </div>
+
+            <section
+              aria-labelledby="rate-title"
+              className="p-6 lg:p-8 rounded-2xl bg-white border border-sep-smoke flex flex-col justify-start items-stretch gap-y-4"
+            >
+              <h2 id="rate-title" className="text-xl lg:text-2xl font-medium text-title-dark">
+                {rate.title}
+              </h2>
+              <p className="text-base text-gray-content">{rate.lead}</p>
+              <ul className="flex flex-col gap-y-2">
+                {rate.points.map((point) => (
+                  <li key={point} className="flex flex-row items-start gap-x-3 text-base text-gray-content">
+                    <span aria-hidden="true" className="mt-2 w-2 h-2 shrink-0 rounded-full bg-green-tag" />
+                    <span>{point}</span>
+                  </li>
+                ))}
+              </ul>
+              <p className="text-base text-gray-content">{rate.outro}</p>
+              <Link
+                to={`/${locale}/${rateBox.guide}`}
+                className="self-start text-base font-medium text-green-bullet underline"
+              >
+                {rate.link}
+              </Link>
+            </section>
 
             {done ? (
               <div

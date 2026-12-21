@@ -102,8 +102,8 @@ const localizations: LocalizedKeyText[] = [
   {
     key: 'contact.email',
     text: {
-      th: 'admin@powerexpress1980.com',
-      en: 'admin@powerexpress1980.com',
+      th: 'am@powerexpress1980.com',
+      en: 'am@powerexpress1980.com',
     },
   },
   {

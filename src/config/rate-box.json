@@ -1,0 +1,28 @@
+{
+  "_note": "'How your PPA rate is set' box on the free-assessment page. Used by the app and by scripts/prerender.js (visible text plus FAQPage JSON-LD). Keep to points published in the rate guide; no prices.",
+  "guide": "guides/how-solar-ppa-electricity-rate-is-set-thailand",
+  "th": {
+    "title": "อัตราค่าไฟ PPA ของคุณกำหนดอย่างไร",
+    "lead": "คุณจ่ายเฉพาะไฟที่ระบบโซลาร์ผลิตและคุณใช้จริง ตามอัตราที่ระบุในสัญญา ส่วนที่เหลือซื้อจากการไฟฟ้าตามปกติ อัตราไม่ได้เป็นตัวเลขเดียวสำหรับทุกโรงงาน แต่อ้างอิงจาก:",
+    "points": [
+      "อัตราค่าไฟของการไฟฟ้าที่โรงงานคุณใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) เป็นตัวเทียบหลัก",
+      "ต้นทุนของระบบ ซึ่งขึ้นกับขนาด ชนิดหลังคา และงานโครงสร้าง",
+      "ปริมาณไฟโซลาร์ที่โรงงานใช้ได้จริงในช่วงกลางวัน",
+      "อายุสัญญาและเงื่อนไขเมื่อครบสัญญา"
+    ],
+    "outro": "ส่งบิลค่าไฟมา แล้วเราจะประเมินให้ฟรีภายใน 48 ชั่วโมงทำการ ตัวเลขจริงของคุณจะอยู่ในรายงานประเมิน ไม่มีค่าใช้จ่าย",
+    "link": "อ่านรายละเอียดวิธีกำหนดอัตรา PPA"
+  },
+  "en": {
+    "title": "How your PPA rate is set",
+    "lead": "You pay only for the electricity the solar system produces and your factory uses, at the rate written in the contract. Anything extra still comes from the utility as usual. There is no single rate for every factory; it is based on:",
+    "points": [
+      "Your current utility tariff (business type, voltage and TOU), the main benchmark",
+      "The cost of the system, which depends on size, roof type and structural work",
+      "How much of the solar output your site can use in the daytime",
+      "The contract term and what happens at the end of it"
+    ],
+    "outro": "Send your electricity bill and we will assess it free of charge within 48 business hours. Your actual figures are in the assessment report, at no cost.",
+    "link": "Read how a PPA rate is set"
+  }
+}
