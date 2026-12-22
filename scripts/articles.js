@@ -18,6 +18,7 @@ module.exports = [
   ...require('./articles10'),
   ...require('./articles11'),
   ...require('./articles12'),
+  ...require('./articles13'),
   {
     slug: 'guide-factory-solar-savings',
     path: 'guides/how-to-estimate-factory-solar-savings',

@@ -1,6 +1,10 @@
 {
-  "_note": "Solar savings calculator (src/components/screens/screen-guide/savings-calculator.tsx). Assumptions are the ones explained on the page (scripts/articles11.js): change both together. tariff = average tariff before VAT announced by the ERC for Sep-Dec 2026. yieldKwhPerKwp = average daily output of the operating portfolio (28,136 kWh / 8,218.8 kWp x 365), rounded. No Power Express rate is stated: the discount is the visitor's own what-if.",
-  "tariff": 3.95,
+  "_note": "Solar savings calculator (src/components/screens/screen-guide/savings-calculator.tsx). Assumptions are the ones explained on the page (scripts/articles11.js): change both together. bills = averages before VAT announced by the ERC, by the period the visitor's bill is from; ftRise = how much the Ft per unit rises after that period for medium and large users (103.34 - 16.23 satang). newBillsFrom = when Jan 2027 bills reach customers and become the default. Update with scripts/articles13.js when the ERC announces a new period. yieldKwhPerKwp = average daily output of the operating portfolio (28,136 kWh / 8,218.8 kWp x 365), rounded. No Power Express rate is stated: the discount is the visitor's own what-if.",
+  "bills": {
+    "2026": { "tariff": 3.86, "ftRise": 0.8711 },
+    "2027": { "tariff": 4.73, "ftRise": 0 }
+  },
+  "newBillsFrom": "2027-02-01",
   "yieldKwhPerKwp": 1250,
   "roofM2PerKwp": 6,
   "useOfDaytime": 0.8,

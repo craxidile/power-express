@@ -278,107 +278,6 @@ module.exports = [
   },
 
   // 28 --------------------------------------------------------------------------------------
-  {
-    slug: 'guide-tariff-update-2026',
-    path: 'guides/factory-electricity-tariff-sep-dec-2026',
-    kind: 'guide',
-    published,
-    hero: ph(16, 3, 'โซลาร์รูฟท็อปบนโรงงานผลิตภัณฑ์กระดาษแปรรูป กรุงเทพมหานคร ที่ช่วยลดไฟที่ซื้อจากการไฟฟ้า', 'Rooftop solar on a processed-paper plant in Bangkok that cuts power bought from the utility'),
-    text: {
-      th: {
-        title: 'ค่าไฟโรงงานงวด ก.ย.-ธ.ค. 2569: ค่า Ft อัตราเฉลี่ย และความเสี่ยงงวดถัดไป',
-        description: 'สรุปค่า Ft และค่าไฟเฉลี่ยของงวด ก.ย.-ธ.ค. 2569 ที่ กกพ. ประกาศ เงินที่นำมาพยุงค่าไฟ ความเสี่ยงงวดหน้า และวิธีที่โรงงานป้องกันค่าไฟผันผวน (อัปเดต 6 พ.ย. 2569)',
-        intro: 'หน้านี้สรุปอัตราค่าไฟฟ้าล่าสุดที่โรงงานควรรู้ และจะอัปเดตทุกครั้งที่ กกพ. ประกาศงวดใหม่ ตัวเลขทั้งหมดอ้างอิงประกาศของ กกพ. ตามที่สื่อรายงาน โปรดตรวจฉบับเต็มของ กกพ. ก่อนใช้ในการตัดสินใจทางการเงิน',
-        sections: [
-          {
-            heading: 'ตัวเลขล่าสุด (งวด ก.ย.-ธ.ค. 2569)',
-            body: ['ตามรายงานข่าวจากประกาศของ กกพ.'],
-            bullets: [
-              'ค่า Ft งวด ก.ย.-ธ.ค. 2569 อยู่ที่ 16.23 สตางค์ต่อหน่วย',
-              'ค่าไฟฟ้าฐาน 3.78 บาทต่อหน่วย',
-              'ค่าไฟเฉลี่ยที่เรียกเก็บประมาณ 3.95 บาทต่อหน่วย (ยังไม่รวมภาษีมูลค่าเพิ่ม)',
-              'ค่าไฟของแต่ละประเภทผู้ใช้ไฟต่างกัน ตรวจในบิลและประกาศฉบับเต็มของ กกพ.',
-            ],
-          },
-          {
-            heading: 'ราคานี้ถูกพยุงไว้อย่างไร',
-            photo: ph(16, 8, 'หลังคาโรงงานผลิตภัณฑ์กระดาษในกรุงเทพมหานครที่ติดโซลาร์ ลดผลกระทบจากค่าไฟที่ผันผวน', 'A Bangkok paper-products plant roof with solar, reducing exposure to volatile tariffs'),
-            body: ['ตามรายงาน กกพ. นำเงิน claw back ราว 1.6 หมื่นล้านบาทมาช่วยพยุงค่า Ft เพื่อตรึงค่าไฟเฉลี่ยไว้ที่ราว 3.95 บาท ก่อนประกาศมีการรับฟังความคิดเห็นหลายทางเลือกที่ค่าไฟเฉลี่ยอยู่ระหว่างประมาณ 3.95 ถึง 4.73 บาทต่อหน่วย', 'การพยุงด้วยเงินก้อนหนึ่งครั้งหมายความว่า งวดถัดไปมีความเสี่ยงที่ค่าไฟจะเพิ่มได้หากต้นทุนเชื้อเพลิงและการซื้อไฟยังสูง'],
-          },
-          {
-            heading: 'งวดถัดไป',
-            body: ['กกพ. ประกาศค่า Ft เป็นรายงวดทุกสี่เดือน งวดถัดไปคือ ม.ค.-เม.ย. 2570 เมื่อตรวจเมื่อ 6 พฤศจิกายน 2569 ยังไม่พบข้อเสนอค่า Ft ของงวดนี้ ปีที่แล้ว กกพ. เปิดรับฟังความคิดเห็นงวดต้นปีช่วง 10-23 พฤศจิกายน 2568 จึงคาดว่าจะมีการเปิดรับฟังในช่วงใกล้เคียงกัน แต่ยังไม่มีการยืนยัน ติดตามที่เว็บไซต์ กกพ. และหน้านี้จะอัปเดตเมื่อมีประกาศ'],
-          },
-          {
-            heading: 'ผลต่อโรงงานและต้นทุนการผลิต',
-            body: [],
-            bullets: [
-              'โรงงานใช้ไฟมาก ค่าไฟเป็นต้นทุนที่ผันผวนตามเชื้อเพลิงและนโยบาย',
-              'ค่าไฟที่ลดได้จากโซลาร์คือส่วนที่ทดแทนค่าพลังงานและ Ft ไม่ใช่ทั้งบิล ดู [ค่า Ft คืออะไร](guides/ft-electricity-tariff-explained)',
-              'สัญญา PPA ที่กำหนดราคาต่อหน่วยชัดเจนเป็นการลดความไม่แน่นอนส่วนหนึ่งของต้นทุนไฟ ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)',
-            ],
-          },
-          {
-            heading: 'โรงงานทำอะไรได้บ้าง',
-            body: ['ตรวจอัตราค่าไฟและโหลดของโรงงาน ลดยอดพุ่ง และพิจารณาผลิตไฟเอง ดู [ลดค่าไฟโรงงาน 7 วิธี](guides/7-ways-to-reduce-factory-electricity-cost) และ [วิธีประเมินผลประหยัดเบื้องต้น](guides/how-to-estimate-factory-solar-savings)'],
-          },
-          { heading: 'ข้อสงวน', body: [reviewTh, 'ตัวเลขนี้ไม่ใช่ประกาศทางการ แหล่งข่าวบางแห่งรายงานตัวเลขเฉลี่ยต่างกันเล็กน้อย ใช้ประกาศฉบับเต็มของ กกพ. เป็นหลัก'] },
-        ],
-        faq: [
-          { q: 'ค่า Ft งวดล่าสุดเท่าไร', a: 'ตามรายงาน กกพ. งวด ก.ย.-ธ.ค. 2569 ค่า Ft อยู่ที่ 16.23 สตางค์ต่อหน่วย ตรวจประกาศฉบับเต็มของ กกพ. เพื่อยืนยัน' },
-          { q: 'ค่าไฟจะขึ้นอีกหรือไม่', a: 'ไม่มีใครยืนยันได้ ราคาปัจจุบันถูกพยุงด้วยเงินก้อนหนึ่งครั้ง งวดถัดไปมีความเสี่ยงขึ้น ควรเตรียมแผนลดความเสี่ยง' },
-          { q: 'หน้านี้อัปเดตเมื่อไร', a: 'เราอัปเดตเมื่อ กกพ. ประกาศงวดใหม่ ข้อมูลล่าสุดตรวจเมื่อ 6 พฤศจิกายน 2569' },
-        ],
-        cta: cta.th,
-      },
-      en: {
-        title: 'Factory Electricity Tariff for Sep-Dec 2026: the Ft Charge, Average Rate and Risk for the Next Period',
-        description: 'The Ft charge and average tariff for Sep-Dec 2026 as announced by the ERC, the funds used to hold it down, the risk next period, and how factories can reduce exposure to volatile power prices (updated 6 Nov 2026).',
-        intro: 'This page summarises the latest electricity tariff factories should know and will be updated each time the ERC announces a new period. All figures follow the ERC announcement as reported by the media. Check the ERC’s full notice before using it in financial decisions.',
-        sections: [
-          {
-            heading: 'Latest figures (Sep-Dec 2026 period)',
-            body: ['As reported from the ERC announcement:'],
-            bullets: [
-              'The Ft charge for Sep-Dec 2026 is 16.23 satang per unit',
-              'The base tariff is 3.78 baht per unit',
-              'The average tariff charged is about 3.95 baht per unit (before VAT)',
-              'Rates differ by customer class, so check your bill and the ERC’s full notice',
-            ],
-          },
-          {
-            heading: 'How the price is being held',
-            photo: ph(16, 8, 'A Bangkok paper-products plant roof with solar, reducing exposure to volatile tariffs', 'A Bangkok paper-products plant roof with solar, reducing exposure to volatile tariffs'),
-            body: ['According to reports, the ERC used about 16 billion baht of claw-back funds to support the Ft and hold the average tariff near 3.95 baht. Before the announcement, several options were consulted on, with average tariffs between roughly 3.95 and 4.73 baht per unit.', 'Support from a one-off fund means there is a risk that the tariff could rise in the next period if fuel and power-purchase costs stay high.'],
-          },
-          {
-            heading: 'The next period',
-            body: ['The ERC sets Ft every four months. The next period is Jan-Apr 2027. As of 6 November 2026 we found no Ft proposal for it. Last year the ERC ran its consultation for the early-year period from 10 to 23 November 2025, so a similar timing is likely but not confirmed. Follow the ERC website; this page will be updated when it is announced.'],
-          },
-          {
-            heading: 'What it means for factories and production cost',
-            body: [],
-            bullets: [
-              'A heavy electricity user faces a cost that moves with fuel and policy',
-              'What solar offsets is the energy and Ft part, not the whole bill. See [What is the Ft charge?](guides/ft-electricity-tariff-explained)',
-              'A PPA with a clearly defined unit price removes part of the uncertainty in power cost. See the [complete private PPA guide](guides/private-ppa-complete-guide)',
-            ],
-          },
-          {
-            heading: 'What factories can do',
-            body: ['Check your tariff and load, cut peaks, and consider generating your own. See [7 ways to reduce factory electricity cost](guides/7-ways-to-reduce-factory-electricity-cost) and [How to estimate savings](guides/how-to-estimate-factory-solar-savings).'],
-          },
-          { heading: 'Disclaimer', body: [reviewEn, 'These figures are not an official notice; some sources report slightly different averages. Use the ERC’s full announcement as the reference.'] },
-        ],
-        faq: [
-          { q: 'What is the latest Ft charge?', a: 'According to ERC reporting, 16.23 satang per unit for Sep-Dec 2026. Check the ERC’s full notice to confirm.' },
-          { q: 'Will tariffs rise again?', a: 'No one can confirm. The current price is held by a one-off fund, so the next period carries a risk of an increase. Plan to reduce exposure.' },
-          { q: 'When is this page updated?', a: 'When the ERC announces a new period. Last checked on 6 November 2026.' },
-        ],
-        cta: cta.en,
-      },
-    },
-  },
 
   // 29 --------------------------------------------------------------------------------------
   {
@@ -1398,7 +1297,7 @@ module.exports = [
         sections: [
           { heading: 'เกี่ยวกับบริษัท', body: ['บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด (Powerexpress1980 Company Limited) ให้บริการโซลาร์รูฟท็อป PPA สำหรับโรงงานและธุรกิจในประเทศไทย ผู้ให้บริการเป็นผู้ลงทุน ติดตั้ง และดูแลระบบ ผู้ใช้ไฟจ่ายค่าไฟตามที่ผลิตจริงตามสัญญา มีบริการระบบทำความเย็นประหยัดพลังงาน (Cooling-as-a-Service) ด้วย'] },
           { heading: 'ผู้บริหาร', body: ['ภานุวัจน์ ทองร่มโพธิ์ ประธานเจ้าหน้าที่บริหาร ([LinkedIn](https://www.linkedin.com/in/panuwat-thongrompo-18760b15/))'] },
-          { heading: 'หัวข้อที่ให้สัมภาษณ์ได้', body: [], bullets: ['Private PPA และโซลาร์รูฟท็อปสำหรับโรงงาน ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)', 'Direct PPA, UGT และทางเลือกพลังงานสะอาด ดู [Direct PPA ในประเทศไทย](guides/direct-ppa-thailand-explained)', 'ค่าไฟโรงงานและค่า Ft ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-sep-dec-2026)', 'CBAM, Scope 2 และการรายงานคาร์บอน ดู [CBAM สำหรับผู้ส่งออกไทย](guides/cbam-thai-exporters-rooftop-solar)', 'การขออนุญาตติดตั้งโซลาร์รูฟท็อป ดู [ขั้นตอนจดแจ้งและขออนุญาต](guides/rooftop-solar-registration-and-permits-step-by-step)'] },
+          { heading: 'หัวข้อที่ให้สัมภาษณ์ได้', body: [], bullets: ['Private PPA และโซลาร์รูฟท็อปสำหรับโรงงาน ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)', 'Direct PPA, UGT และทางเลือกพลังงานสะอาด ดู [Direct PPA ในประเทศไทย](guides/direct-ppa-thailand-explained)', 'ค่าไฟโรงงานและค่า Ft ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)', 'CBAM, Scope 2 และการรายงานคาร์บอน ดู [CBAM สำหรับผู้ส่งออกไทย](guides/cbam-thai-exporters-rooftop-solar)', 'การขออนุญาตติดตั้งโซลาร์รูฟท็อป ดู [ขั้นตอนจดแจ้งและขออนุญาต](guides/rooftop-solar-registration-and-permits-step-by-step)'] },
           { heading: 'การอ้างอิงและรูปภาพ', body: ['ภาพถ่ายโครงการบนเว็บไซต์เป็นภาพจริงของเรา หากต้องการนำไปใช้ในสื่อ กรุณาติดต่อเพื่อขออนุญาตและขอไฟล์ความละเอียดสูง ข้อมูลผลงานรวมดูที่ [ผลงานและผลกระทบ](impact)'] },
           { heading: 'ที่อยู่จดทะเบียนและสำนักงานที่ทำการ', body: ['ที่อยู่สำนักงานที่ทำการและติดต่อลูกค้าของเราคืออาคารเอ็มบีเค ทาวเวอร์ ตามที่แสดงในหน้าติดต่อ ส่วนที่อยู่จดทะเบียนนิติบุคคลเป็นไปตามที่บันทึกไว้กับกรมพัฒนาธุรกิจการค้า (DBD) ซึ่งอาจเป็นคนละที่อยู่กับสำนักงานที่ทำการ หากต้องการเอกสารรับรองนิติบุคคล กรุณาติดต่อเรา'] },
           { heading: 'ข่าวประชาสัมพันธ์', body: [], bullets: ['8 ธันวาคม 2569: [Power Express ส่งมอบโซลาร์รูฟท็อป PPA 1.25 MWp ให้ SIFCO จังหวัดระนอง](press/sifco-ranong-1-25-mwp-solar-ppa-press-release)'] },
@@ -1414,7 +1313,7 @@ module.exports = [
         sections: [
           { heading: 'About the company', body: ['Powerexpress1980 Company Limited (บริษัท เพาวเวอร์เอ็กซ์เพรส1980 จำกัด) provides rooftop solar PPA for factories and businesses in Thailand. The provider invests in, installs and maintains the system, and the power user pays for the electricity actually produced under the contract. The company also offers energy-saving cooling (Cooling-as-a-Service).'] },
           { heading: 'Management', body: ['Panuwat Thongrompo, Chief Executive Officer ([LinkedIn](https://www.linkedin.com/in/panuwat-thongrompo-18760b15/))'] },
-          { heading: 'Topics available for interview', body: [], bullets: ['Private PPA and rooftop solar for factories. See the [complete private PPA guide](guides/private-ppa-complete-guide)', 'Direct PPA, UGT and clean-power options. See [Direct PPA in Thailand](guides/direct-ppa-thailand-explained)', 'Factory electricity and the Ft charge. See [the latest factory tariff](guides/factory-electricity-tariff-sep-dec-2026)', 'CBAM, Scope 2 and carbon reporting. See [CBAM for Thai exporters](guides/cbam-thai-exporters-rooftop-solar)', 'Permits for rooftop solar. See [Registration and permits](guides/rooftop-solar-registration-and-permits-step-by-step)'] },
+          { heading: 'Topics available for interview', body: [], bullets: ['Private PPA and rooftop solar for factories. See the [complete private PPA guide](guides/private-ppa-complete-guide)', 'Direct PPA, UGT and clean-power options. See [Direct PPA in Thailand](guides/direct-ppa-thailand-explained)', 'Factory electricity and the Ft charge. See [the latest factory tariff](guides/factory-electricity-tariff-thailand)', 'CBAM, Scope 2 and carbon reporting. See [CBAM for Thai exporters](guides/cbam-thai-exporters-rooftop-solar)', 'Permits for rooftop solar. See [Registration and permits](guides/rooftop-solar-registration-and-permits-step-by-step)'] },
           { heading: 'Citation and images', body: ['Project photos on the website are our own real photos. To use them in media, please contact us for permission and high-resolution files. For overall figures see [Track record and impact](impact).'] },
           { heading: 'Registered and operating address', body: ['Our operating office, where we meet customers, is at MBK Tower as shown on the contact page. The registered address of the legal entity is as recorded with the Department of Business Development (DBD) and may differ from the operating office. For a company certificate, please contact us.'] },
           { heading: 'Press releases', body: [], bullets: ['8 December 2026: [Power Express completes 1.25 MWp rooftop solar PPA for SIFCO in Ranong](press/sifco-ranong-1-25-mwp-solar-ppa-press-release)'] },

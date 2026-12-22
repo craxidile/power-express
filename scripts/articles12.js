@@ -514,7 +514,7 @@ module.exports = [
           },
           {
             heading: 'ต้องใช้ระบบขนาดเท่าไร',
-            body: ['ตัวอย่าง: โรงงานที่จ่ายค่าไฟเดือนละ 500,000 บาท และใช้ไฟกลางวันเป็นหลัก อาจเหมาะกับระบบประมาณ 680 kWp ซึ่งใช้หลังคาประมาณ 4,080 ตารางเมตร ตัวเลขนี้เป็นการประมาณเบื้องต้น ลองใส่ค่าไฟของคุณใน [เครื่องคำนวณโซลาร์](solar-savings-calculator)'],
+            body: ['ตัวอย่าง: โรงงานที่จ่ายค่าไฟเดือนละ 500,000 บาท และใช้ไฟกลางวันเป็นหลัก อาจเหมาะกับระบบประมาณ 700 kWp ซึ่งใช้หลังคาประมาณ 4,200 ตารางเมตร ตัวเลขนี้เป็นการประมาณเบื้องต้น ลองใส่ค่าไฟของคุณใน [เครื่องคำนวณโซลาร์](solar-savings-calculator)'],
           },
           {
             heading: 'สิ่งที่ต้องเตรียมเพื่อประเมิน',
@@ -555,7 +555,7 @@ module.exports = [
           },
           {
             heading: 'What size of system do you need?',
-            body: ['As an example, a factory with a THB 500,000 monthly bill and mostly daytime use might suit about 680 kWp, which needs around 4,080 square metres of roof. This is a first estimate. Try your own bill in the [solar calculator](solar-savings-calculator).'],
+            body: ['As an example, a factory with a THB 500,000 monthly bill and mostly daytime use might suit about 700 kWp, which needs around 4,200 square metres of roof. This is a first estimate. Try your own bill in the [solar calculator](solar-savings-calculator).'],
           },
           {
             heading: 'What to prepare for an assessment',

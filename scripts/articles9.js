@@ -25,7 +25,7 @@ module.exports = [
             heading: 'ส่วนของบิลที่สำคัญต่อโซลาร์',
             body: [],
             bullets: [
-              'ประเภทผู้ใช้ไฟและอัตรา: โรงงานส่วนใหญ่อยู่ในอัตราตามช่วงเวลาของการใช้ (TOU) ซึ่งแบ่งเป็น On-Peak และ Off-Peak ดูอัตราล่าสุดที่ [ค่าไฟโรงงาน ก.ย.–ธ.ค. 2569](guides/factory-electricity-tariff-sep-dec-2026)',
+              'ประเภทผู้ใช้ไฟและอัตรา: โรงงานส่วนใหญ่อยู่ในอัตราตามช่วงเวลาของการใช้ (TOU) ซึ่งแบ่งเป็น On-Peak และ Off-Peak ดูอัตราล่าสุดที่ [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)',
               'หน่วยที่ใช้ (kWh) แยกตามช่วงเวลา: โซลาร์ผลิตไฟในเวลากลางวัน จึงเทียบกับไฟช่วง On-Peak ที่ใช้ในเวลากลางวันเป็นหลัก',
               'ค่าความต้องการพลังไฟฟ้า (Demand charge, kW): โซลาร์ลดหน่วยไฟที่ซื้อได้ แต่อาจลดค่าความต้องการพลังไฟฟ้าได้ไม่แน่นอน เพราะค่านี้คิดจากช่วงที่ใช้ไฟสูงสุด ซึ่งอาจเกิดตอนแดดน้อย',
               'ค่า Ft และภาษีมูลค่าเพิ่ม: ค่า Ft ปรับเป็นรอบ ดู [อธิบายค่า Ft](guides/ft-electricity-tariff-explained)',
@@ -74,7 +74,7 @@ module.exports = [
             heading: 'The parts of the bill that matter for solar',
             body: [],
             bullets: [
-              'Customer category and tariff: most factories are on a time-of-use (TOU) rate with On-Peak and Off-Peak periods. See the latest rates in [factory tariff Sep–Dec 2026](guides/factory-electricity-tariff-sep-dec-2026).',
+              'Customer category and tariff: most factories are on a time-of-use (TOU) rate with On-Peak and Off-Peak periods. See current rates in [the latest factory tariff](guides/factory-electricity-tariff-thailand).',
               'Energy used (kWh) by period: solar produces in daylight, so the comparison is mainly with daytime On-Peak energy.',
               'Demand charge (kW): solar cuts the energy you buy, but its effect on the demand charge is less certain because that charge is set by your peak, which can occur when sunshine is low.',
               'The Ft charge and VAT: Ft is adjusted in rounds. See the [Ft charge explained](guides/ft-electricity-tariff-explained).',

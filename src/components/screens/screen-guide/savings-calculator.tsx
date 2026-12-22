@@ -12,11 +12,22 @@ const text = {
     title: 'คำนวณเบื้องต้น',
     bill: 'ค่าไฟต่อเดือน ก่อน VAT (บาท)',
     tariff: 'ค่าไฟเฉลี่ยต่อหน่วย (บาท)',
-    tariffHint: 'ค่าเฉลี่ยทั่วไปงวด ก.ย.-ธ.ค. 2569 แก้เป็นตัวเลขในบิลของคุณได้',
+    tariffHint: 'ค่าเฉลี่ยของงวดที่เลือก แก้เป็นตัวเลขในบิลของคุณได้',
+    period: 'บิลที่ใช้คำนวณ',
+    periods: { '2026': 'บิลปี 2569', '2027': 'บิลตั้งแต่ ม.ค. 2570' },
+    rise: 'ตั้งแต่ ม.ค. 2570 ค่า Ft ทำให้บิลเพิ่มประมาณ',
+    riseUnit: 'บาทต่อเดือน',
+    riseNote:
+      'ถ้าใช้ไฟเท่าเดิม ก่อน VAT สำหรับกิจการขนาดกลางและใหญ่ ไม่รวมกิจการขนาดเล็ก (ประเภทที่ 2)',
+    riseLink: 'ดูที่มาของตัวเลข',
     pattern: 'ช่วงเวลาที่ใช้ไฟ',
-    patterns: { daytime: 'กลางวันเป็นหลัก', '24h': 'ตลอด 24 ชั่วโมง', night: 'กลางคืนเป็นหลัก' },
+    patterns: {
+      daytime: 'กลางวันเป็นหลัก',
+      '24h': 'ตลอด 24 ชั่วโมง',
+      night: 'กลางคืนเป็นหลัก',
+    },
     roof: 'พื้นที่หลังคาที่ใช้ได้ (ตร.ม.) ถ้าทราบ',
-    discount: 'ถ้าอัตรา PPA ต่ำกว่าค่าไฟเดิม',
+    discount: 'ถ้าอัตรา PPA ต่ำกว่าค่าไฟของการไฟฟ้า',
     result: 'ผลประมาณการ',
     size: 'ขนาดระบบ',
     output: 'ไฟโซลาร์ต่อปี',
@@ -25,7 +36,10 @@ const text = {
     saving: 'ประหยัดประมาณต่อปี',
     invest: 'เงินลงทุนก้อนแรก',
     co2: 'ลด CO₂ ต่อปี',
-    baht: 'บาท', kwh: 'หน่วย (kWh)', m2: 'ตร.ม.', ton: 'ตัน',
+    baht: 'บาท',
+    kwh: 'หน่วย (kWh)',
+    m2: 'ตร.ม.',
+    ton: 'ตัน',
     limited: 'ขนาดถูกจำกัดด้วยพื้นที่หลังคาที่ระบุ',
     empty: 'กรอกค่าไฟต่อเดือนเพื่อดูผล',
     note: 'ตัวเลขนี้เป็นการประมาณเบื้องต้น ไม่ใช่ใบเสนอราคา ส่วนลดเป็นค่าสมมติที่คุณเลือกเอง ไม่ใช่อัตราของ Power Express อัตราจริงอยู่ในรายงานประเมินฟรี',
@@ -35,9 +49,21 @@ const text = {
     title: 'Quick estimate',
     bill: 'Monthly bill before VAT (THB)',
     tariff: 'Average price per unit (THB)',
-    tariffHint: 'National average for Sep-Dec 2026. Replace it with the figure on your bill.',
+    tariffHint:
+      'Average for the period you chose. Replace it with the figure on your bill.',
+    period: 'Which bill are you using?',
+    periods: { '2026': 'A 2026 bill', '2027': 'January 2027 or later' },
+    rise: 'From January 2027 the Ft charge adds about',
+    riseUnit: 'THB a month',
+    riseNote:
+      'At the same power use, before VAT, for medium and large businesses. Small businesses (type 2) are not affected.',
+    riseLink: 'See where this figure comes from',
     pattern: 'When you use power',
-    patterns: { daytime: 'Mostly daytime', '24h': 'Around the clock', night: 'Mostly at night' },
+    patterns: {
+      daytime: 'Mostly daytime',
+      '24h': 'Around the clock',
+      night: 'Mostly at night',
+    },
     roof: 'Usable roof area (m²), if known',
     discount: 'If the PPA rate is below your tariff by',
     result: 'Estimate',
@@ -48,7 +74,10 @@ const text = {
     saving: 'Estimated saving a year',
     invest: 'Upfront investment',
     co2: 'CO₂ avoided a year',
-    baht: 'THB', kwh: 'kWh', m2: 'm²', ton: 'tonnes',
+    baht: 'THB',
+    kwh: 'kWh',
+    m2: 'm²',
+    ton: 'tonnes',
     limited: 'Size is limited by the roof area you entered',
     empty: 'Enter your monthly bill to see the result',
     note: 'This is a rough estimate, not a quotation. The discount is a what-if you choose, not a Power Express rate. Your actual rate is in the free assessment report.',
@@ -67,13 +96,18 @@ const Field = (p: { label: string; hint?: string; children: ReactNode }) => (
   </label>
 );
 
+type Period = keyof typeof calc.bills;
+
 const digits = (v: string) => v.replace(/[^\d]/g, '').slice(0, 9);
 const grouped = (v: string) => (v ? Number(v).toLocaleString('en-US') : '');
 
 const SavingsCalculator = ({ locale }: { locale: Locale }) => {
   const t = text[locale];
   const [bill, setBill] = useState('500000');
-  const [tariff, setTariff] = useState(String(calc.tariff));
+  const [period, setPeriod] = useState<Period>(
+    Date.now() >= Date.parse(calc.newBillsFrom) ? '2027' : '2026'
+  );
+  const [tariff, setTariff] = useState(String(calc.bills[period].tariff));
   const [pattern, setPattern] = useState<Pattern>('daytime');
   const [roof, setRoof] = useState('');
   const [discount, setDiscount] = useState(10);
@@ -88,6 +122,7 @@ const SavingsCalculator = ({ locale }: { locale: Locale }) => {
   const r = calculateSavings({
     bill: Number(bill),
     tariff: Number(tariff),
+    ftRise: calc.bills[period].ftRise,
     pattern,
     roofM2: Number(roof),
     discount,
@@ -96,7 +131,9 @@ const SavingsCalculator = ({ locale }: { locale: Locale }) => {
   const row = (label: string, value: string) => (
     <div className="py-3 border-t border-sep-smoke flex justify-between items-baseline gap-x-4">
       <dt className="text-sm text-gray-content">{label}</dt>
-      <dd className="text-base font-semibold text-title-dark text-right">{value}</dd>
+      <dd className="text-base font-semibold text-title-dark text-right">
+        {value}
+      </dd>
     </div>
   );
 
@@ -117,6 +154,23 @@ const SavingsCalculator = ({ locale }: { locale: Locale }) => {
             value={grouped(bill)}
             onChange={(e) => setBill(digits(e.target.value))}
           />
+        </Field>
+        <Field label={t.period}>
+          <select
+            className={input}
+            value={period}
+            onChange={(e) => {
+              const p = e.target.value as Period;
+              setPeriod(p);
+              setTariff(String(calc.bills[p].tariff));
+            }}
+          >
+            {(['2026', '2027'] as Period[]).map((k) => (
+              <option key={k} value={k}>
+                {t.periods[k]}
+              </option>
+            ))}
+          </select>
         </Field>
         <Field label={t.pattern}>
           <select
@@ -175,10 +229,30 @@ const SavingsCalculator = ({ locale }: { locale: Locale }) => {
         </fieldset>
       </div>
 
-      <div className="p-6 lg:p-8 bg-white flex flex-col gap-y-5" aria-live="polite">
+      <div
+        className="p-6 lg:p-8 bg-white flex flex-col gap-y-5"
+        aria-live="polite"
+      >
         <h3 className="text-base font-medium text-gray-content">{t.result}</h3>
         {r ? (
           <>
+            {r.extraFtMonthly > 0 && (
+              <div className="rounded-lg bg-orange-50 p-4 flex flex-col gap-y-1">
+                <span className="text-sm text-gray-content">{t.rise}</span>
+                <span className="text-2xl font-semibold text-cta-primary">
+                  {n(r.extraFtMonthly)} {t.riseUnit}
+                </span>
+                <span className="text-xs text-secondary">
+                  {t.riseNote}{' '}
+                  <Link
+                    to={`/${locale}/guides/factory-electricity-tariff-thailand`}
+                    className="underline"
+                  >
+                    {t.riseLink}
+                  </Link>
+                </span>
+              </div>
+            )}
             <p className="flex flex-col gap-y-1">
               <span className="text-sm text-gray-content">{t.saving}</span>
               <span className="text-4hxl font-semibold leading-none text-green-tag">

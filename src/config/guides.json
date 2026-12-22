@@ -827,130 +827,6 @@
     }
   },
   {
-    "slug": "guide-ft-explainer",
-    "path": "guides/ft-electricity-tariff-explained",
-    "kind": "guide",
-    "published": "2026-11-01",
-    "text": {
-      "th": {
-        "title": "ค่า Ft คืออะไร และทำไมค่าไฟโรงงานจึงเปลี่ยน",
-        "description": "อธิบายค่า Ft ในบิลค่าไฟ ใครกำหนด ปรับทุกกี่เดือน และมีผลต่อการตัดสินใจติดโซลาร์รูฟท็อปของโรงงานอย่างไร",
-        "intro": "ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) เป็นส่วนหนึ่งของบิลค่าไฟที่ปรับเปลี่ยนตามต้นทุนเชื้อเพลิงและต้นทุนอื่นของระบบไฟฟ้า ทำให้ค่าไฟต่อหน่วยของโรงงานไม่คงที่ตลอดปี",
-        "sections": [
-          {
-            "heading": "ค่า Ft คืออะไร",
-            "body": [
-              "อัตราค่าไฟฟ้าประกอบด้วยค่าไฟฟ้าฐานและค่า Ft ซึ่งปรับตามต้นทุนที่เปลี่ยนไป เช่น ราคาเชื้อเพลิงและค่าซื้อไฟฟ้า ค่า Ft จึงเป็นเหตุให้ค่าไฟต่อหน่วยขึ้นลงตามช่วงเวลา"
-            ]
-          },
-          {
-            "heading": "ใครกำหนดและปรับเมื่อไร",
-            "body": [
-              "คณะกรรมการกำกับกิจการพลังงาน (กกพ.) พิจารณาค่า Ft โดยทั่วไปทุกสี่เดือน (ช่วงมกราคมถึงเมษายน พฤษภาคมถึงสิงหาคม และกันยายนถึงธันวาคม) ควรตรวจประกาศล่าสุดจาก กกพ. เสมอ"
-            ]
-          },
-          {
-            "heading": "บิลของโรงงานอ่านอย่างไร",
-            "body": [
-              "บิลของโรงงานมักแสดงค่าพลังงานไฟฟ้า ค่าความต้องการพลังไฟฟ้า ค่า Ft และภาษีมูลค่าเพิ่ม ควรดูค่าไฟต่อหน่วยเฉลี่ยจริงย้อนหลังหลายเดือน ไม่ใช่เดือนเดียว"
-            ]
-          },
-          {
-            "heading": "ค่า Ft มีผลต่อโซลาร์อย่างไร",
-            "body": [
-              "เมื่อค่าไฟจากการไฟฟ้าเปลี่ยน ผลประหยัดจากโซลาร์ก็เปลี่ยนตาม ในสัญญา PPA อัตราค่าไฟจากโซลาร์เป็นไปตามสัญญา จึงช่วยให้คาดการณ์ต้นทุนส่วนนั้นได้ง่ายขึ้น แต่ไม่ได้ทำให้ค่าไฟส่วนที่ซื้อจากการไฟฟ้าคงที่"
-            ]
-          },
-          {
-            "heading": "โรงงานควรทำอะไร",
-            "body": [],
-            "bullets": [
-              "เก็บบิลย้อนหลังอย่างน้อย 12 เดือนเพื่อดูแนวโน้ม",
-              "ประเมินผลโซลาร์ด้วยหลายสมมติฐานของค่าไฟ ไม่ใช่ค่าเดียว",
-              "ติดตามประกาศ กกพ. เมื่อมีการปรับอัตรา"
-            ]
-          },
-          {
-            "heading": "ข้อสงวน",
-            "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ควรตรวจสอบข้อกำหนดล่าสุดและปรึกษาผู้เชี่ยวชาญก่อนตัดสินใจ",
-              "บทความนี้ไม่ระบุอัตราค่า Ft ปัจจุบัน เพราะเปลี่ยนแปลงได้ ตรวจสอบจากประกาศล่าสุดของ กกพ. และการไฟฟ้า"
-            ]
-          }
-        ],
-        "faq": [
-          {
-            "q": "ค่า Ft ปรับบ่อยแค่ไหน",
-            "a": "โดยทั่วไปทบทวนทุกสี่เดือน ตรวจสอบประกาศล่าสุดจาก กกพ."
-          },
-          {
-            "q": "ติดโซลาร์แล้วค่า Ft หายไปหรือไม่",
-            "a": "ไม่ ค่า Ft ยังมีผลกับไฟส่วนที่ซื้อจากการไฟฟ้า โซลาร์ลดปริมาณไฟที่ต้องซื้อ"
-          }
-        ],
-        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
-      },
-      "en": {
-        "title": "What Is the Ft Charge, and Why Do Factory Power Bills Change?",
-        "description": "What the Ft charge on the electricity bill is, who sets it, how often it changes, and what it means for a factory’s rooftop solar decision.",
-        "intro": "The Ft charge (automatic tariff adjustment) is the part of the electricity bill that moves with fuel and other system costs, which is why a factory’s cost per unit is not constant through the year.",
-        "sections": [
-          {
-            "heading": "What Ft is",
-            "body": [
-              "The electricity rate has a base tariff plus the Ft, which adjusts for changing costs such as fuel and power purchase costs. Ft is why the per-unit price rises and falls over time."
-            ]
-          },
-          {
-            "heading": "Who sets it, and when",
-            "body": [
-              "The Energy Regulatory Commission (ERC) reviews Ft, generally every four months (January to April, May to August, and September to December). Always check the latest ERC announcement."
-            ]
-          },
-          {
-            "heading": "Reading a factory bill",
-            "body": [
-              "A factory bill typically shows the energy charge, the demand charge, the Ft and VAT. Look at the real average cost per unit over several months, not one month."
-            ]
-          },
-          {
-            "heading": "How Ft affects solar",
-            "body": [
-              "When grid prices move, the savings from solar move with them. Under a PPA the solar power rate is set by contract, which makes that part of your cost easier to forecast, but the grid power you still buy is not fixed."
-            ]
-          },
-          {
-            "heading": "What a factory should do",
-            "body": [],
-            "bullets": [
-              "keep at least 12 months of bills to see the trend",
-              "test the solar case under several tariff assumptions, not one",
-              "follow ERC announcements when rates change"
-            ]
-          },
-          {
-            "heading": "Disclaimer",
-            "body": [
-              "This is general information, not legal, accounting or tax advice. Confirm the current rules and consult a specialist before you decide.",
-              "This article does not state the current Ft rate because it changes; check the latest ERC and utility announcements."
-            ]
-          }
-        ],
-        "faq": [
-          {
-            "q": "How often does Ft change?",
-            "a": "It is generally reviewed every four months. Check the latest ERC announcement."
-          },
-          {
-            "q": "Does solar remove the Ft charge?",
-            "a": "No. Ft still applies to the power you buy from the grid; solar reduces how much you buy."
-          }
-        ],
-        "cta": "Send your bill, get a free assessment"
-      }
-    }
-  },
-  {
     "slug": "guide-scope2-reporting",
     "path": "guides/scope-2-emissions-rooftop-solar-reporting",
     "kind": "guide",
@@ -5038,176 +4914,6 @@
     }
   },
   {
-    "slug": "guide-tariff-update-2026",
-    "path": "guides/factory-electricity-tariff-sep-dec-2026",
-    "kind": "guide",
-    "published": "2026-11-01",
-    "hero": {
-      "project": 16,
-      "index": 3,
-      "alt": {
-        "th": "โซลาร์รูฟท็อปบนโรงงานผลิตภัณฑ์กระดาษแปรรูป กรุงเทพมหานคร ที่ช่วยลดไฟที่ซื้อจากการไฟฟ้า",
-        "en": "Rooftop solar on a processed-paper plant in Bangkok that cuts power bought from the utility"
-      }
-    },
-    "text": {
-      "th": {
-        "title": "ค่าไฟโรงงานงวด ก.ย.-ธ.ค. 2569: ค่า Ft อัตราเฉลี่ย และความเสี่ยงงวดถัดไป",
-        "description": "สรุปค่า Ft และค่าไฟเฉลี่ยของงวด ก.ย.-ธ.ค. 2569 ที่ กกพ. ประกาศ เงินที่นำมาพยุงค่าไฟ ความเสี่ยงงวดหน้า และวิธีที่โรงงานป้องกันค่าไฟผันผวน (อัปเดต 6 พ.ย. 2569)",
-        "intro": "หน้านี้สรุปอัตราค่าไฟฟ้าล่าสุดที่โรงงานควรรู้ และจะอัปเดตทุกครั้งที่ กกพ. ประกาศงวดใหม่ ตัวเลขทั้งหมดอ้างอิงประกาศของ กกพ. ตามที่สื่อรายงาน โปรดตรวจฉบับเต็มของ กกพ. ก่อนใช้ในการตัดสินใจทางการเงิน",
-        "sections": [
-          {
-            "heading": "ตัวเลขล่าสุด (งวด ก.ย.-ธ.ค. 2569)",
-            "body": [
-              "ตามรายงานข่าวจากประกาศของ กกพ."
-            ],
-            "bullets": [
-              "ค่า Ft งวด ก.ย.-ธ.ค. 2569 อยู่ที่ 16.23 สตางค์ต่อหน่วย",
-              "ค่าไฟฟ้าฐาน 3.78 บาทต่อหน่วย",
-              "ค่าไฟเฉลี่ยที่เรียกเก็บประมาณ 3.95 บาทต่อหน่วย (ยังไม่รวมภาษีมูลค่าเพิ่ม)",
-              "ค่าไฟของแต่ละประเภทผู้ใช้ไฟต่างกัน ตรวจในบิลและประกาศฉบับเต็มของ กกพ."
-            ]
-          },
-          {
-            "heading": "ราคานี้ถูกพยุงไว้อย่างไร",
-            "photo": {
-              "project": 16,
-              "index": 8,
-              "alt": {
-                "th": "หลังคาโรงงานผลิตภัณฑ์กระดาษในกรุงเทพมหานครที่ติดโซลาร์ ลดผลกระทบจากค่าไฟที่ผันผวน",
-                "en": "A Bangkok paper-products plant roof with solar, reducing exposure to volatile tariffs"
-              }
-            },
-            "body": [
-              "ตามรายงาน กกพ. นำเงิน claw back ราว 1.6 หมื่นล้านบาทมาช่วยพยุงค่า Ft เพื่อตรึงค่าไฟเฉลี่ยไว้ที่ราว 3.95 บาท ก่อนประกาศมีการรับฟังความคิดเห็นหลายทางเลือกที่ค่าไฟเฉลี่ยอยู่ระหว่างประมาณ 3.95 ถึง 4.73 บาทต่อหน่วย",
-              "การพยุงด้วยเงินก้อนหนึ่งครั้งหมายความว่า งวดถัดไปมีความเสี่ยงที่ค่าไฟจะเพิ่มได้หากต้นทุนเชื้อเพลิงและการซื้อไฟยังสูง"
-            ]
-          },
-          {
-            "heading": "งวดถัดไป",
-            "body": [
-              "กกพ. ประกาศค่า Ft เป็นรายงวดทุกสี่เดือน งวดถัดไปคือ ม.ค.-เม.ย. 2570 เมื่อตรวจเมื่อ 6 พฤศจิกายน 2569 ยังไม่พบข้อเสนอค่า Ft ของงวดนี้ ปีที่แล้ว กกพ. เปิดรับฟังความคิดเห็นงวดต้นปีช่วง 10-23 พฤศจิกายน 2568 จึงคาดว่าจะมีการเปิดรับฟังในช่วงใกล้เคียงกัน แต่ยังไม่มีการยืนยัน ติดตามที่เว็บไซต์ กกพ. และหน้านี้จะอัปเดตเมื่อมีประกาศ"
-            ]
-          },
-          {
-            "heading": "ผลต่อโรงงานและต้นทุนการผลิต",
-            "body": [],
-            "bullets": [
-              "โรงงานใช้ไฟมาก ค่าไฟเป็นต้นทุนที่ผันผวนตามเชื้อเพลิงและนโยบาย",
-              "ค่าไฟที่ลดได้จากโซลาร์คือส่วนที่ทดแทนค่าพลังงานและ Ft ไม่ใช่ทั้งบิล ดู [ค่า Ft คืออะไร](guides/ft-electricity-tariff-explained)",
-              "สัญญา PPA ที่กำหนดราคาต่อหน่วยชัดเจนเป็นการลดความไม่แน่นอนส่วนหนึ่งของต้นทุนไฟ ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)"
-            ]
-          },
-          {
-            "heading": "โรงงานทำอะไรได้บ้าง",
-            "body": [
-              "ตรวจอัตราค่าไฟและโหลดของโรงงาน ลดยอดพุ่ง และพิจารณาผลิตไฟเอง ดู [ลดค่าไฟโรงงาน 7 วิธี](guides/7-ways-to-reduce-factory-electricity-cost) และ [วิธีประเมินผลประหยัดเบื้องต้น](guides/how-to-estimate-factory-solar-savings)"
-            ]
-          },
-          {
-            "heading": "ข้อสงวน",
-            "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบข้อมูลล่าสุดเมื่อ 1 พฤศจิกายน 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ",
-              "ตัวเลขนี้ไม่ใช่ประกาศทางการ แหล่งข่าวบางแห่งรายงานตัวเลขเฉลี่ยต่างกันเล็กน้อย ใช้ประกาศฉบับเต็มของ กกพ. เป็นหลัก"
-            ]
-          }
-        ],
-        "faq": [
-          {
-            "q": "ค่า Ft งวดล่าสุดเท่าไร",
-            "a": "ตามรายงาน กกพ. งวด ก.ย.-ธ.ค. 2569 ค่า Ft อยู่ที่ 16.23 สตางค์ต่อหน่วย ตรวจประกาศฉบับเต็มของ กกพ. เพื่อยืนยัน"
-          },
-          {
-            "q": "ค่าไฟจะขึ้นอีกหรือไม่",
-            "a": "ไม่มีใครยืนยันได้ ราคาปัจจุบันถูกพยุงด้วยเงินก้อนหนึ่งครั้ง งวดถัดไปมีความเสี่ยงขึ้น ควรเตรียมแผนลดความเสี่ยง"
-          },
-          {
-            "q": "หน้านี้อัปเดตเมื่อไร",
-            "a": "เราอัปเดตเมื่อ กกพ. ประกาศงวดใหม่ ข้อมูลล่าสุดตรวจเมื่อ 6 พฤศจิกายน 2569"
-          }
-        ],
-        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
-      },
-      "en": {
-        "title": "Factory Electricity Tariff for Sep-Dec 2026: the Ft Charge, Average Rate and Risk for the Next Period",
-        "description": "The Ft charge and average tariff for Sep-Dec 2026 as announced by the ERC, the funds used to hold it down, the risk next period, and how factories can reduce exposure to volatile power prices (updated 6 Nov 2026).",
-        "intro": "This page summarises the latest electricity tariff factories should know and will be updated each time the ERC announces a new period. All figures follow the ERC announcement as reported by the media. Check the ERC’s full notice before using it in financial decisions.",
-        "sections": [
-          {
-            "heading": "Latest figures (Sep-Dec 2026 period)",
-            "body": [
-              "As reported from the ERC announcement:"
-            ],
-            "bullets": [
-              "The Ft charge for Sep-Dec 2026 is 16.23 satang per unit",
-              "The base tariff is 3.78 baht per unit",
-              "The average tariff charged is about 3.95 baht per unit (before VAT)",
-              "Rates differ by customer class, so check your bill and the ERC’s full notice"
-            ]
-          },
-          {
-            "heading": "How the price is being held",
-            "photo": {
-              "project": 16,
-              "index": 8,
-              "alt": {
-                "th": "A Bangkok paper-products plant roof with solar, reducing exposure to volatile tariffs",
-                "en": "A Bangkok paper-products plant roof with solar, reducing exposure to volatile tariffs"
-              }
-            },
-            "body": [
-              "According to reports, the ERC used about 16 billion baht of claw-back funds to support the Ft and hold the average tariff near 3.95 baht. Before the announcement, several options were consulted on, with average tariffs between roughly 3.95 and 4.73 baht per unit.",
-              "Support from a one-off fund means there is a risk that the tariff could rise in the next period if fuel and power-purchase costs stay high."
-            ]
-          },
-          {
-            "heading": "The next period",
-            "body": [
-              "The ERC sets Ft every four months. The next period is Jan-Apr 2027. As of 6 November 2026 we found no Ft proposal for it. Last year the ERC ran its consultation for the early-year period from 10 to 23 November 2025, so a similar timing is likely but not confirmed. Follow the ERC website; this page will be updated when it is announced."
-            ]
-          },
-          {
-            "heading": "What it means for factories and production cost",
-            "body": [],
-            "bullets": [
-              "A heavy electricity user faces a cost that moves with fuel and policy",
-              "What solar offsets is the energy and Ft part, not the whole bill. See [What is the Ft charge?](guides/ft-electricity-tariff-explained)",
-              "A PPA with a clearly defined unit price removes part of the uncertainty in power cost. See the [complete private PPA guide](guides/private-ppa-complete-guide)"
-            ]
-          },
-          {
-            "heading": "What factories can do",
-            "body": [
-              "Check your tariff and load, cut peaks, and consider generating your own. See [7 ways to reduce factory electricity cost](guides/7-ways-to-reduce-factory-electricity-cost) and [How to estimate savings](guides/how-to-estimate-factory-solar-savings)."
-            ]
-          },
-          {
-            "heading": "Disclaimer",
-            "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 1 November 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide.",
-              "These figures are not an official notice; some sources report slightly different averages. Use the ERC’s full announcement as the reference."
-            ]
-          }
-        ],
-        "faq": [
-          {
-            "q": "What is the latest Ft charge?",
-            "a": "According to ERC reporting, 16.23 satang per unit for Sep-Dec 2026. Check the ERC’s full notice to confirm."
-          },
-          {
-            "q": "Will tariffs rise again?",
-            "a": "No one can confirm. The current price is held by a one-off fund, so the next period carries a risk of an increase. Plan to reduce exposure."
-          },
-          {
-            "q": "When is this page updated?",
-            "a": "When the ERC announces a new period. Last checked on 6 November 2026."
-          }
-        ],
-        "cta": "Send your bill, get a free assessment"
-      }
-    }
-  },
-  {
     "slug": "guide-solar-chiller",
     "path": "guides/rooftop-solar-with-chiller-cooling-as-a-service",
     "kind": "guide",
@@ -7040,7 +6746,7 @@
             "bullets": [
               "Private PPA และโซลาร์รูฟท็อปสำหรับโรงงาน ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)",
               "Direct PPA, UGT และทางเลือกพลังงานสะอาด ดู [Direct PPA ในประเทศไทย](guides/direct-ppa-thailand-explained)",
-              "ค่าไฟโรงงานและค่า Ft ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-sep-dec-2026)",
+              "ค่าไฟโรงงานและค่า Ft ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)",
               "CBAM, Scope 2 และการรายงานคาร์บอน ดู [CBAM สำหรับผู้ส่งออกไทย](guides/cbam-thai-exporters-rooftop-solar)",
               "การขออนุญาตติดตั้งโซลาร์รูฟท็อป ดู [ขั้นตอนจดแจ้งและขออนุญาต](guides/rooftop-solar-registration-and-permits-step-by-step)"
             ]
@@ -7102,7 +6808,7 @@
             "bullets": [
               "Private PPA and rooftop solar for factories. See the [complete private PPA guide](guides/private-ppa-complete-guide)",
               "Direct PPA, UGT and clean-power options. See [Direct PPA in Thailand](guides/direct-ppa-thailand-explained)",
-              "Factory electricity and the Ft charge. See [the latest factory tariff](guides/factory-electricity-tariff-sep-dec-2026)",
+              "Factory electricity and the Ft charge. See [the latest factory tariff](guides/factory-electricity-tariff-thailand)",
               "CBAM, Scope 2 and carbon reporting. See [CBAM for Thai exporters](guides/cbam-thai-exporters-rooftop-solar)",
               "Permits for rooftop solar. See [Registration and permits](guides/rooftop-solar-registration-and-permits-step-by-step)"
             ]
@@ -7328,7 +7034,7 @@
             "heading": "อัตราตามสัญญาถูกกำหนดจากอะไร",
             "body": [],
             "bullets": [
-              "อัตราค่าไฟของการไฟฟ้าที่โรงงานใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) ซึ่งเป็นตัวเทียบหลัก ดู [ค่าไฟโรงงาน ก.ย.–ธ.ค. 2569](guides/factory-electricity-tariff-sep-dec-2026) และ [ค่า Ft](guides/ft-electricity-tariff-explained)",
+              "อัตราค่าไฟของการไฟฟ้าที่โรงงานใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) ซึ่งเป็นตัวเทียบหลัก ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand) และ [ค่า Ft](guides/ft-electricity-tariff-explained)",
               "ต้นทุนลงทุนของระบบ ซึ่งขึ้นกับขนาด ชนิดหลังคา และงานโครงสร้าง ดู [ต้นทุนต่อ kW](guides/rooftop-solar-cost-per-kw-factory) และ [หลังคาแต่ละแบบ](guides/rooftop-solar-metal-sheet-vs-concrete-roof)",
               "ปริมาณไฟที่ใช้ได้จริงในโรงงานช่วงกลางวัน ถ้าใช้ไฟกลางวันมาก ไฟโซลาร์ถูกใช้หมด ต้นทุนต่อหน่วยจึงต่ำลง",
               "อายุสัญญา ความเสี่ยงที่ผู้ให้บริการรับ และข้อกำหนดเรื่องการรื้อถอนหรือโอนกรรมสิทธิ์เมื่อครบสัญญา"
@@ -7400,7 +7106,7 @@
             "heading": "What the contract rate is based on",
             "body": [],
             "bullets": [
-              "The utility tariff your factory pays today (customer category, voltage and TOU), which is the main benchmark. See [factory tariff Sep–Dec 2026](guides/factory-electricity-tariff-sep-dec-2026) and the [Ft charge](guides/ft-electricity-tariff-explained).",
+              "The utility tariff your factory pays today (customer category, voltage and TOU), which is the main benchmark. See [the latest factory tariff](guides/factory-electricity-tariff-thailand) and the [Ft charge](guides/ft-electricity-tariff-explained).",
               "The cost of building the system, which depends on size, roof type and structural work. See [cost per kW](guides/rooftop-solar-cost-per-kw-factory) and [roof types](guides/rooftop-solar-metal-sheet-vs-concrete-roof).",
               "How much of the solar output your factory can use in the daytime. If daytime load is high, nearly all solar energy is consumed on site, which lowers the cost per unit.",
               "Contract term, the risks the provider carries, and the terms for removal or ownership transfer at the end."
@@ -7638,7 +7344,7 @@
             "heading": "ส่วนของบิลที่สำคัญต่อโซลาร์",
             "body": [],
             "bullets": [
-              "ประเภทผู้ใช้ไฟและอัตรา: โรงงานส่วนใหญ่อยู่ในอัตราตามช่วงเวลาของการใช้ (TOU) ซึ่งแบ่งเป็น On-Peak และ Off-Peak ดูอัตราล่าสุดที่ [ค่าไฟโรงงาน ก.ย.–ธ.ค. 2569](guides/factory-electricity-tariff-sep-dec-2026)",
+              "ประเภทผู้ใช้ไฟและอัตรา: โรงงานส่วนใหญ่อยู่ในอัตราตามช่วงเวลาของการใช้ (TOU) ซึ่งแบ่งเป็น On-Peak และ Off-Peak ดูอัตราล่าสุดที่ [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)",
               "หน่วยที่ใช้ (kWh) แยกตามช่วงเวลา: โซลาร์ผลิตไฟในเวลากลางวัน จึงเทียบกับไฟช่วง On-Peak ที่ใช้ในเวลากลางวันเป็นหลัก",
               "ค่าความต้องการพลังไฟฟ้า (Demand charge, kW): โซลาร์ลดหน่วยไฟที่ซื้อได้ แต่อาจลดค่าความต้องการพลังไฟฟ้าได้ไม่แน่นอน เพราะค่านี้คิดจากช่วงที่ใช้ไฟสูงสุด ซึ่งอาจเกิดตอนแดดน้อย",
               "ค่า Ft และภาษีมูลค่าเพิ่ม: ค่า Ft ปรับเป็นรอบ ดู [อธิบายค่า Ft](guides/ft-electricity-tariff-explained)",
@@ -7701,7 +7407,7 @@
             "heading": "The parts of the bill that matter for solar",
             "body": [],
             "bullets": [
-              "Customer category and tariff: most factories are on a time-of-use (TOU) rate with On-Peak and Off-Peak periods. See the latest rates in [factory tariff Sep–Dec 2026](guides/factory-electricity-tariff-sep-dec-2026).",
+              "Customer category and tariff: most factories are on a time-of-use (TOU) rate with On-Peak and Off-Peak periods. See current rates in [the latest factory tariff](guides/factory-electricity-tariff-thailand).",
               "Energy used (kWh) by period: solar produces in daylight, so the comparison is mainly with daytime On-Peak energy.",
               "Demand charge (kW): solar cuts the energy you buy, but its effect on the demand charge is less certain because that charge is set by your peak, which can occur when sunshine is low.",
               "The Ft charge and VAT: Ft is adjusted in rounds. See the [Ft charge explained](guides/ft-electricity-tariff-explained).",
@@ -8182,7 +7888,7 @@
       "th": {
         "title": "คำนวณโซลาร์โรงงาน: ขนาดระบบและค่าไฟที่ประหยัดได้",
         "description": "กรอกค่าไฟต่อเดือน ดูขนาดโซลาร์รูฟท็อป พื้นที่หลังคา ไฟที่ผลิตได้ต่อปี และเงินที่ประหยัดได้โดยประมาณภายใต้สัญญา PPA พร้อมวิธีคำนวณแบบเปิดเผย",
-        "intro": "กรอกค่าไฟต่อเดือนของโรงงาน แล้วดูขนาดระบบโซลาร์ พื้นที่หลังคาที่ต้องใช้ และเงินที่ประหยัดได้โดยประมาณ ตัวอย่างเช่น ค่าไฟ 500,000 บาทต่อเดือน ใช้ไฟกลางวันเป็นหลัก เหมาะกับระบบประมาณ 680 kWp ใช้หลังคาราว 4,080 ตารางเมตร ผลิตไฟได้ประมาณ 850,000 หน่วยต่อปี",
+        "intro": "กรอกค่าไฟต่อเดือนของโรงงาน แล้วดูขนาดระบบโซลาร์ พื้นที่หลังคาที่ต้องใช้ และเงินที่ประหยัดได้โดยประมาณ ตัวอย่างเช่น ค่าไฟ 500,000 บาทต่อเดือน ใช้ไฟกลางวันเป็นหลัก เหมาะกับระบบประมาณ 700 kWp ใช้หลังคาราว 4,200 ตารางเมตร ผลิตไฟได้ประมาณ 875,000 หน่วยต่อปี",
         "sections": [
           {
             "heading": "เราคำนวณอย่างไร",
@@ -8191,7 +7897,8 @@
             ],
             "bullets": [
               "ไฟที่ใช้ต่อปี = ค่าไฟต่อเดือน ÷ ค่าไฟเฉลี่ยต่อหน่วย × 12",
-              "ค่าไฟเฉลี่ยเริ่มต้น 3.95 บาทต่อหน่วย (ก่อน VAT) เป็นค่าเฉลี่ยงวด ก.ย.-ธ.ค. 2569 แก้เป็นตัวเลขของคุณได้",
+              "ค่าไฟเฉลี่ยเริ่มต้นก่อน VAT คือ 3.86 บาทต่อหน่วยสำหรับบิลปี 2569 (ค่าเฉลี่ยงวด ก.ย.-ธ.ค.) และ 4.73 บาทสำหรับบิลตั้งแต่ ม.ค. 2570 แก้เป็นตัวเลขของคุณได้",
+              "ถ้าใช้บิลปี 2569 เราบวกค่า Ft ที่เพิ่ม 0.8711 บาทต่อหน่วยตั้งแต่ ม.ค. 2570 ก่อนคิดเงินที่ประหยัดได้ ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)",
               "สัดส่วนไฟที่ใช้ช่วงแดดออก: กลางวันเป็นหลัก 70% ตลอด 24 ชั่วโมง 40% กลางคืนเป็นหลัก 20%",
               "ออกแบบระบบให้ผลิตประมาณ 80% ของไฟที่ใช้ช่วงกลางวัน เพื่อให้ไฟเกือบทั้งหมดถูกใช้ในโรงงาน",
               "ไฟที่ผลิตได้ 1,250 หน่วยต่อ kWp ต่อปี คิดจากผลผลิตเฉลี่ยต่อวันช่วงล่าสุดของระบบที่ Power Express เดินเครื่องอยู่ แล้วคูณเป็นรายปี ค่าจริงต่างกันตามหน้างานและฤดูกาล",
@@ -8202,13 +7909,13 @@
           {
             "heading": "ตัวอย่าง: ค่าไฟ 500,000 บาทต่อเดือน",
             "body": [
-              "โรงงานที่ใช้ไฟกลางวันเป็นหลัก ค่าไฟเฉลี่ย 3.95 บาทต่อหน่วย ใช้ไฟประมาณ 1.52 ล้านหน่วยต่อปี ส่วนลด 10% ด้านล่างเป็นค่าสมมติเพื่ออธิบายเท่านั้น ไม่ใช่อัตราของ Power Express"
+              "โรงงานที่ใช้ไฟกลางวันเป็นหลัก จ่ายเฉลี่ย 3.86 บาทต่อหน่วยในบิลปี 2569 ใช้ไฟประมาณ 1.55 ล้านหน่วยต่อปี ตั้งแต่ ม.ค. 2570 ค่า Ft ทำให้บิลเพิ่มประมาณ 113,000 บาทต่อเดือน ส่วนลด 10% ด้านล่างเป็นค่าสมมติเพื่ออธิบายเท่านั้น ไม่ใช่อัตราของ Power Express"
             ],
             "bullets": [
-              "ขนาดระบบประมาณ 680 kWp บนหลังคาราว 4,080 ตารางเมตร",
-              "ผลิตไฟได้ประมาณ 850,000 หน่วยต่อปี หรือ 56% ของไฟที่ใช้ทั้งหมด",
-              "ถ้าอัตรา PPA ต่ำกว่าค่าไฟเดิม 10% จะประหยัดประมาณ 336,000 บาทต่อปี โดยไม่ต้องลงทุนก้อนแรก",
-              "ลดการปล่อยคาร์บอนประมาณ 425 ตันต่อปี"
+              "ขนาดระบบประมาณ 700 kWp บนหลังคาราว 4,200 ตารางเมตร",
+              "ผลิตไฟได้ประมาณ 875,000 หน่วยต่อปี หรือ 56% ของไฟที่ใช้ทั้งหมด",
+              "ถ้าอัตรา PPA ต่ำกว่าค่าไฟใหม่ 10% และค่า Ft คงเดิมทั้งปี จะประหยัดประมาณ 414,000 บาทต่อปี โดยไม่ต้องลงทุนก้อนแรก",
+              "ลดการปล่อยคาร์บอนประมาณ 437 ตันต่อปี"
             ]
           },
           {
@@ -8233,7 +7940,7 @@
         "faq": [
           {
             "q": "ค่าไฟ 500,000 บาทต่อเดือน ควรติดโซลาร์กี่ kW",
-            "a": "ถ้าใช้ไฟกลางวันเป็นหลัก ประมาณ 680 kWp ถ้าเดินเครื่องตลอด 24 ชั่วโมง ประมาณ 390 kWp ขนาดจริงขึ้นกับโหลดและหลังคา"
+            "a": "ถ้าใช้ไฟกลางวันเป็นหลัก ประมาณ 700 kWp ถ้าเดินเครื่องตลอด 24 ชั่วโมง ประมาณ 400 kWp (คิดจากบิลปี 2569) ขนาดจริงขึ้นกับโหลดและหลังคา"
           },
           {
             "q": "โซลาร์ 1 kWp ใช้พื้นที่หลังคาเท่าไร",
@@ -8249,7 +7956,7 @@
       "en": {
         "title": "Solar Savings Calculator for Factories in Thailand",
         "description": "Enter your monthly electricity bill to see a rough rooftop solar size, roof area, yearly output and saving under a PPA, with every assumption shown.",
-        "intro": "Enter your factory’s monthly electricity bill to see a rough solar system size, the roof area it needs and what a PPA could save. For example, a daytime factory with a THB 500,000 monthly bill suits about 680 kWp on roughly 4,080 m² of roof, producing about 850,000 kWh a year.",
+        "intro": "Enter your factory’s monthly electricity bill to see a rough solar system size, the roof area it needs and what a PPA could save. For example, a daytime factory with a THB 500,000 monthly bill suits about 700 kWp on roughly 4,200 m² of roof, producing about 875,000 kWh a year.",
         "sections": [
           {
             "heading": "How we work it out",
@@ -8258,7 +7965,8 @@
             ],
             "bullets": [
               "Yearly use = monthly bill ÷ average price per unit × 12",
-              "The starting price of THB 3.95 per unit (before VAT) is the national average for Sep-Dec 2026. Change it to match your bill",
+              "The starting price before VAT is THB 3.86 per unit for a 2026 bill (the September to December average) and THB 4.73 for bills from January 2027. Change it to match your bill",
+              "For a 2026 bill, we add the Ft increase of THB 0.8711 per unit from January 2027 before working out the saving. See the [latest factory tariff](guides/factory-electricity-tariff-thailand)",
               "Share of power used while the sun is up: 70% for daytime sites, 40% for 24-hour sites, 20% for night-time sites",
               "The system is sized to about 80% of daytime use, so nearly all of its power is used on site",
               "Output of 1,250 kWh per kWp a year: the recent average daily output of the systems Power Express operates, multiplied to a full year. Actual output varies by site and season",
@@ -8269,13 +7977,13 @@
           {
             "heading": "Example: a THB 500,000 monthly bill",
             "body": [
-              "A mostly daytime factory paying THB 3.95 per unit uses about 1.52 million kWh a year. The 10% discount below is hypothetical, for explanation only. It is not a Power Express rate."
+              "A mostly daytime factory paying THB 3.86 per unit on a 2026 bill uses about 1.55 million kWh a year. From January 2027 the Ft charge adds about THB 113,000 a month. The 10% discount below is hypothetical, for explanation only. It is not a Power Express rate."
             ],
             "bullets": [
-              "System size of about 680 kWp on roughly 4,080 m² of roof",
-              "About 850,000 kWh a year, or 56% of total use",
-              "If the PPA rate were 10% below the utility tariff, a saving of about THB 336,000 a year with no upfront investment",
-              "About 425 tonnes of CO₂ avoided a year"
+              "System size of about 700 kWp on roughly 4,200 m² of roof",
+              "About 875,000 kWh a year, or 56% of total use",
+              "If the PPA rate were 10% below the new tariff and the Ft stayed the same all year, a saving of about THB 414,000 a year with no upfront investment",
+              "About 437 tonnes of CO₂ avoided a year"
             ]
           },
           {
@@ -8300,7 +8008,7 @@
         "faq": [
           {
             "q": "What size of solar suits a THB 500,000 monthly bill?",
-            "a": "About 680 kWp for a mostly daytime factory, or about 390 kWp for one running around the clock. The real size depends on your load and roof."
+            "a": "About 700 kWp for a mostly daytime factory, or about 400 kWp for one running around the clock, based on a 2026 bill. The real size depends on your load and roof."
           },
           {
             "q": "How much roof does 1 kWp of solar need?",
@@ -9199,7 +8907,7 @@
           {
             "heading": "ต้องใช้ระบบขนาดเท่าไร",
             "body": [
-              "ตัวอย่าง: โรงงานที่จ่ายค่าไฟเดือนละ 500,000 บาท และใช้ไฟกลางวันเป็นหลัก อาจเหมาะกับระบบประมาณ 680 kWp ซึ่งใช้หลังคาประมาณ 4,080 ตารางเมตร ตัวเลขนี้เป็นการประมาณเบื้องต้น ลองใส่ค่าไฟของคุณใน [เครื่องคำนวณโซลาร์](solar-savings-calculator)"
+              "ตัวอย่าง: โรงงานที่จ่ายค่าไฟเดือนละ 500,000 บาท และใช้ไฟกลางวันเป็นหลัก อาจเหมาะกับระบบประมาณ 700 kWp ซึ่งใช้หลังคาประมาณ 4,200 ตารางเมตร ตัวเลขนี้เป็นการประมาณเบื้องต้น ลองใส่ค่าไฟของคุณใน [เครื่องคำนวณโซลาร์](solar-savings-calculator)"
             ]
           },
           {
@@ -9302,7 +9010,7 @@
           {
             "heading": "What size of system do you need?",
             "body": [
-              "As an example, a factory with a THB 500,000 monthly bill and mostly daytime use might suit about 680 kWp, which needs around 4,080 square metres of roof. This is a first estimate. Try your own bill in the [solar calculator](solar-savings-calculator)."
+              "As an example, a factory with a THB 500,000 monthly bill and mostly daytime use might suit about 700 kWp, which needs around 4,200 square metres of roof. This is a first estimate. Try your own bill in the [solar calculator](solar-savings-calculator)."
             ]
           },
           {
@@ -9333,6 +9041,518 @@
           {
             "q": "How do I know if it is worth it?",
             "a": "It depends on your bills and your roof. Send us your bill and get a free assessment within 48 business hours."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
+    "slug": "guide-tariff-update-2026",
+    "path": "guides/factory-electricity-tariff-thailand",
+    "kind": "guide",
+    "published": "2026-11-01",
+    "updated": "2026-12-22",
+    "hero": {
+      "project": 16,
+      "index": 3,
+      "alt": {
+        "th": "โซลาร์รูฟท็อปบนโรงงานผลิตภัณฑ์กระดาษแปรรูป กรุงเทพมหานคร ที่ช่วยลดไฟที่ซื้อจากการไฟฟ้า",
+        "en": "Rooftop solar on a processed-paper plant in Bangkok that cuts power bought from the utility"
+      }
+    },
+    "text": {
+      "th": {
+        "title": "ค่าไฟโรงงาน ม.ค.-เม.ย. 2570: Ft ขึ้นเป็น 103.34 สตางค์",
+        "description": "ค่าไฟโรงงานงวด ม.ค.-เม.ย. 2570: ค่า Ft ขึ้นจาก 16.23 เป็น 103.34 สตางค์ต่อหน่วย ค่าไฟเฉลี่ย 4.73 บาท ดูผลต่อบิลและสิ่งที่โรงงานทำได้",
+        "intro": "ตั้งแต่มกราคม 2570 ค่า Ft ของโรงงานขนาดกลางและขนาดใหญ่ขึ้นจาก 16.23 เป็น 103.34 สตางค์ต่อหน่วย หรือเพิ่ม 0.87 บาททุกหน่วยที่ซื้อจากการไฟฟ้า ค่าไฟเฉลี่ยของกลุ่มนี้อยู่ที่ 4.73 บาทต่อหน่วยก่อน VAT โรงงานที่ใช้ไฟเดือนละ 100,000 หน่วยจะจ่ายเพิ่มประมาณ 87,000 บาทต่อเดือน",
+        "sections": [
+          {
+            "heading": "ค่า Ft และค่าไฟเฉลี่ย ม.ค.-เม.ย. 2570",
+            "body": [
+              "กกพ. อนุมัติค่า Ft แบบสองอัตราเมื่อ 27 พฤศจิกายน 2569 ตาม [ข่าวของ กกพ.](https://www.erc.or.th/th/news-release/3532) และ [ประกาศของ MEA](https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570) ตัวเลขทั้งหมดยังไม่รวม VAT"
+            ],
+            "table": {
+              "head": [
+                "ผู้ใช้ไฟ",
+                "ค่า Ft ก.ย.-ธ.ค. 2569",
+                "ค่า Ft ม.ค.-เม.ย. 2570",
+                "ค่าไฟเฉลี่ย ม.ค.-เม.ย. 2570"
+              ],
+              "rows": [
+                [
+                  "โรงงาน กิจการขนาดกลางและใหญ่ และผู้ใช้ไฟประเภทอื่น",
+                  "16.23 สตางค์",
+                  "103.34 สตางค์",
+                  "4.73 บาทต่อหน่วย"
+                ],
+                [
+                  "บ้าน กิจการขนาดเล็ก (ประเภทที่ 2) และสูบน้ำเพื่อการเกษตร",
+                  "16.23 สตางค์",
+                  "16.23 สตางค์",
+                  "3.86 บาทต่อหน่วย"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "บิลค่าไฟโรงงานจะเพิ่มเท่าไร",
+            "body": [
+              "คำนวณจากค่า Ft ที่เพิ่ม 0.8711 บาทต่อหน่วย โดยใช้ไฟเท่าเดิมและยังไม่รวม VAT จำนวนหน่วยที่ใช้ดูได้จากบิลของคุณ",
+              "ถ้าไม่ทราบจำนวนหน่วย ใช้ [เครื่องคำนวณ](solar-savings-calculator) ประมาณจากค่าไฟต่อเดือนได้"
+            ],
+            "table": {
+              "head": [
+                "ใช้ไฟต่อเดือน",
+                "จ่ายเพิ่มต่อเดือน",
+                "จ่ายเพิ่มรวม 4 เดือน"
+              ],
+              "rows": [
+                [
+                  "50,000 หน่วย",
+                  "ประมาณ 43,600 บาท",
+                  "ประมาณ 174,000 บาท"
+                ],
+                [
+                  "100,000 หน่วย",
+                  "ประมาณ 87,100 บาท",
+                  "ประมาณ 348,000 บาท"
+                ],
+                [
+                  "500,000 หน่วย",
+                  "ประมาณ 436,000 บาท",
+                  "ประมาณ 1.74 ล้านบาท"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "ทำไมโรงงานจ่ายมากกว่าบ้าน",
+            "photo": {
+              "project": 16,
+              "index": 8,
+              "alt": {
+                "th": "หลังคาโรงงานผลิตภัณฑ์กระดาษในกรุงเทพมหานครที่ติดโซลาร์",
+                "en": "A Bangkok paper-products plant roof with solar"
+              }
+            },
+            "body": [
+              "เมื่อ 13 พฤศจิกายน 2569 กพช. มีมติจัดสรรก๊าซจากอ่าวไทยซึ่งราคาถูกกว่าให้ผลิตไฟสำหรับบ้าน กิจการขนาดเล็ก และเกษตรกรก่อน ผู้ใช้ไฟกลุ่มอื่นจึงรับต้นทุนเชื้อเพลิงส่วนที่แพงกว่า ตามรายงานของ [The Nation](https://www.nationthailand.com/business/economy/40074088)"
+            ]
+          },
+          {
+            "heading": "โซลาร์รูฟท็อปช่วยได้แค่ไหน",
+            "body": [
+              "ไฟโซลาร์ทุกหน่วยที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายทั้งค่าพลังงานและค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ไฟโซลาร์แต่ละหน่วยจึงมีค่ามากขึ้น",
+              "โซลาร์ไม่ได้ลดทั้งบิล ค่าความต้องการพลังไฟฟ้าและไฟที่ใช้ตอนกลางคืนยังต้องจ่ายตามเดิม ดู [วิธีอ่านบิลโรงงาน](guides/how-to-read-your-factory-electricity-bill-for-solar)",
+              "ใน [Private PPA](guides/private-ppa-complete-guide) ผู้ให้บริการลงทุนให้ และคุณจ่ายตามอัตราในสัญญา ถ้าสัญญาอ้างอิงค่าไฟของการไฟฟ้า ให้ตรวจว่าอัตราจะปรับตามค่า Ft อย่างไร"
+            ]
+          },
+          {
+            "heading": "โรงงานควรทำอะไรตอนนี้",
+            "body": [],
+            "bullets": [
+              "ดูจำนวนหน่วยในบิล แล้วคูณ 0.8711 เพื่อประมาณค่าใช้จ่ายที่เพิ่มในงบปี 2570",
+              "ตรวจประเภทผู้ใช้ไฟในบิล ประเภทที่ 2 ยังใช้ค่า Ft อัตราเดิม",
+              "ลดการใช้ไฟช่วงพีคและอุดจุดสูญเสีย ดู [7 วิธีลดค่าไฟโรงงาน](guides/7-ways-to-reduce-factory-electricity-cost)",
+              "ประมาณขนาดโซลาร์ด้วย [เครื่องคำนวณ](solar-savings-calculator) หรือ [ส่งบิลเพื่อรับการประเมินฟรี](free-assessment)"
+            ]
+          },
+          {
+            "heading": "ค่าไฟเฉลี่ยย้อนหลัง ปี 2569",
+            "body": [
+              "ค่าเฉลี่ยก่อน VAT งวด ก.ย.-ธ.ค. 2569 ประกาศไว้ที่ 3.95 บาท แล้วลดเป็น 3.86 บาทเพราะ กกพ. ปรับลดอัตราของบ้านอยู่อาศัย ไม่ใช่อัตราของโรงงาน ตามรายงานของ [ไทยรัฐ](https://www.thairath.co.th/news/governmentpolicy/2952578)"
+            ],
+            "table": {
+              "head": [
+                "งวด",
+                "ค่าไฟเฉลี่ย (บาทต่อหน่วย)"
+              ],
+              "rows": [
+                [
+                  "ม.ค.-เม.ย. 2569",
+                  "3.88"
+                ],
+                [
+                  "พ.ค.-ส.ค. 2569",
+                  "3.95"
+                ],
+                [
+                  "ก.ย.-ธ.ค. 2569",
+                  "3.86"
+                ],
+                [
+                  "ม.ค.-เม.ย. 2570",
+                  "4.73 สำหรับโรงงานและกิจการขนาดกลางขึ้นไป"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "ข้อสงวน",
+            "body": [
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก",
+              "ค่าไฟเฉลี่ยเป็นค่าเฉลี่ยของผู้ใช้ไฟทั้งกลุ่ม ค่าไฟจริงของโรงงานขึ้นกับประเภทผู้ใช้ไฟ แรงดัน และช่วงเวลาที่ใช้ไฟ"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "ค่า Ft โรงงานงวด ม.ค.-เม.ย. 2570 เท่าไร",
+            "a": "103.34 สตางค์ต่อหน่วยก่อน VAT เพิ่มจาก 16.23 สตางค์ ใช้กับผู้ใช้ไฟทุกประเภทยกเว้นบ้าน กิจการขนาดเล็ก และสูบน้ำเพื่อการเกษตร"
+          },
+          {
+            "q": "ค่าไฟโรงงานขึ้นกี่บาทต่อหน่วย",
+            "a": "ค่า Ft เพิ่ม 0.8711 บาทต่อหน่วยก่อน VAT โรงงานที่ใช้ไฟเดือนละ 100,000 หน่วยจ่ายเพิ่มประมาณ 87,000 บาทต่อเดือน"
+          },
+          {
+            "q": "งวด พ.ค.-ส.ค. 2570 ค่าไฟจะเป็นเท่าไร",
+            "a": "ณ วันที่ 22 ธันวาคม 2569 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Thailand Factory Electricity Tariff 2027: Ft Rises in January",
+        "description": "Thailand’s factory electricity cost for Jan-Apr 2027: the Ft charge rises from 16.23 to 103.34 satang a unit and the average is THB 4.73. See the effect on your bill.",
+        "intro": "From January 2027 the Ft charge for medium and large factories in Thailand rises from 16.23 to 103.34 satang per unit. That adds THB 0.87 to every unit bought from the grid. The average for this group is THB 4.73 per unit before VAT. A factory using 100,000 units a month will pay about THB 87,000 more each month.",
+        "sections": [
+          {
+            "heading": "Ft and average tariff for January to April 2027",
+            "body": [
+              "The Energy Regulatory Commission (ERC) approved two Ft rates on 27 November 2026, according to the [ERC news release](https://www.erc.or.th/th/news-release/3532) and the [MEA notice](https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570) (both in Thai). All figures are before VAT."
+            ],
+            "table": {
+              "head": [
+                "Customer",
+                "Ft, Sep-Dec 2026",
+                "Ft, Jan-Apr 2027",
+                "Average tariff, Jan-Apr 2027"
+              ],
+              "rows": [
+                [
+                  "Factories, medium and large businesses, and other users",
+                  "16.23 satang",
+                  "103.34 satang",
+                  "THB 4.73 per unit"
+                ],
+                [
+                  "Homes, small businesses (type 2) and farm water pumping",
+                  "16.23 satang",
+                  "16.23 satang",
+                  "THB 3.86 per unit"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "How much more a factory will pay",
+            "body": [
+              "This uses the Ft increase of THB 0.8711 per unit, with the same power use and before VAT. The number of units is on your bill.",
+              "If you do not know your units, the [calculator](solar-savings-calculator) can estimate them from your monthly bill."
+            ],
+            "table": {
+              "head": [
+                "Monthly use",
+                "Extra each month",
+                "Extra over 4 months"
+              ],
+              "rows": [
+                [
+                  "50,000 units",
+                  "about THB 43,600",
+                  "about THB 174,000"
+                ],
+                [
+                  "100,000 units",
+                  "about THB 87,100",
+                  "about THB 348,000"
+                ],
+                [
+                  "500,000 units",
+                  "about THB 436,000",
+                  "about THB 1.74 million"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "Why factories pay more than homes",
+            "photo": {
+              "project": 16,
+              "index": 8,
+              "alt": {
+                "th": "หลังคาโรงงานผลิตภัณฑ์กระดาษในกรุงเทพมหานครที่ติดโซลาร์",
+                "en": "A Bangkok paper-products plant roof with solar"
+              }
+            },
+            "body": [
+              "On 13 November 2026 the National Energy Policy Council decided that cheaper gas from the Gulf of Thailand goes first to power for homes, small businesses and farm pumping. Other users carry more of the costlier fuel, as reported by [The Nation](https://www.nationthailand.com/business/economy/40074088)."
+            ]
+          },
+          {
+            "heading": "How much rooftop solar can help",
+            "body": [
+              "Every unit of solar power used in the factory is a unit you do not buy from the grid, so you avoid both its energy charge and its Ft. When the Ft rises, each unit of solar is worth more.",
+              "Solar does not cut the whole bill. Demand charges and night-time power still have to be paid. See [how to read a factory bill](guides/how-to-read-your-factory-electricity-bill-for-solar).",
+              "In a [private PPA](guides/private-ppa-complete-guide) the provider funds the system and you pay the contract rate. If the contract follows the utility tariff, check how the rate moves with the Ft."
+            ]
+          },
+          {
+            "heading": "What factories should do now",
+            "body": [],
+            "bullets": [
+              "Take the units on your bill and multiply by 0.8711 to estimate the extra cost in your 2027 budget",
+              "Check the customer type on your bill. Type 2 stays on the old Ft rate",
+              "Cut peak use and losses. See [7 ways to reduce factory electricity cost](guides/7-ways-to-reduce-factory-electricity-cost)",
+              "Estimate a solar size with the [calculator](solar-savings-calculator), or [send your bill for a free assessment](free-assessment)"
+            ]
+          },
+          {
+            "heading": "Average tariffs in 2026",
+            "body": [
+              "Averages before VAT. The September to December average was first set at THB 3.95. It fell to 3.86 because the ERC cut the rates for homes, not for factories, as reported by [Thairath (in Thai)](https://www.thairath.co.th/news/governmentpolicy/2952578)."
+            ],
+            "table": {
+              "head": [
+                "Period",
+                "Average tariff (THB per unit)"
+              ],
+              "rows": [
+                [
+                  "Jan-Apr 2026",
+                  "3.88"
+                ],
+                [
+                  "May-Aug 2026",
+                  "3.95"
+                ],
+                [
+                  "Sep-Dec 2026",
+                  "3.86"
+                ],
+                [
+                  "Jan-Apr 2027",
+                  "4.73 for factories and medium or large businesses"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "Disclaimer",
+            "body": [
+              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill.",
+              "The average tariff covers a whole group of users. Your own cost depends on customer type, voltage and when you use power."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is the Ft charge for factories in January to April 2027?",
+            "a": "103.34 satang per unit before VAT, up from 16.23. It applies to all customer types except homes, small businesses and farm water pumping."
+          },
+          {
+            "q": "How much does electricity rise for Thai factories in 2027?",
+            "a": "The Ft adds THB 0.8711 per unit before VAT. A factory using 100,000 units a month pays about THB 87,000 more each month."
+          },
+          {
+            "q": "What will the tariff be for May to August 2027?",
+            "a": "We had found no announcement by 22 December 2026. The ERC reviews the Ft every four months."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
+    "slug": "guide-ft-explainer",
+    "path": "guides/ft-electricity-tariff-explained",
+    "kind": "guide",
+    "published": "2026-11-01",
+    "updated": "2026-12-22",
+    "text": {
+      "th": {
+        "title": "ค่า Ft คืออะไร และทำไมค่าไฟโรงงานจึงขึ้นในปี 2570",
+        "description": "ค่า Ft คือส่วนของค่าไฟที่ปรับตามต้นทุนเชื้อเพลิง ทบทวนทุก 4 เดือน งวด ม.ค.-เม.ย. 2570 โรงงานจ่าย 103.34 สตางค์ต่อหน่วย ดูวิธีคิดและผลต่อบิล",
+        "intro": "ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) คือส่วนของค่าไฟที่ขึ้นลงตามต้นทุนเชื้อเพลิงและค่าซื้อไฟ กกพ. ทบทวนทุกสี่เดือน งวดมกราคมถึงเมษายน 2570 โรงงานขนาดกลางและใหญ่จ่าย 103.34 สตางค์ต่อหน่วย ส่วนบ้านและกิจการขนาดเล็กจ่าย 16.23 สตางค์ต่อหน่วย (ก่อน VAT)",
+        "sections": [
+          {
+            "heading": "ค่า Ft คืออะไร",
+            "body": [
+              "อัตราค่าไฟฟ้าประกอบด้วยค่าไฟฟ้าฐานและค่า Ft ซึ่งปรับตามต้นทุนที่เปลี่ยนไป เช่น ราคาเชื้อเพลิงและค่าซื้อไฟฟ้า ค่า Ft จึงเป็นเหตุให้ค่าไฟต่อหน่วยขึ้นลงตามช่วงเวลา"
+            ]
+          },
+          {
+            "heading": "ค่า Ft ล่าสุดของโรงงาน",
+            "body": [
+              "ตาม [ประกาศของ MEA](https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570) ก่อน VAT ดูรายละเอียดที่ [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)"
+            ],
+            "table": {
+              "head": [
+                "งวด",
+                "โรงงานขนาดกลางและใหญ่",
+                "บ้านและกิจการขนาดเล็ก"
+              ],
+              "rows": [
+                [
+                  "ก.ย.-ธ.ค. 2569",
+                  "16.23 สตางค์",
+                  "16.23 สตางค์"
+                ],
+                [
+                  "ม.ค.-เม.ย. 2570",
+                  "103.34 สตางค์",
+                  "16.23 สตางค์"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "วิธีคิดค่า Ft ในบิล",
+            "body": [
+              "ค่า Ft = จำนวนหน่วยที่ใช้ × อัตรา Ft ตัวอย่าง: โรงงานใช้ไฟ 100,000 หน่วยต่อเดือน ค่า Ft งวด ม.ค.-เม.ย. 2570 คือ 100,000 × 1.0334 = 103,340 บาท จากเดิม 16,230 บาท เพิ่มขึ้น 87,110 บาทต่อเดือนก่อน VAT"
+            ]
+          },
+          {
+            "heading": "ใครกำหนดและปรับเมื่อไร",
+            "body": [
+              "คณะกรรมการกำกับกิจการพลังงาน (กกพ.) พิจารณาค่า Ft โดยทั่วไปทุกสี่เดือน คือช่วงมกราคมถึงเมษายน พฤษภาคมถึงสิงหาคม และกันยายนถึงธันวาคม"
+            ]
+          },
+          {
+            "heading": "บิลของโรงงานอ่านอย่างไร",
+            "body": [
+              "บิลของโรงงานมักแสดงค่าพลังงานไฟฟ้า ค่าความต้องการพลังไฟฟ้า ค่า Ft และภาษีมูลค่าเพิ่ม ควรดูค่าไฟต่อหน่วยเฉลี่ยจริงย้อนหลังหลายเดือน ไม่ใช่เดือนเดียว ดู [วิธีอ่านบิลค่าไฟโรงงาน](guides/how-to-read-your-factory-electricity-bill-for-solar)"
+            ]
+          },
+          {
+            "heading": "ค่า Ft มีผลต่อโซลาร์อย่างไร",
+            "body": [
+              "ไฟโซลาร์ที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ผลประหยัดจากโซลาร์ก็มากขึ้น และเมื่อค่า Ft ลง ผลประหยัดก็ลดลง",
+              "ใน PPA อัตราค่าไฟจากโซลาร์เป็นไปตามสัญญา ส่วนไฟที่ยังซื้อจากการไฟฟ้ายังขึ้นลงตามค่า Ft ลองประมาณด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator)"
+            ]
+          },
+          {
+            "heading": "โรงงานควรทำอะไร",
+            "body": [],
+            "bullets": [
+              "เก็บบิลย้อนหลังอย่างน้อย 12 เดือนเพื่อดูแนวโน้ม",
+              "ประเมินผลโซลาร์ด้วยหลายสมมติฐานของค่าไฟ ไม่ใช่ค่าเดียว",
+              "ติดตามประกาศ กกพ. เมื่อมีการปรับอัตรา"
+            ]
+          },
+          {
+            "heading": "ข้อสงวน",
+            "body": [
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "ค่า Ft งวด ม.ค.-เม.ย. 2570 เท่าไร",
+            "a": "โรงงานขนาดกลางและใหญ่ 103.34 สตางค์ต่อหน่วย บ้าน กิจการขนาดเล็ก และสูบน้ำเพื่อการเกษตร 16.23 สตางค์ต่อหน่วย ก่อน VAT"
+          },
+          {
+            "q": "ค่า Ft ปรับบ่อยแค่ไหน",
+            "a": "โดยทั่วไปทบทวนทุกสี่เดือน ตรวจสอบประกาศล่าสุดจาก กกพ."
+          },
+          {
+            "q": "ติดโซลาร์แล้วค่า Ft หายไปหรือไม่",
+            "a": "ไม่ ค่า Ft ยังมีผลกับไฟส่วนที่ซื้อจากการไฟฟ้า โซลาร์ลดปริมาณไฟที่ต้องซื้อ"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "What Is the Ft Charge, and Why Do Factory Power Bills Change?",
+        "description": "The Ft charge is the part of a Thai power bill that moves with fuel costs. For Jan-Apr 2027 factories pay 103.34 satang a unit. See how it works on your bill.",
+        "intro": "The Ft charge (automatic tariff adjustment) is the part of a Thai electricity bill that moves with fuel and power-purchase costs. The regulator reviews it every four months. For January to April 2027, medium and large factories pay 103.34 satang per unit, while homes and small businesses pay 16.23 satang (before VAT).",
+        "sections": [
+          {
+            "heading": "What Ft is",
+            "body": [
+              "The electricity rate has a base tariff plus the Ft, which adjusts for changing costs such as fuel and power purchase costs. Ft is why the per-unit price rises and falls over time."
+            ]
+          },
+          {
+            "heading": "The latest Ft rate for factories",
+            "body": [
+              "From the [MEA notice (in Thai)](https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570), before VAT. See the [latest factory tariff](guides/factory-electricity-tariff-thailand) for details."
+            ],
+            "table": {
+              "head": [
+                "Period",
+                "Medium and large factories",
+                "Homes and small businesses"
+              ],
+              "rows": [
+                [
+                  "Sep-Dec 2026",
+                  "16.23 satang",
+                  "16.23 satang"
+                ],
+                [
+                  "Jan-Apr 2027",
+                  "103.34 satang",
+                  "16.23 satang"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "How to work out the Ft on your bill",
+            "body": [
+              "Ft charge = units used × Ft rate. For example, a factory using 100,000 units a month pays 100,000 × 1.0334 = THB 103,340 in Ft for January to April 2027. It paid THB 16,230 before, so the increase is THB 87,110 a month before VAT."
+            ]
+          },
+          {
+            "heading": "Who sets it, and when",
+            "body": [
+              "The Energy Regulatory Commission (ERC) reviews Ft, generally every four months: January to April, May to August, and September to December."
+            ]
+          },
+          {
+            "heading": "Reading a factory bill",
+            "body": [
+              "A factory bill typically shows the energy charge, the demand charge, the Ft and VAT. Look at the real average cost per unit over several months, not one month. See [how to read a factory bill](guides/how-to-read-your-factory-electricity-bill-for-solar)."
+            ]
+          },
+          {
+            "heading": "How Ft affects solar",
+            "body": [
+              "Solar power used in the factory is power you do not buy from the grid, so you pay no Ft on it. When the Ft rises, solar saves more. When it falls, solar saves less.",
+              "Under a PPA the solar rate is set by the contract, while the grid power you still buy keeps moving with the Ft. Try the [solar calculator](solar-savings-calculator)."
+            ]
+          },
+          {
+            "heading": "What a factory should do",
+            "body": [],
+            "bullets": [
+              "keep at least 12 months of bills to see the trend",
+              "test the solar case under several tariff assumptions, not one",
+              "follow ERC announcements when rates change"
+            ]
+          },
+          {
+            "heading": "Disclaimer",
+            "body": [
+              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "What is the Ft rate for January to April 2027?",
+            "a": "Medium and large factories pay 103.34 satang per unit. Homes, small businesses and farm water pumping pay 16.23 satang. Both are before VAT."
+          },
+          {
+            "q": "How often does Ft change?",
+            "a": "It is generally reviewed every four months. Check the latest ERC announcement."
+          },
+          {
+            "q": "Does solar remove the Ft charge?",
+            "a": "No. Ft still applies to the power you buy from the grid; solar reduces how much you buy."
           }
         ],
         "cta": "Send your bill, get a free assessment"
