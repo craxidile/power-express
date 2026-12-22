@@ -24,6 +24,7 @@ const ScreenAssessment = lazy(
   () => import(/* webpackChunkName: "screen-assessment" */ './components/screens/screen-assessment')
 );
 import CookieBanner from './components/_commons/cookie-banner';
+import SunHelper from './components/_commons/sun-helper';
 const ScreenGuide = lazy(() => import('./components/screens/screen-guide'));
 import { IVmScreen, useVmScreen } from './stores/vm-screen';
 
@@ -98,6 +99,7 @@ function App() {
             </Routes>
           </Suspense>
         </ScrollToTopWrapper>
+        <SunHelper />
         <CookieBanner />
       </AppScreen>
     </BrowserRouter>
