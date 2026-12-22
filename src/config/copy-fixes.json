@@ -8,7 +8,9 @@
     ["Headquarter(?!s)", "Headquarters"],
     ["admin@powerexpress1980\\.com", "am@powerexpress1980.com"],
     ["designed for large-scale commercial and industrial facilities,$", "designed for commercial and industrial facilities, funded, installed and maintained for you."],
-    ["Solaredge", "SolarEdge"]
+    ["Solaredge", "SolarEdge"],
+    ["We now operate 23 rooftop solar projects totalling about 8\\.8 MW", "We have now installed 23 solar projects totalling about 8.8 MW, 22 of them in commercial operation"],
+    ["ปัจจุบันเราดำเนินโครงการโซลาร์รูฟท็อป 23 โครงการ รวมประมาณ 8\\.8 เมกะวัตต์", "ปัจจุบันเราติดตั้งโซลาร์แล้ว 23 โครงการ รวมประมาณ 8.8 เมกะวัตต์ โดยเดินระบบเชิงพาณิชย์แล้ว 22 โครงการ"]
   ],
   "projects": {
     "16": {
