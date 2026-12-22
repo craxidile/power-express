@@ -913,7 +913,7 @@ module.exports = [
           {
             heading: 'ผลงานของ Power Express',
             body: [
-              'ณ วันที่ 7 ธันวาคม 2569 Power Express ดำเนินโครงการโซลาร์รูฟท็อป 23 โครงการ กำลังติดตั้งรวมประมาณ 8.8 เมกะวัตต์ ผลิตไฟฟ้าสะอาดสะสมแล้วประมาณ 16.5 ล้านหน่วย (kWh) ตัวเลขล่าสุดดูได้ที่ [ผลงานและผลกระทบ](impact)',
+              'ณ วันที่ 7 ธันวาคม 2569 Power Express ติดตั้งโซลาร์แล้ว 23 โครงการ กำลังติดตั้งรวมประมาณ 8.8 เมกะวัตต์ โดยเดินระบบเชิงพาณิชย์แล้ว 22 โครงการ ผลิตไฟฟ้าสะอาดสะสมแล้วประมาณ 16.5 ล้านหน่วย (kWh) ตัวเลขล่าสุดดูได้ที่ [ผลงานและผลกระทบ](impact)',
               'อ่านข้อมูลโครงการโดยละเอียดได้ที่ [กรณีศึกษา SIFCO ระนอง](guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study) และดูภาพถ่ายจริงที่ [สยามชัยอาหารสากล](project/19)',
             ],
           },
@@ -954,7 +954,7 @@ module.exports = [
           {
             heading: 'Power Express track record',
             body: [
-              'As of 7 December 2026, Power Express operates 23 rooftop solar projects totalling about 8.8 MW, which have produced about 16.5 million kWh of clean electricity. Latest figures: [Track record and impact](impact).',
+              'As of 7 December 2026, Power Express has installed 23 solar projects totalling about 8.8 MW, 22 of them in commercial operation. They have produced about 16.5 million kWh of clean electricity. Latest figures: [Track record and impact](impact).',
               'Full project details are in the [SIFCO Ranong case study](guides/sifco-ranong-1-25-mwp-rooftop-solar-case-study), with real photos at [Siamchai International Food](project/19).',
             ],
           },
