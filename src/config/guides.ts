@@ -13,6 +13,8 @@ export interface GuideSection {
   photo?: GuidePhoto;
   body: string[];
   bullets?: string[];
+  /** Shown after the body text; cells may hold [text](path) links. */
+  table?: { head: string[]; rows: string[][] };
 }
 
 export interface GuideText {
@@ -33,6 +35,8 @@ export interface Guide {
   match?: string[];
   /** ISO date of first publication (articles). */
   published?: string;
+  /** ISO date of the last content update, when it differs from first publication. */
+  updated?: string;
   /** Lead photo for the article (also used as the social/search image). */
   hero?: GuidePhoto;
   text: { [key in Locale]: GuideText };

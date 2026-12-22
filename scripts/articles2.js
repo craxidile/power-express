@@ -57,50 +57,6 @@ module.exports = [
     },
   },
   {
-    slug: 'guide-ft-explainer',
-    path: 'guides/ft-electricity-tariff-explained',
-    kind: 'guide',
-    published,
-    text: {
-      th: {
-        title: 'ค่า Ft คืออะไร และทำไมค่าไฟโรงงานจึงเปลี่ยน',
-        description: 'อธิบายค่า Ft ในบิลค่าไฟ ใครกำหนด ปรับทุกกี่เดือน และมีผลต่อการตัดสินใจติดโซลาร์รูฟท็อปของโรงงานอย่างไร',
-        intro: 'ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) เป็นส่วนหนึ่งของบิลค่าไฟที่ปรับเปลี่ยนตามต้นทุนเชื้อเพลิงและต้นทุนอื่นของระบบไฟฟ้า ทำให้ค่าไฟต่อหน่วยของโรงงานไม่คงที่ตลอดปี',
-        sections: [
-          { heading: 'ค่า Ft คืออะไร', body: ['อัตราค่าไฟฟ้าประกอบด้วยค่าไฟฟ้าฐานและค่า Ft ซึ่งปรับตามต้นทุนที่เปลี่ยนไป เช่น ราคาเชื้อเพลิงและค่าซื้อไฟฟ้า ค่า Ft จึงเป็นเหตุให้ค่าไฟต่อหน่วยขึ้นลงตามช่วงเวลา'] },
-          { heading: 'ใครกำหนดและปรับเมื่อไร', body: ['คณะกรรมการกำกับกิจการพลังงาน (กกพ.) พิจารณาค่า Ft โดยทั่วไปทุกสี่เดือน (ช่วงมกราคมถึงเมษายน พฤษภาคมถึงสิงหาคม และกันยายนถึงธันวาคม) ควรตรวจประกาศล่าสุดจาก กกพ. เสมอ'] },
-          { heading: 'บิลของโรงงานอ่านอย่างไร', body: ['บิลของโรงงานมักแสดงค่าพลังงานไฟฟ้า ค่าความต้องการพลังไฟฟ้า ค่า Ft และภาษีมูลค่าเพิ่ม ควรดูค่าไฟต่อหน่วยเฉลี่ยจริงย้อนหลังหลายเดือน ไม่ใช่เดือนเดียว'] },
-          { heading: 'ค่า Ft มีผลต่อโซลาร์อย่างไร', body: ['เมื่อค่าไฟจากการไฟฟ้าเปลี่ยน ผลประหยัดจากโซลาร์ก็เปลี่ยนตาม ในสัญญา PPA อัตราค่าไฟจากโซลาร์เป็นไปตามสัญญา จึงช่วยให้คาดการณ์ต้นทุนส่วนนั้นได้ง่ายขึ้น แต่ไม่ได้ทำให้ค่าไฟส่วนที่ซื้อจากการไฟฟ้าคงที่'] },
-          { heading: 'โรงงานควรทำอะไร', body: [], bullets: ['เก็บบิลย้อนหลังอย่างน้อย 12 เดือนเพื่อดูแนวโน้ม', 'ประเมินผลโซลาร์ด้วยหลายสมมติฐานของค่าไฟ ไม่ใช่ค่าเดียว', 'ติดตามประกาศ กกพ. เมื่อมีการปรับอัตรา'] },
-          { heading: 'ข้อสงวน', body: [reviewTh, 'บทความนี้ไม่ระบุอัตราค่า Ft ปัจจุบัน เพราะเปลี่ยนแปลงได้ ตรวจสอบจากประกาศล่าสุดของ กกพ. และการไฟฟ้า'] },
-        ],
-        faq: [
-          { q: 'ค่า Ft ปรับบ่อยแค่ไหน', a: 'โดยทั่วไปทบทวนทุกสี่เดือน ตรวจสอบประกาศล่าสุดจาก กกพ.' },
-          { q: 'ติดโซลาร์แล้วค่า Ft หายไปหรือไม่', a: 'ไม่ ค่า Ft ยังมีผลกับไฟส่วนที่ซื้อจากการไฟฟ้า โซลาร์ลดปริมาณไฟที่ต้องซื้อ' },
-        ],
-        cta: cta.th,
-      },
-      en: {
-        title: 'What Is the Ft Charge, and Why Do Factory Power Bills Change?',
-        description: 'What the Ft charge on the electricity bill is, who sets it, how often it changes, and what it means for a factory’s rooftop solar decision.',
-        intro: 'The Ft charge (automatic tariff adjustment) is the part of the electricity bill that moves with fuel and other system costs, which is why a factory’s cost per unit is not constant through the year.',
-        sections: [
-          { heading: 'What Ft is', body: ['The electricity rate has a base tariff plus the Ft, which adjusts for changing costs such as fuel and power purchase costs. Ft is why the per-unit price rises and falls over time.'] },
-          { heading: 'Who sets it, and when', body: ['The Energy Regulatory Commission (ERC) reviews Ft, generally every four months (January to April, May to August, and September to December). Always check the latest ERC announcement.'] },
-          { heading: 'Reading a factory bill', body: ['A factory bill typically shows the energy charge, the demand charge, the Ft and VAT. Look at the real average cost per unit over several months, not one month.'] },
-          { heading: 'How Ft affects solar', body: ['When grid prices move, the savings from solar move with them. Under a PPA the solar power rate is set by contract, which makes that part of your cost easier to forecast, but the grid power you still buy is not fixed.'] },
-          { heading: 'What a factory should do', body: [], bullets: ['keep at least 12 months of bills to see the trend', 'test the solar case under several tariff assumptions, not one', 'follow ERC announcements when rates change'] },
-          { heading: 'Disclaimer', body: [reviewEn, 'This article does not state the current Ft rate because it changes; check the latest ERC and utility announcements.'] },
-        ],
-        faq: [
-          { q: 'How often does Ft change?', a: 'It is generally reviewed every four months. Check the latest ERC announcement.' },
-          { q: 'Does solar remove the Ft charge?', a: 'No. Ft still applies to the power you buy from the grid; solar reduces how much you buy.' },
-        ],
-        cta: cta.en,
-      },
-    },
-  },
-  {
     slug: 'guide-scope2-reporting',
     path: 'guides/scope-2-emissions-rooftop-solar-reporting',
     kind: 'guide',

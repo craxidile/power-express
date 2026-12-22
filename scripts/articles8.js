@@ -154,7 +154,7 @@ module.exports = [
             heading: 'อัตราตามสัญญาถูกกำหนดจากอะไร',
             body: [],
             bullets: [
-              'อัตราค่าไฟของการไฟฟ้าที่โรงงานใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) ซึ่งเป็นตัวเทียบหลัก ดู [ค่าไฟโรงงาน ก.ย.–ธ.ค. 2569](guides/factory-electricity-tariff-sep-dec-2026) และ [ค่า Ft](guides/ft-electricity-tariff-explained)',
+              'อัตราค่าไฟของการไฟฟ้าที่โรงงานใช้อยู่ (ประเภทกิจการ แรงดัน และ TOU) ซึ่งเป็นตัวเทียบหลัก ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand) และ [ค่า Ft](guides/ft-electricity-tariff-explained)',
               'ต้นทุนลงทุนของระบบ ซึ่งขึ้นกับขนาด ชนิดหลังคา และงานโครงสร้าง ดู [ต้นทุนต่อ kW](guides/rooftop-solar-cost-per-kw-factory) และ [หลังคาแต่ละแบบ](guides/rooftop-solar-metal-sheet-vs-concrete-roof)',
               'ปริมาณไฟที่ใช้ได้จริงในโรงงานช่วงกลางวัน ถ้าใช้ไฟกลางวันมาก ไฟโซลาร์ถูกใช้หมด ต้นทุนต่อหน่วยจึงต่ำลง',
               'อายุสัญญา ความเสี่ยงที่ผู้ให้บริการรับ และข้อกำหนดเรื่องการรื้อถอนหรือโอนกรรมสิทธิ์เมื่อครบสัญญา',
@@ -212,7 +212,7 @@ module.exports = [
             heading: 'What the contract rate is based on',
             body: [],
             bullets: [
-              'The utility tariff your factory pays today (customer category, voltage and TOU), which is the main benchmark. See [factory tariff Sep–Dec 2026](guides/factory-electricity-tariff-sep-dec-2026) and the [Ft charge](guides/ft-electricity-tariff-explained).',
+              'The utility tariff your factory pays today (customer category, voltage and TOU), which is the main benchmark. See [the latest factory tariff](guides/factory-electricity-tariff-thailand) and the [Ft charge](guides/ft-electricity-tariff-explained).',
               'The cost of building the system, which depends on size, roof type and structural work. See [cost per kW](guides/rooftop-solar-cost-per-kw-factory) and [roof types](guides/rooftop-solar-metal-sheet-vs-concrete-roof).',
               'How much of the solar output your factory can use in the daytime. If daytime load is high, nearly all solar energy is consumed on site, which lowers the cost per unit.',
               'Contract term, the risks the provider carries, and the terms for removal or ownership transfer at the end.',

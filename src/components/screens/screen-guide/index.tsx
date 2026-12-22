@@ -45,6 +45,7 @@ const T = {
     toc: 'ในบทความนี้',
     faq: 'คำถามที่พบบ่อย',
     related: 'อ่านต่อ',
+    updated: 'ปรับปรุงล่าสุด',
     explore: 'พื้นที่และอุตสาหกรรมที่เราให้บริการ',
     projects: 'โครงการของเราในพื้นที่นี้',
     by: 'โดย',
@@ -65,6 +66,7 @@ const T = {
     toc: 'In this article',
     faq: 'Frequently asked questions',
     related: 'Keep reading',
+    updated: 'Updated',
     explore: 'Areas and industries we serve',
     projects: 'Our projects in this area',
     by: 'By',
@@ -194,7 +196,9 @@ const ScreenGuide = () => {
   const photoFor = (g: Guide, offset = 0, width = 480) => {
     const src =
       photoUrl(g.hero) ??
-      (photos.length ? photos[(hash(g.slug) + offset) % photos.length] : undefined);
+      (photos.length
+        ? photos[(hash(g.slug) + offset) % photos.length]
+        : undefined);
     return src ? pickImage(src, width) : undefined;
   };
   const figureFor = (ph: GuidePhoto) => {
@@ -244,10 +248,17 @@ const ScreenGuide = () => {
   const chars =
     t.intro.length +
     t.sections.reduce(
-      (n, s) => n + s.body.join('').length + (s.bullets ?? []).join('').length,
+      (n, s) =>
+        n +
+        s.body.join('').length +
+        (s.bullets ?? []).join('').length +
+        (s.table?.rows ?? []).flat().join('').length,
       0
     );
-  const minutes = Math.max(2, Math.ceil(chars / (locale === 'th' ? 700 : 1000)));
+  const minutes = Math.max(
+    2,
+    Math.ceil(chars / (locale === 'th' ? 700 : 1000))
+  );
 
   const jsonLd =
     t.faq.length > 0
@@ -331,11 +342,13 @@ const ScreenGuide = () => {
               </Link>
             </nav>
             <span className="self-start px-3 py-1 rounded-full bg-cta-primary text-white text-xs font-medium">
-              {(guide.path.startsWith('press/')
-                ? PRESS_LABEL
-                : guide.slug.startsWith('case-study')
-                  ? CASE_LABEL
-                  : KIND_LABEL[guide.kind])[locale]}
+              {
+                (guide.path.startsWith('press/')
+                  ? PRESS_LABEL
+                  : guide.slug.startsWith('case-study')
+                    ? CASE_LABEL
+                    : KIND_LABEL[guide.kind])[locale]
+              }
             </span>
             <h1 className="text-3xl lg:text-5xl font-semibold leading-tight">
               {t.title}
@@ -345,7 +358,12 @@ const ScreenGuide = () => {
                 <span>
                   {l.by} {AUTHOR[locale].name}, {AUTHOR[locale].title}
                 </span>
-                <span>· {guide.published}</span>
+                <span>
+                  ·{' '}
+                  {guide.updated
+                    ? `${l.updated} ${guide.updated}`
+                    : guide.published}
+                </span>
                 <span>
                   · {minutes} {l.min}
                 </span>
@@ -437,7 +455,10 @@ const ScreenGuide = () => {
                         {tp.items.map((g) => {
                           const img = photoFor(g, 0, 200);
                           return (
-                            <li key={g.slug} className="border-b border-sep-smoke">
+                            <li
+                              key={g.slug}
+                              className="border-b border-sep-smoke"
+                            >
                               <Link
                                 to={`/${locale}/${g.path}`}
                                 className="group py-5 flex gap-x-5"
@@ -489,6 +510,55 @@ const ScreenGuide = () => {
                       {renderInline(p, locale)}
                     </p>
                   ))}
+                  {s.table && (
+                    <div className="overflow-hidden rounded-xl border border-sep-smoke">
+                      <table className="block sm:table w-full text-left text-base text-gray-content">
+                        <thead className="hidden sm:table-header-group bg-green-tag text-white">
+                          <tr>
+                            {s.table.head.map((h) => (
+                              <th
+                                key={h}
+                                scope="col"
+                                className="px-4 py-3 font-medium align-top"
+                              >
+                                {h}
+                              </th>
+                            ))}
+                          </tr>
+                        </thead>
+                        <tbody className="block sm:table-row-group">
+                          {s.table.rows.map((r) => (
+                            <tr
+                              key={r[0]}
+                              className="block sm:table-row border-t border-sep-smoke first:border-t-0 pb-3 sm:pb-0"
+                            >
+                              {r.map((c, ci) =>
+                                ci === 0 ? (
+                                  <th
+                                    key={ci}
+                                    scope="row"
+                                    className="block sm:table-cell px-4 py-3 font-medium text-title-dark bg-gray-50 sm:bg-transparent align-top"
+                                  >
+                                    {renderInline(c, locale)}
+                                  </th>
+                                ) : (
+                                  <td
+                                    key={ci}
+                                    className="block sm:table-cell px-4 pt-3 sm:py-3 align-top"
+                                  >
+                                    <span className="block sm:hidden text-sm font-medium text-title-dark">
+                                      {s.table?.head[ci]}
+                                    </span>
+                                    {renderInline(c, locale)}
+                                  </td>
+                                )
+                              )}
+                            </tr>
+                          ))}
+                        </tbody>
+                      </table>
+                    </div>
+                  )}
                   {s.bullets && (
                     <ul className="flex flex-col gap-y-2 text-base text-gray-content">
                       {s.bullets.map((b) => (
@@ -581,7 +651,9 @@ const ScreenGuide = () => {
                 <Link
                   to={`/${locale}/free-assessment`}
                   onClick={() =>
-                    track('click_assessment_cta', { place: `page_${guide.slug}` })
+                    track('click_assessment_cta', {
+                      place: `page_${guide.slug}`,
+                    })
                   }
                   className="px-6 py-3 rounded-lg bg-cta-primary text-white text-base font-medium"
                 >
@@ -607,7 +679,8 @@ const ScreenGuide = () => {
                   </a>
                   <p className="text-base text-gray-content">
                     {l.authorBio(
-                      portfolioFromImpact(impact.sites, impact.kWp).installedSites,
+                      portfolioFromImpact(impact.sites, impact.kWp)
+                        .installedSites,
                       Math.round(impact.kWp).toLocaleString('en-US')
                     )}
                   </p>

@@ -601,11 +601,18 @@ const guideImages = (g, projects) =>
     .map((ph) => photoSrc(ph, projects))
     .filter(Boolean);
 
+const tableHtml = (t, l) =>
+  t
+    ? `<table><thead><tr>${t.head.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${t.rows
+        .map((r) => `<tr>${r.map((c, i) => (i ? `<td>${inline(c, l)}</td>` : `<th scope="row">${inline(c, l)}</th>`)).join('')}</tr>`)
+        .join('')}</tbody></table>`
+    : '';
+
 const guideBody = (g, l, projects) => {
   const t = g.text[l];
   const byline =
     g.kind === 'guide' && g.published
-      ? `<p>${l === 'th' ? 'โดย' : 'By'} ${esc(author.name[l])}, ${esc(author.title[l])}, ${siteName} · ${g.published}</p>`
+      ? `<p>${l === 'th' ? 'โดย' : 'By'} ${esc(author.name[l])}, ${esc(author.title[l])}, ${siteName} · ${g.updated ? `${l === 'th' ? 'ปรับปรุงล่าสุด' : 'Updated'} ${g.updated}` : g.published}</p>`
       : '';
   const related = relatedProjects(g, projects, l);
   const more = g.slug === 'guides-hub' ? [] : relatedGuides(g.slug);
@@ -632,7 +639,7 @@ const guideBody = (g, l, projects) => {
     t.sections
       .map(
         (s) =>
-          `<section><h2>${esc(s.heading)}</h2>${s.photo ? figureHtml(s.photo, projects, l) : ''}${s.body.map((b) => `<p>${inline(b, l)}</p>`).join('')}${
+          `<section><h2>${esc(s.heading)}</h2>${s.photo ? figureHtml(s.photo, projects, l) : ''}${s.body.map((b) => `<p>${inline(b, l)}</p>`).join('')}${tableHtml(s.table, l)}${
             s.bullets ? `<ul>${s.bullets.map((b) => `<li>${inline(b, l)}</li>`).join('')}</ul>` : ''
           }</section>`
       )
@@ -970,7 +977,7 @@ const writePage = (rel, html) => {
                 description: gt.description,
                 inLanguage: l,
                 mainEntityOfPage: url(l, g.path),
-                ...(g.published && { datePublished: g.published, dateModified: g.published }),
+                ...(g.published && { datePublished: g.published, dateModified: g.updated || g.published }),
                 author: g.kind === 'guide' ? authorLd(l) : { '@id': `${siteUrl}/#organization` },
                 publisher: { '@id': `${siteUrl}/#organization` },
                 image: guideImages(g, projects).length ? guideImages(g, projects) : ogImageDefault,
@@ -1166,7 +1173,7 @@ const writePage = (rel, html) => {
         `## ${t.title}`,
         t.intro,
         '',
-        ...t.sections.flatMap((s) => [`### ${s.heading}`, ...s.body, ...(s.bullets || []).map((b) => `- ${b}`), '']),
+        ...t.sections.flatMap((s) => [`### ${s.heading}`, ...s.body, ...(s.table ? ['', `| ${s.table.head.join(' | ')} |`, `|${s.table.head.map(() => '---').join('|')}|`, ...s.table.rows.map((r) => `| ${r.join(' | ')} |`)] : []), ...(s.bullets || []).map((b) => `- ${b}`), '']),
         '### FAQ',
         ...t.faq.flatMap((f) => [`**${f.q}**`, f.a, '']),
       ];
