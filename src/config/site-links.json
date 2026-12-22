@@ -9,6 +9,7 @@
         ["guides/solar-carport-for-factories", "โซลาร์คาร์พอร์ต", "Solar carport"],
         ["cooling-as-a-service", "Cooling as a Service", "Cooling as a Service"],
         ["government", "ภาครัฐและมหาวิทยาลัย", "Public sector"],
+        ["solar-savings-calculator", "คำนวณค่าไฟที่ประหยัดได้", "Savings calculator"],
         ["free-assessment", "ประเมินโซลาร์ฟรี", "Free assessment"]
       ]
     },

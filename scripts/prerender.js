@@ -413,7 +413,7 @@ const homeExtraHtml = (l) => {
     `<section><h2>${esc(x.howTitle)}</h2><p>${esc(x.howLead)}</p><ol>${x.steps.map(([t, b]) => `<li><strong>${esc(t)}</strong>: ${esc(b)}</li>`).join('')}</ol></section>` +
     `<section><h2>${esc(x.compareTitle)}</h2><table><thead><tr>${x.compareHead.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${x.compare
       .map(([a, b, c]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td>${esc(c)}</td></tr>`)
-      .join('')}</tbody></table><p><a href="${url(l, x.compareLink[0])}">${esc(x.compareLink[1])}</a></p></section>` +
+      .join('')}</tbody></table><p><a href="${url(l, x.calcLink[0])}">${esc(x.calcLink[1])}</a> <a href="${url(l, x.compareLink[0])}">${esc(x.compareLink[1])}</a></p></section>` +
     `<section><h2>${esc(x.faqTitle)}</h2>${x.faq
       .map(([q, a, p, t]) => `<h3>${esc(q)}</h3><p>${esc(a)} <a href="${url(l, p)}">${esc(t)}</a></p>`)
       .join('')}</section>`

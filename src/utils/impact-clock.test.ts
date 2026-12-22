@@ -8,10 +8,33 @@ import {
   treeEquivalent,
 } from './impact-clock';
 
-const data = fallback as unknown as ImpactData;
+// Fixed data for the dates used below. The bundled fallback is refreshed over time,
+// so it is only used for the payload check.
+const data: ImpactData = {
+  asof: '2026-11-05',
+  kwh: 15631049,
+  dailyKwh: 27095,
+  years: [
+    [2023, 345248, false],
+    [2024, 2757535, false],
+    [2025, 4837485, false],
+    [2026, 7690781, true],
+  ],
+  factors: {
+    co2KgPerKwh: 0.4999,
+    kgCo2PerTreeYear: 22,
+    tCo2PerCarYear: 2.4,
+    source: 'EGAT 2023',
+  },
+  sites: 22,
+  kWp: 8219.6,
+  updated: '2026-11-06T13:40:00Z',
+};
 // 6 Nov 2026 at hh:mm Bangkok
 const at = (hh: number, mm = 0) =>
-  Date.parse(`2026-11-06T${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}:00+07:00`);
+  Date.parse(
+    `2026-11-06T${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}:00+07:00`
+  );
 
 describe('liveKwh', () => {
   it('holds still at night and counts yesterday as complete', () => {
@@ -51,7 +74,7 @@ describe('liveKwh', () => {
     }
   });
 
-  it('reports about 3,400 kW at midday for today\'s figures', () => {
+  it("reports about 3,400 kW at midday for today's figures", () => {
     const kw = liveKwh(data, at(12, 15)).kw;
     expect(kw).toBeGreaterThan(3300);
     expect(kw).toBeLessThan(3500);
@@ -66,8 +89,17 @@ describe('liveKwh', () => {
 
 describe('liveKwh with an intraday update', () => {
   // dashboard republished at 10:03 on 12 Nov (Bangkok) with the day not finished
-  const d = { ...data, asof: '2026-11-12', kwh: 15798155, dailyKwh: 27110, updated: '2026-11-12T03:03:26Z' };
-  const t = (hh: number, mm = 0) => Date.parse(`2026-11-12T${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}:00+07:00`);
+  const d = {
+    ...data,
+    asof: '2026-11-12',
+    kwh: 15798155,
+    dailyKwh: 27110,
+    updated: '2026-11-12T03:03:26Z',
+  };
+  const t = (hh: number, mm = 0) =>
+    Date.parse(
+      `2026-11-12T${String(hh).padStart(2, '0')}:${String(mm).padStart(2, '0')}:00+07:00`
+    );
 
   it('shows the published total at the moment it was published', () => {
     expect(liveKwh(d, Date.parse(d.updated)).kwh).toBeCloseTo(d.kwh, 6);
@@ -84,12 +116,15 @@ describe('liveKwh with an intraday update', () => {
     const night = liveKwh(d, t(23, 59)).kwh;
     expect(night).toBeLessThan(d.kwh + d.dailyKwh);
     expect(night).toBeGreaterThan(d.kwh + d.dailyKwh * 0.6);
-    expect(liveKwh(d, Date.parse('2026-11-13T05:00:00+07:00')).kwh).toBeCloseTo(night, 6);
+    expect(liveKwh(d, Date.parse('2026-11-13T05:00:00+07:00')).kwh).toBeCloseTo(
+      night,
+      6
+    );
   });
 });
 
 describe('equivalents', () => {
-  it('matches the approved design at today\'s total', () => {
+  it("matches the approved design at today's total", () => {
     expect(Math.floor(treeEquivalent(data, data.kwh) / 5000)).toBe(71);
     expect(Math.floor(carEquivalent(data, data.kwh) / 100)).toBe(32);
   });

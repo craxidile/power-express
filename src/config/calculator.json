@@ -1,0 +1,10 @@
+{
+  "_note": "Solar savings calculator (src/components/screens/screen-guide/savings-calculator.tsx). Assumptions are the ones explained on the page (scripts/articles11.js): change both together. tariff = average tariff before VAT announced by the ERC for Sep-Dec 2026. yieldKwhPerKwp = average daily output of the operating portfolio (28,136 kWh / 8,218.8 kWp x 365), rounded. No Power Express rate is stated: the discount is the visitor's own what-if.",
+  "tariff": 3.95,
+  "yieldKwhPerKwp": 1250,
+  "roofM2PerKwp": 6,
+  "useOfDaytime": 0.8,
+  "co2KgPerKwh": 0.4999,
+  "daytimeShare": { "daytime": 0.7, "24h": 0.4, "night": 0.2 },
+  "discounts": [5, 10, 15, 20]
+}

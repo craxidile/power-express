@@ -13,6 +13,7 @@ import { Project } from '../../../models/project';
 import { track } from '../../../utils/analytics';
 import LayoutStandard from '../../layouts/layout-standard';
 import impact from '../../../config/impact.json';
+import SavingsCalculator from './savings-calculator';
 import homeExtra from '../../../config/home-extra.json';
 import { bannerWidth, pickImage } from '../../../utils/image-utils';
 import { portfolioFromImpact } from '../../../utils/portfolio';
@@ -390,6 +391,10 @@ const ScreenGuide = () => {
                 </p>
                 <p className="text-lg text-gray-content">{t.intro}</p>
               </div>
+
+              {guide.slug === 'solar-savings-calculator' && (
+                <SavingsCalculator locale={locale} />
+              )}
 
               {(guide.slug === 'impact' || guide.slug === 'press') &&
                 projects.length > 0 && (
