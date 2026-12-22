@@ -5,6 +5,8 @@ const published = '2026-11-01';
 const cta = { th: 'ส่งบิลค่าไฟ รับรายงานประเมินฟรี', en: 'Send your bill, get a free assessment' };
 const reviewTh = 'เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบข้อมูลล่าสุดเมื่อ 1 พฤศจิกายน 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษากฎหมายก่อนตัดสินใจ';
 const reviewEn = 'This is general information, not legal, accounting or tax advice. Last checked on 1 November 2026. Rules change, so confirm with the relevant authorities and a legal adviser before you decide.';
+const reviewThDec = reviewTh.replace('1 พฤศจิกายน 2569', '22 ธันวาคม 2569');
+const reviewEnDec = reviewEn.replace('1 November 2026', '22 December 2026');
 const ph = (project, index, th, en) => ({ project, index, alt: { th, en } });
 
 module.exports = [
@@ -14,12 +16,13 @@ module.exports = [
     path: 'guides/rooftop-solar-registration-and-permits-step-by-step',
     kind: 'guide',
     published,
+    updated: '2026-12-22',
     hero: ph(8, 'banner', 'โรงงานผลิตกล่องกระดาษที่ติดโซลาร์รูฟท็อป สมุทรปราการ ซึ่งผ่านขั้นตอนอนุญาตและเชื่อมต่อการไฟฟ้า', 'A carton plant in Samut Prakan with rooftop solar that went through permitting and grid connection'),
     text: {
       th: {
         title: 'ขั้นตอนจดแจ้งและขออนุญาตโซลาร์รูฟท็อปโรงงาน: กกพ. โรงงาน อาคาร และการไฟฟ้า',
         description: 'เส้นทางขออนุญาตติดโซลาร์รูฟท็อปในโรงงานแบบทีละขั้น ได้แก่ กฎหมายโรงงาน กกพ. การดัดแปลงอาคาร และการขอเชื่อมต่อ PEA/MEA พร้อมสิ่งที่ผู้ให้บริการควรทำแทนคุณ',
-        intro: 'หนึ่งในคำถามที่โรงงานกังวลที่สุดคือ "ต้องขอใบอนุญาตอะไรบ้าง" คำตอบคือมีหลายหน่วยงานและขึ้นกับขนาดระบบกับวิธีใช้ไฟ บทความนี้อธิบายเส้นทางทั่วไปสำหรับระบบที่ผลิตไฟใช้เองในโรงงาน โดยแยกสิ่งที่ยืนยันได้ออกจากสิ่งที่ต้องตรวจสอบกับหน่วยงานก่อน',
+        intro: 'หนึ่งในคำถามที่โรงงานกังวลที่สุดคือ "ต้องขอใบอนุญาตอะไรบ้าง" คำตอบสั้นๆ คือ โซลาร์บนหลังคาไม่ต้องขอ รง.4 และไม่ต้องขออนุญาตดัดแปลงอาคารถ้าน้ำหนักไม่เกิน 20 กก./ตร.ม. แต่ยังต้องขอเชื่อมต่อกับการไฟฟ้า และระบบตั้งแต่ 200 kVA แต่ต่ำกว่า 1,000 kVA ต้องมีใบอนุญาตผลิตพลังงานควบคุม (พค.2) บทความนี้อธิบายทีละขั้นสำหรับระบบที่ผลิตไฟใช้เองในโรงงาน',
         sections: [
           {
             heading: 'ภาพรวม: ห้าหน่วยงาน หนึ่งเส้นทาง',
@@ -27,7 +30,7 @@ module.exports = [
             bullets: [
               'กรมโรงงานอุตสาหกรรม (กระทรวงอุตสาหกรรม): ผลต่อใบอนุญาตโรงงาน (รง.4)',
               'คณะกรรมการกำกับกิจการพลังงาน (กกพ.): การประกอบกิจการผลิตไฟฟ้า',
-              'เทศบาลหรือองค์กรปกครองส่วนท้องถิ่น: การดัดแปลงอาคารตามกฎหมายควบคุมอาคาร',
+              'เทศบาลหรือองค์กรปกครองส่วนท้องถิ่น: เฉพาะกรณีที่ไม่เข้าข้อยกเว้นเรื่องการดัดแปลงอาคาร',
               'การไฟฟ้านครหลวง (MEA) หรือการไฟฟ้าส่วนภูมิภาค (PEA): ขอเชื่อมต่อระบบและติดตั้งมิเตอร์',
               'หน่วยงานอื่นตามกรณี เช่น นิคมอุตสาหกรรม หรือเจ้าของอาคารเมื่อเป็นอาคารเช่า',
             ],
@@ -35,7 +38,7 @@ module.exports = [
           {
             heading: 'ขั้นที่ 1: ตรวจแบบและโครงสร้างโดยวิศวกร',
             photo: ph(8, 3, 'หลังคาโรงงานกล่องกระดาษที่ผ่านการตรวจโครงสร้างก่อนติดแผงโซลาร์', 'A carton-plant roof whose structure was checked before panels were installed'),
-            body: ['เอกสารยื่นอนุญาตส่วนใหญ่เริ่มจากแบบและการคำนวณโครงสร้าง ให้วิศวกรตรวจน้ำหนักเพิ่มและแรงลมของหลังคา และทำแบบแปลนจุดติดตั้ง ดูเกณฑ์คัดกรองที่ [หลังคาโรงงานของคุณเหมาะกับโซลาร์หรือไม่](guides/is-my-factory-roof-suitable-for-solar) และ [หลังคาเมทัลชีท คอนกรีต กระเบื้อง](guides/rooftop-solar-metal-sheet-vs-concrete-roof)'],
+            body: ['แม้กฎหมายอาคารฉบับใหม่ไม่บังคับใบรับรองโครงสร้างแล้ว เรายังแนะนำให้วิศวกรตรวจน้ำหนักเพิ่มและแรงลมของหลังคา และทำแบบแปลนจุดติดตั้ง ดูเกณฑ์คัดกรองที่ [หลังคาโรงงานของคุณเหมาะกับโซลาร์หรือไม่](guides/is-my-factory-roof-suitable-for-solar) และ [หลังคาเมทัลชีท คอนกรีต กระเบื้อง](guides/rooftop-solar-metal-sheet-vs-concrete-roof)'],
           },
           {
             heading: 'ขั้นที่ 2: กฎหมายโรงงาน (รง.4)',
@@ -43,11 +46,11 @@ module.exports = [
           },
           {
             heading: 'ขั้นที่ 3: กกพ. และการผลิตไฟฟ้าใช้เอง',
-            body: ['การผลิตไฟฟ้าเพื่อใช้เองไม่จำเป็นต้องขายเข้าระบบ และจากรายงานของสำนักงานกฎหมาย ระบบผลิตไฟขนาดเล็กโดยทั่วไป (ต่ำกว่า 1,000 kVA) มักได้รับการยกเว้นใบอนุญาตผลิตไฟฟ้า แต่ยังอาจต้องแจ้งหรือปฏิบัติตามเงื่อนไขของ กกพ.', 'หากต้องการขายไฟส่วนเกินเข้าระบบ ต้องเป็นไปตามโครงการรับซื้อที่เปิดอยู่ และทำสัญญาซื้อขายไฟกับการไฟฟ้า ดู [Net metering กับ Zero export](guides/net-metering-vs-zero-export-factory-solar)'],
+            body: ['ตั้งแต่ 4 เมษายน 2568 ระบบต่ำกว่า 1,000 kVA ต่อแหล่งผลิตได้รับยกเว้นใบอนุญาตผลิตไฟฟ้า แต่ยังต้องแจ้ง หากเชื่อมต่อกับการไฟฟ้า การยื่นคำขอกับการไฟฟ้าถือเป็นการแจ้งแล้ว ตามรายงานของ [ฐานเศรษฐกิจ](https://www.thansettakij.com/sustainable/net-zero/627764)', 'ระบบตั้งแต่ 200 kVA แต่ต่ำกว่า 1,000 kVA ต้องมีใบอนุญาตผลิตพลังงานควบคุม (พค.2) ด้วย โดยยื่นแบบ พค.1 หลังติดตั้งเสร็จ ส่วนระบบตั้งแต่ 1,000 kVA ขึ้นไปต้องขอใบอนุญาตจาก กกพ.', 'หากต้องการขายไฟส่วนเกินเข้าระบบ ต้องเป็นไปตามโครงการรับซื้อที่เปิดอยู่ และทำสัญญาซื้อขายไฟกับการไฟฟ้า ดู [Net metering กับ Zero export](guides/net-metering-vs-zero-export-factory-solar)'],
           },
           {
             heading: 'ขั้นที่ 4: ดัดแปลงอาคาร',
-            body: ['การติดแผงและโครงยึดบนหลังคาอาจเข้าข่ายการดัดแปลงอาคารตามกฎหมายควบคุมอาคาร ผู้ให้บริการหลายรายระบุว่าต้องขออนุญาตกับเทศบาลหรือท้องถิ่น แต่ข้อกำหนดแต่ละพื้นที่ต่างกัน ควรให้ผู้ให้บริการตรวจกับท้องถิ่นของคุณและแจ้งผลเป็นลายลักษณ์อักษร', 'หากเป็นโรงงานในนิคมอุตสาหกรรม อาจมีขั้นตอนของนิคมเพิ่มเติม และหากเป็นอาคารเช่า ต้องมีหนังสืออนุญาตจากเจ้าของอาคาร'],
+            body: ['กฎกระทรวงฉบับที่ 72 พ.ศ. 2568 มีผลเมื่อ 19 พฤศจิกายน 2568 การติดแผงบนหลังคาอาคารทุกประเภทไม่ถือเป็นการดัดแปลงอาคาร ถ้าน้ำหนักติดตั้งรวมไม่เกิน 20 กก./ตร.ม. จึงไม่ต้องขออนุญาตหรือแจ้งท้องถิ่น ตามสรุปของ [Tilleke & Gibbins](https://www.tilleke.com/insights/thailand-eases-rules-for-solar-rooftop-installations/)', 'ให้ผู้ให้บริการยืนยันน้ำหนักติดตั้งรวมเป็นลายลักษณ์อักษร ถ้าเกินเกณฑ์หรือมีโครงสร้างใหม่ เช่น โซลาร์คาร์พอร์ต ให้ตรวจกับท้องถิ่นก่อนเริ่มงาน', 'หากเป็นโรงงานในนิคมอุตสาหกรรม อาจมีขั้นตอนของนิคมเพิ่มเติม และหากเป็นอาคารเช่า ต้องมีหนังสืออนุญาตจากเจ้าของอาคาร'],
           },
           {
             heading: 'ขั้นที่ 5: ขอเชื่อมต่อระบบกับ MEA หรือ PEA',
@@ -61,13 +64,14 @@ module.exports = [
           },
           {
             heading: 'ใครทำอะไรภายใต้สัญญา PPA',
-            body: ['ภายใต้ PPA ผู้ให้บริการมักรับผิดชอบจัดเตรียมเอกสารและยื่นขออนุญาต ส่วนโรงงานสนับสนุนข้อมูล เช่น แบบอาคาร ใบอนุญาตเดิม และหนังสืออนุญาตจากเจ้าของอาคาร ควรระบุในสัญญาว่าใครรับความเสี่ยงหากการอนุญาตล่าช้าหรือไม่ผ่าน ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide) และภาพรวมเดิมที่ [ขั้นตอนขออนุญาตติดตั้งโซลาร์รูฟท็อป](guides/rooftop-solar-permits-overview)'],
+            body: ['ภายใต้ PPA ผู้ให้บริการมักรับผิดชอบจัดเตรียมเอกสารและยื่นขออนุญาต ส่วนโรงงานสนับสนุนข้อมูล เช่น แบบอาคาร ใบอนุญาตเดิม และหนังสืออนุญาตจากเจ้าของอาคาร ควรระบุในสัญญาว่าใครรับความเสี่ยงหากการอนุญาตล่าช้าหรือไม่ผ่าน ดู [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide) และ [สรุปกฎหมายและใบอนุญาตโซลาร์รูฟท็อป](guides/rooftop-solar-permits-overview)'],
           },
-          { heading: 'ข้อสงวน', body: [reviewTh, 'ระยะเวลาและเอกสารจริงขึ้นกับหน่วยงานและพื้นที่ หน้านี้ไม่ระบุจำนวนวันที่ใช้ เพราะยืนยันกับแหล่งทางการไม่ได้'] },
+          { heading: 'ข้อสงวน', body: [reviewThDec, 'ระยะเวลาและเอกสารจริงขึ้นกับหน่วยงานและพื้นที่ หน้านี้ไม่ระบุจำนวนวันที่ใช้ เพราะยืนยันกับแหล่งทางการไม่ได้'] },
         ],
         faq: [
           { q: 'ต้องแก้ไขใบอนุญาตโรงงาน (รง.4) หรือไม่', a: 'ตามรายงานของสำนักงานกฎหมาย กฎกระทรวงฉบับที่ 3 พ.ศ. 2567 ทำให้โซลาร์รูฟท็อปไม่ถูกนับเป็นโรงงานที่ต้องมีใบอนุญาต แต่ควรยืนยันกับกรมโรงงานหรืออุตสาหกรรมจังหวัดของคุณ' },
-          { q: 'ต้องขอใบอนุญาตจาก กกพ. ไหม', a: 'ระบบผลิตไฟใช้เองขนาดเล็กโดยทั่วไปมักได้รับการยกเว้นใบอนุญาต แต่อาจต้องแจ้งตามเงื่อนไข ขนาดที่เกินเกณฑ์ต้องขอใบอนุญาต ควรตรวจกับ กกพ.' },
+          { q: 'ต้องขอใบอนุญาตจาก กกพ. ไหม', a: 'ระบบต่ำกว่า 1,000 kVA ได้รับยกเว้นใบอนุญาตผลิตไฟฟ้า แต่ระบบตั้งแต่ 200 kVA แต่ต่ำกว่า 1,000 kVA ต้องมีใบอนุญาตผลิตพลังงานควบคุม (พค.2)' },
+          { q: 'ต้องขออนุญาตดัดแปลงอาคารหรือไม่', a: 'ไม่ต้อง ถ้าน้ำหนักติดตั้งรวมไม่เกิน 20 กก./ตร.ม. ตามกฎกระทรวงฉบับที่ 72 ที่มีผลเมื่อ 19 พฤศจิกายน 2568' },
           { q: 'ใครเป็นคนยื่นเอกสารทั้งหมด', a: 'ภายใต้ PPA ผู้ให้บริการมักเป็นผู้ยื่นและติดตามเรื่อง โดยโรงงานให้ข้อมูลและหนังสืออนุญาตที่จำเป็น ควรระบุไว้ในสัญญา' },
         ],
         cta: cta.th,
@@ -75,7 +79,7 @@ module.exports = [
       en: {
         title: 'Rooftop Solar Registration and Permits for Thai Factories, Step by Step: ERC, Factory Act, Building and Utility',
         description: 'The permit path for factory rooftop solar step by step: factory law, the ERC, building modification and PEA/MEA grid connection, and what your provider should handle for you.',
-        intro: 'One of the biggest worries factories have is “which licences do we need?” The answer is that several agencies are involved and it depends on system size and how the power is used. This article describes the usual path for a system that generates power for the factory’s own use, separating what can be confirmed from what you should check with the authority first.',
+        intro: 'One of the biggest worries factories have is “which licences do we need?” In short, rooftop solar needs no factory licence, and no building permit if it weighs 20 kg per square metre or less. You still need utility approval to connect, and systems from 200 kVA to below 1,000 kVA need a controlled energy production licence. This article goes through each step for a system that powers the factory itself.',
         sections: [
           {
             heading: 'Overview: five bodies, one path',
@@ -83,7 +87,7 @@ module.exports = [
             bullets: [
               'Department of Industrial Works (Ministry of Industry): effect on the factory licence (Ror.Ngor.4)',
               'Energy Regulatory Commission (ERC): electricity generation business',
-              'Municipality or local authority: building modification under the building-control law',
+              'Municipality or local authority: only where the building modification exemption does not apply',
               'Metropolitan Electricity Authority (MEA) or Provincial Electricity Authority (PEA): grid connection and metering',
               'Others as relevant, such as the industrial estate, or the landlord for a leased building',
             ],
@@ -91,7 +95,7 @@ module.exports = [
           {
             heading: 'Step 1: Engineer reviews design and structure',
             photo: ph(8, 3, 'A carton-plant roof whose structure was checked before panels were installed', 'A carton-plant roof whose structure was checked before panels were installed'),
-            body: ['Most permit filings start with drawings and structural calculations. An engineer checks the added weight and wind load of the roof and prepares layout drawings. See [Is your factory roof suitable for solar?](guides/is-my-factory-roof-suitable-for-solar) and [Metal sheet, concrete or tile roofs](guides/rooftop-solar-metal-sheet-vs-concrete-roof).'],
+            body: ['The new building rule no longer requires a structural certificate, but we still recommend that an engineer checks the added weight and wind load on the roof and prepares layout drawings. See [Is your factory roof suitable for solar?](guides/is-my-factory-roof-suitable-for-solar) and [Metal sheet, concrete or tile roofs](guides/rooftop-solar-metal-sheet-vs-concrete-roof).'],
           },
           {
             heading: 'Step 2: Factory law (Ror.Ngor.4)',
@@ -99,11 +103,11 @@ module.exports = [
           },
           {
             heading: 'Step 3: The ERC and self-generation',
-            body: ['Power generated for own use does not have to be sold to the grid, and according to law-firm reporting, small generation systems generally (below 1,000 kVA) are usually exempt from the generation licence, though notification or ERC conditions may still apply.', 'If you want to sell surplus power to the grid, it must be under an open purchase scheme with a power purchase agreement with the utility. See [Net metering vs zero export](guides/net-metering-vs-zero-export-factory-solar).'],
+            body: ['Since 4 April 2025, systems below 1,000 kVA per site are exempt from the generation licence but must still be notified. If you connect to the utility, your application there counts as the notice, as reported by [Thansettakij (in Thai)](https://www.thansettakij.com/sustainable/net-zero/627764).', 'Systems from 200 kVA to below 1,000 kVA also need a controlled energy production licence (Por.Kor.2), applied for on form Por.Kor.1 after installation. Systems of 1,000 kVA and above need an ERC licence.', 'If you want to sell surplus power to the grid, it must be under an open purchase scheme with a power purchase agreement with the utility. See [Net metering vs zero export](guides/net-metering-vs-zero-export-factory-solar).'],
           },
           {
             heading: 'Step 4: Building modification',
-            body: ['Mounting panels and frames on a roof may count as a building modification under the building-control law. Many providers say a permit is needed from the municipality or local authority, but requirements differ by area. Ask your provider to check with your local authority and confirm the result in writing.', 'A plant inside an industrial estate may have additional estate procedures, and a leased building needs the landlord’s written consent.'],
+            body: ['Ministerial Regulation No. 72 took effect on 19 November 2025. Panels on the roof of any type of building are not a building modification if the total weight of the installation is 20 kg per square metre or less, so no permit or notice to the local authority is needed, according to [Tilleke & Gibbins](https://www.tilleke.com/insights/thailand-eases-rules-for-solar-rooftop-installations/).', 'Ask your provider to confirm the total installed weight in writing. If it is above the limit, or there is a new structure such as a solar carport, check with the local authority before work starts.', 'A plant inside an industrial estate may have additional estate procedures, and a leased building needs the landlord’s written consent.'],
           },
           {
             heading: 'Step 5: Grid connection with MEA or PEA',
@@ -117,13 +121,14 @@ module.exports = [
           },
           {
             heading: 'Who does what under a PPA',
-            body: ['Under a PPA the provider usually prepares and files the permits while the factory supplies information such as building drawings, existing licences and the landlord’s consent. State in the contract who bears the risk if approvals are delayed or refused. See the [complete private PPA guide](guides/private-ppa-complete-guide) and the earlier [rooftop solar permits overview](guides/rooftop-solar-permits-overview).'],
+            body: ['Under a PPA the provider usually prepares and files the permits while the factory supplies information such as building drawings, existing licences and the landlord’s consent. State in the contract who bears the risk if approvals are delayed or refused. See the [complete private PPA guide](guides/private-ppa-complete-guide) and the summary of [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview).'],
           },
-          { heading: 'Disclaimer', body: [reviewEn, 'Real durations and documents depend on the authority and area. This page deliberately gives no number of days because they cannot be confirmed from official sources.'] },
+          { heading: 'Disclaimer', body: [reviewEnDec, 'Real durations and documents depend on the authority and area. This page deliberately gives no number of days because they cannot be confirmed from official sources.'] },
         ],
         faq: [
           { q: 'Do we have to amend the factory licence (Ror.Ngor.4)?', a: 'According to law-firm reporting, Ministerial Regulation No. 3 B.E. 2567 means rooftop solar is no longer treated as a factory needing a licence, but confirm with the Department of Industrial Works or your provincial office.' },
-          { q: 'Do we need an ERC licence?', a: 'Small self-use systems are generally exempt from the generation licence, though notification may apply. Systems above the threshold need a licence. Check with the ERC.' },
+          { q: 'Do we need an ERC licence?', a: 'Systems below 1,000 kVA are exempt from the generation licence, but systems from 200 kVA to below 1,000 kVA need a controlled energy production licence (Por.Kor.2).' },
+          { q: 'Do we need a building permit?', a: 'Not if the installation weighs 20 kg per square metre or less, under Ministerial Regulation No. 72, in effect since 19 November 2025.' },
           { q: 'Who files all the paperwork?', a: 'Under a PPA the provider usually files and follows up, with the factory supplying information and consents. Put it in the contract.' },
         ],
         cta: cta.en,
@@ -137,28 +142,35 @@ module.exports = [
     path: 'guides/direct-ppa-thailand-explained',
     kind: 'guide',
     published,
+    updated: '2026-12-22',
     hero: ph(14, 'banner', 'โรงงานอุตสาหกรรมขนาดใหญ่ในสมุทรสาครที่ใช้ไฟต่อเนื่อง ซึ่งเป็นกลุ่มที่สนใจพลังงานสะอาดผ่านระบบสายส่ง', 'A large industrial plant in Samut Sakhon with continuous load, the kind of user interested in clean power through the grid'),
     text: {
       th: {
         title: 'Direct PPA ในประเทศไทยคืออะไร: สถานะล่าสุด ใครซื้อได้ และต้องรู้อะไรก่อนตัดสินใจ',
         description: 'Direct PPA คือการซื้อไฟหมุนเวียนจากผู้ผลิตโดยตรงผ่านระบบสายส่ง สถานะโครงการนำร่อง 2,000 MW ผู้ที่ซื้อได้ ค่าใช้ระบบสายส่ง (TPA) และสิ่งที่โรงงานควรทำตอนนี้',
-        intro: 'Direct PPA เป็นหัวข้อที่โรงงานและธุรกิจถามมากขึ้น แต่ข้อมูลที่เผยแพร่ปะปนกัน บางแหล่งเขียนเหมือนใช้ได้แล้ว บทความนี้สรุปสถานะตามที่สำนักงานกฎหมายและแหล่งข่าวน่าเชื่อถือรายงานล่าสุด และบอกชัดว่าส่วนไหนยังไม่เสร็จสิ้น',
+        intro: 'Direct PPA คือการซื้อไฟหมุนเวียนจากผู้ผลิตโดยตรงผ่านสายส่งของการไฟฟ้า ณ วันที่ 22 ธันวาคม 2569 โรงงานทั่วไปยังรอหลักเกณฑ์และค่าบริการสายส่ง (TPA) สำนักงาน กกพ. ตั้งเป้าออกหลักเกณฑ์ช่วงต้นปี 2570 ระหว่างนี้โรงงานเริ่มใช้โซลาร์บนหลังคาแบบ Private PPA ได้เลย',
         sections: [
           {
             heading: 'Direct PPA คืออะไร',
             body: ['Direct PPA (Direct Power Purchase Agreement) คือสัญญาที่ผู้ใช้ไฟรายใหญ่ซื้อไฟฟ้าหมุนเวียนจากผู้ผลิตโดยตรง แทนที่จะซื้อผ่านการไฟฟ้าเพียงทางเดียว ไฟถูกส่งผ่านระบบสายส่งหรือจำหน่ายของรัฐ โดยผู้ใช้จ่ายค่าบริการใช้ระบบ ซึ่งเรียกในร่างกฎระเบียบว่า Third Party Access (TPA)', 'ต่างจาก [Private PPA บนหลังคา](guides/private-ppa-complete-guide) ที่ผลิตไฟที่หลังคาโรงงานและใช้ทันที เปรียบเทียบสามทางเลือกได้ที่ [Direct PPA, UGT และ Private PPA ต่างกันอย่างไร](guides/direct-ppa-vs-ugt-vs-private-ppa)'],
           },
           {
-            heading: 'สถานะล่าสุด (ตรวจเมื่อ 1 พฤศจิกายน 2569)',
+            heading: 'สถานะล่าสุด (ตรวจเมื่อ 22 ธันวาคม 2569)',
             photo: ph(14, 5, 'โรงงานขนาดใหญ่ในสมุทรสาครที่มีหลังคาติดโซลาร์หลายอาคาร', 'A large plant in Samut Sakhon with solar on several roof buildings'),
             body: ['ตามที่รายงานโดยสำนักงานกฎหมายและแหล่งข่าวหลายแห่ง'],
             bullets: [
               'โครงการนำร่องมีกรอบกำลังผลิตรวม 2,000 MW และเริ่มจากกลุ่มศูนย์ข้อมูล (data center)',
               'ต.ค. 2568: กกพ. เปิดรับฟังความคิดเห็นร่างหลักเกณฑ์โครงการนำร่อง ตามด้วยอัตราค่าบริการใช้ระบบ (TPA)',
               '15 ก.ค. 2569: คณะกรรมการนโยบายพลังงานแห่งชาติ (กพช.) เห็นชอบในหลักการให้ขยาย Direct PPA ผ่าน TPA ไปยังผู้ใช้ไฟภาคอุตสาหกรรมอื่น',
-              'ประมวลหลักเกณฑ์ TPA ยังอยู่ในสถานะร่าง และการใช้งานเชิงพาณิชย์ขึ้นกับการออกแบบอัตราค่าบริการสุดท้าย',
+              '13 พ.ย. 2569: กพช. เห็นชอบแนวทางสำหรับการผลิตไฟฟ้าใช้เองและขายไฟระหว่างเอกชน (IPS) บทความที่เผยแพร่โดย [อินโฟเควสท์](https://www.infoquest.co.th/2026/691885) ระบุว่าเปิดทางให้ผู้ผลิตและผู้ใช้ไฟอยู่ต่างพื้นที่กันได้',
+              '7 ธ.ค. 2569: สำนักงาน กกพ. ระบุว่าจะมีค่า TPA 2 อัตรา โดยอุตสาหกรรมในไทยจ่ายต่ำกว่า data center คาดเสนอบอร์ด กกพ. ภายในสิ้นปี และเสนอ กพช. ในเดือนมกราคม 2570 ([ฐานเศรษฐกิจ](https://www.thansettakij.com/economy/energy/675403))',
+              '10 ธ.ค. 2569: หลักเกณฑ์ Direct PPA, IPS และ UGT2 จะออกเป็นชุดเดียวกัน และจะมีค่าปรับเมื่อส่งไฟไม่ตรงตามที่ตกลง ([ฐานเศรษฐกิจ](https://www.thansettakij.com/sustainable/net-zero/675612))',
               'ผลคือ Direct PPA ทั่วไปสำหรับโรงงานยังไม่เปิดให้ใช้ได้อย่างกว้างขวาง ณ วันที่ตรวจ',
             ],
+          },
+          {
+            heading: 'ถ้าต้องการลดค่าไฟตอนนี้ เริ่มที่หลังคาก่อน',
+            body: ['โรงงานที่มีหลังคาไม่ต้องรอ Direct PPA ใน [Private PPA](guides/private-ppa-complete-guide) ผู้ให้บริการลงทุนติดตั้งโซลาร์บนหลังคาให้ และคุณจ่ายเฉพาะค่าไฟที่ผลิตได้ เมื่อ Direct PPA เปิด ก็ยังใช้เสริมส่วนที่หลังคาผลิตไม่พอได้', 'ลองประมาณขนาดระบบด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator) หรือ [ส่งบิลค่าไฟเพื่อรับการประเมินฟรี](free-assessment)'],
           },
           {
             heading: 'ค่าใช้ระบบสายส่ง (TPA) ประกอบด้วยอะไร',
@@ -168,7 +180,7 @@ module.exports = [
             heading: 'โรงงานควรทำอะไรตอนนี้',
             body: [],
             bullets: [
-              'อย่ารอ Direct PPA เพื่อเริ่มลดไฟ โซลาร์รูฟท็อปเริ่มได้ทันทีและลดไฟที่ซื้อจากการไฟฟ้าโดยตรง',
+              'เริ่มจากส่วนที่ทำได้ทันที ดู [โซลาร์ PPA สำหรับโรงงาน](solar-ppa)',
               'เก็บข้อมูลโหลดรายชั่วโมงและบิลย้อนหลัง เพราะ Direct PPA ต้องการข้อมูลโหลดเพื่อจับคู่กับผู้ผลิต',
               'ติดตามประกาศของ กกพ. และสอบถามการไฟฟ้าเรื่องเกณฑ์ผู้ใช้ไฟและโควตา',
               'ตรวจกับลูกค้าว่ายอมรับ Direct PPA หรือ UGT ในรายงานคาร์บอนหรือไม่ ดู [การรายงาน Scope 2](guides/scope-2-emissions-rooftop-solar-reporting)',
@@ -179,10 +191,11 @@ module.exports = [
             heading: 'เมื่อ Direct PPA เปิด จะเหมาะกับใคร',
             body: ['โดยหลักการ ผู้ใช้ไฟรายใหญ่ที่ใช้ไฟต่อเนื่อง ไม่มีหลังคาพอ หรือต้องการสัดส่วนพลังงานสะอาดสูงกว่าที่หลังคาผลิตได้ จะได้ประโยชน์ การรวมกับโซลาร์รูฟท็อปเป็นแนวทางที่หลายโรงงานเลือก เพราะรูฟท็อปผลิตไฟกลางวันที่ใช้ได้ทันที ส่วน Direct PPA ช่วยเติมส่วนที่เหลือ'],
           },
-          { heading: 'ข้อสงวน', body: [reviewTh, 'สถานะ Direct PPA เปลี่ยนเร็ว ข้อมูลในหน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ตรวจกับ กกพ. กระทรวงพลังงาน และการไฟฟ้าก่อนตัดสินใจ'] },
+          { heading: 'ข้อสงวน', body: [reviewThDec, 'สถานะ Direct PPA เปลี่ยนเร็ว ข้อมูลในหน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ตรวจกับ กกพ. กระทรวงพลังงาน และการไฟฟ้าก่อนตัดสินใจ'] },
         ],
         faq: [
-          { q: 'ตอนนี้โรงงานทั่วไปทำ Direct PPA ได้หรือยัง', a: 'ตามรายงานล่าสุดที่ตรวจ ยังไม่เปิดอย่างกว้างขวาง โครงการนำร่องเริ่มจากศูนย์ข้อมูล และการขยายสู่ภาคอุตสาหกรรมได้รับความเห็นชอบในหลักการแล้วแต่ยังรอหลักเกณฑ์ TPA' },
+          { q: 'ตอนนี้โรงงานทั่วไปทำ Direct PPA ได้หรือยัง', a: 'ตามรายงานล่าสุดที่ตรวจ ยังไม่เปิดอย่างกว้างขวาง โครงการนำร่องเริ่มจากศูนย์ข้อมูล การขยายสู่ภาคอุตสาหกรรมได้รับความเห็นชอบในหลักการแล้ว แต่ยังรอหลักเกณฑ์และค่า TPA' },
+          { q: 'Direct PPA สำหรับโรงงานจะเริ่มเมื่อไร', a: 'สำนักงาน กกพ. ระบุเมื่อเดือนธันวาคม 2569 ว่าตั้งเป้าออกหลักเกณฑ์ช่วงต้นปี 2570 หลังเสนอ กพช. ในเดือนมกราคม กำหนดการนี้ยังเปลี่ยนได้' },
           { q: 'Direct PPA ถูกกว่าโซลาร์รูฟท็อปไหม', a: 'เทียบไม่ได้โดยตรง ต้องรวมค่าใช้ระบบสายส่งซึ่งยังไม่สรุป การเปรียบเทียบควรใช้ต้นทุนรวมต่อหน่วยที่ส่งถึงโรงงาน' },
           { q: 'ต้องทำอะไรเพื่อเตรียมตัว', a: 'รวบรวมข้อมูลโหลดรายชั่วโมงและบิลย้อนหลัง ตรวจข้อกำหนดลูกค้าด้านพลังงานสะอาด และติดตามประกาศของ กกพ.' },
         ],
@@ -191,23 +204,29 @@ module.exports = [
       en: {
         title: 'What Is a Direct PPA in Thailand? Latest Status, Who Can Buy and What to Know',
         description: 'A Direct PPA buys renewable power straight from a generator through the grid. Status of the 2,000 MW pilot, who can buy, the third-party-access (TPA) charge and what factories should do now.',
-        intro: 'Direct PPA is a topic factories and businesses ask about more and more, but published information is mixed and some sources read as if it is already available. This article summarises the status as reported by law firms and credible news, and says clearly what is not yet finished.',
+        intro: 'A Direct PPA lets a power user buy renewable electricity straight from a generator through the grid. On 22 December 2026, factories in general were still waiting for the rules and the grid-use (TPA) charge. The Energy Regulatory Commission (ERC) office aims to issue the rules in early 2027. Rooftop solar under a private PPA is available to factories now.',
         sections: [
           {
             heading: 'What is a Direct PPA?',
             body: ['A Direct Power Purchase Agreement is a contract under which a large power user buys renewable electricity straight from a generator rather than only through the utility. The power travels over the state transmission or distribution network and the user pays a network-use charge, called Third Party Access (TPA) in the draft rules.', 'It differs from a [rooftop Private PPA](guides/private-ppa-complete-guide), which generates on the factory roof and is used immediately. Compare the three options in [Direct PPA, UGT and Private PPA](guides/direct-ppa-vs-ugt-vs-private-ppa).'],
           },
           {
-            heading: 'Latest status (checked 1 November 2026)',
+            heading: 'Latest status (checked 22 December 2026)',
             photo: ph(14, 5, 'A large plant in Samut Sakhon with solar on several roof buildings', 'A large plant in Samut Sakhon with solar on several roof buildings'),
             body: ['As reported by law firms and several news sources:'],
             bullets: [
               'The pilot has a total capacity framework of 2,000 MW and began with data centres',
               'October 2025: the ERC opened draft pilot criteria for public consultation, followed by consultation on the TPA charges',
               '15 July 2026: the National Energy Policy Council (NEPC) approved in principle extending Direct PPA through TPA to other industrial users',
-              'The TPA Code is still in draft, and commercial viability depends on the final charge design',
+              '13 November 2026: the NEPC approved an approach for self-generation and power sales between private companies (IPS). An article published by [Infoquest (in Thai)](https://www.infoquest.co.th/2026/691885) says it opens the way for generators and users at different sites',
+              '7 December 2026: the ERC office said there will be two TPA rates, with Thai industry paying less than data centres. It expects to take them to the ERC board by the end of the year and to the NEPC in January 2027 ([Thansettakij, in Thai](https://www.thansettakij.com/economy/energy/675403))',
+              '10 December 2026: the Direct PPA, IPS and UGT2 rules are to be issued as one package, with a penalty when delivery does not match the agreed volume ([Thansettakij, in Thai](https://www.thansettakij.com/sustainable/net-zero/675612))',
               'As a result, general Direct PPA for factories was not yet broadly available at the date checked',
             ],
+          },
+          {
+            heading: 'To cut power costs now, start with your roof',
+            body: ['A factory with a suitable roof does not have to wait for Direct PPA. In a [private PPA](guides/private-ppa-complete-guide), a provider pays for solar on your roof and you pay only for the power it produces. When Direct PPA opens, you can still use it to cover what the roof cannot supply.', 'Estimate a system size with the [solar calculator](solar-savings-calculator), or [send your bill for a free assessment](free-assessment).'],
           },
           {
             heading: 'What the TPA charge consists of',
@@ -217,7 +236,7 @@ module.exports = [
             heading: 'What a factory should do now',
             body: [],
             bullets: [
-              'Do not wait for Direct PPA to start cutting power cost; rooftop solar can start now and directly reduces what you buy from the utility',
+              'Start with what you can do now. See [solar PPA for factories](solar-ppa)',
               'Collect hourly load data and past bills, because a Direct PPA needs load data to match with a generator',
               'Follow ERC announcements and ask the utility about user eligibility and quotas',
               'Check with customers whether they accept Direct PPA or UGT in carbon reporting. See [Scope 2 reporting](guides/scope-2-emissions-rooftop-solar-reporting)',
@@ -228,10 +247,11 @@ module.exports = [
             heading: 'Who it will suit once it opens',
             body: ['In principle, large users with continuous load, not enough roof, or a higher clean-energy share than the roof can supply will benefit. Combining it with rooftop solar is the route many factories take, because the roof produces daytime power that is used immediately and a Direct PPA can fill the rest.'],
           },
-          { heading: 'Disclaimer', body: [reviewEn, 'Direct PPA status changes quickly. This page is not an announcement by any authority. Check with the ERC, the Ministry of Energy and the utility before deciding.'] },
+          { heading: 'Disclaimer', body: [reviewEnDec, 'Direct PPA status changes quickly. This page is not an announcement by any authority. Check with the ERC, the Ministry of Energy and the utility before deciding.'] },
         ],
         faq: [
-          { q: 'Can an ordinary factory do a Direct PPA today?', a: 'According to the latest reports checked, not broadly. The pilot began with data centres, and extension to industry has been approved in principle but awaits the TPA rules.' },
+          { q: 'Can an ordinary factory do a Direct PPA today?', a: 'According to the latest reports checked, not broadly. The pilot began with data centres, and extension to industry has been approved in principle but still awaits the rules and the TPA charge.' },
+          { q: 'When will Direct PPA open to factories in Thailand?', a: 'In December 2026 the ERC office said it aims to issue the rules in early 2027, after taking them to the NEPC in January. The timetable may still change.' },
           { q: 'Is a Direct PPA cheaper than rooftop solar?', a: 'They cannot be compared directly. The network charge is not final. Compare on total cost per unit delivered to your plant.' },
           { q: 'How do we prepare?', a: 'Collect hourly load data and past bills, check your customers’ clean-energy requirements, and follow ERC announcements.' },
         ],
