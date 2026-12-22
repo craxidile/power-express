@@ -10,6 +10,10 @@ const overrides = fixes.localizations as {
   [key: string]: { th?: string; en?: string };
 };
 
+const projectOverrides = fixes.projects as {
+  [id: string]: { [field: string]: { th?: string; en?: string } };
+};
+
 export const fixText = (s: string) =>
   rules.reduce((acc, [re, to]) => acc.replace(re, to), s);
 
@@ -23,6 +27,14 @@ const fixDeep = (v: unknown): unknown => {
     const ov = typeof o.key === 'string' ? overrides[o.key] : undefined;
     if (ov && out.text && typeof out.text === 'object') {
       out.text = { ...(out.text as object), ...ov };
+    }
+    // project rows are recognised by having both an id and a capacity
+    const pj =
+      o.capacity !== undefined ? projectOverrides[String(o.id)] : undefined;
+    if (pj) {
+      for (const f of Object.keys(pj)) {
+        out[f] = { ...(out[f] as object), ...pj[f] };
+      }
     }
     return out;
   }

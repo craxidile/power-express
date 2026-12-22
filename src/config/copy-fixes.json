@@ -1,13 +1,21 @@
 {
-  "_note": "Wording fixes applied to CMS text (localizations, projects, activities, benefits) when it is loaded, in the app and in scripts/prerender.js. Fix the source in the CMS when convenient; these keep the site correct until then. 'replace' rules are [regex, replacement] applied to every string. 'localizations' replace a localization row's text by key.",
+  "_note": "Wording fixes applied to CMS text (localizations, projects, activities, benefits) when it is loaded, in the app and in scripts/prerender.js. Fix the source in the CMS when convenient; these keep the site correct until then. 'replace' rules are [regex, replacement] applied to every string. 'localizations' replace a localization row's text by key. 'projects' replace fields of a project row by id.",
   "replace": [
     ["โซล่าเอจ", "SolarEdge"],
     ["โซล่า", "โซลา"],
     ["Our experience team", "Our experienced team"],
     ["All right reserved", "All rights reserved"],
     ["Headquarter(?!s)", "Headquarters"],
-    ["admin@powerexpress1980\\.com", "am@powerexpress1980.com"]
+    ["admin@powerexpress1980\\.com", "am@powerexpress1980.com"],
+    ["designed for large-scale commercial and industrial facilities,$", "designed for commercial and industrial facilities, funded, installed and maintained for you."],
+    ["Solaredge", "SolarEdge"]
   ],
+  "projects": {
+    "16": {
+      "excerpt": { "th": "การติดตั้งโซลาร์รูฟท็อปขนาดใหญ่บนโรงงานผลิตผลิตภัณฑ์กระดาษแปรรูปสำหรับใช้ในครัวเรือนและงานสุขอนามัย เพื่อตอบโจทย์การใช้พลังงานสะอาด ลดค่าใช้จ่ายด้านไฟฟ้า และลดผลกระทบจากภาวะโลกร้อน โดยใช้แผงโซลาร์ประสิทธิภาพสูง (Tier 1) และอินเวอร์เตอร์ SolarEdge" },
+      "details": { "th": "การติดตั้งโซลาร์รูฟท็อปขนาดใหญ่บนโรงงานผลิตผลิตภัณฑ์กระดาษแปรรูปสำหรับใช้ในครัวเรือนและงานสุขอนามัย เพื่อตอบโจทย์การใช้พลังงานสะอาด ลดค่าใช้จ่ายด้านไฟฟ้า และลดผลกระทบจากภาวะโลกร้อน โดยใช้แผงโซลาร์ประสิทธิภาพสูง (Tier 1) และอินเวอร์เตอร์ SolarEdge" }
+    }
+  },
   "localizations": {
     "about.caption-established": { "th": "ก่อตั้ง" },
     "about.text-established": { "th": "12 พ.ค. 2551" },

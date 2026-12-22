@@ -19,7 +19,7 @@ const ActivityBox = (props: PropsWithChildren<ActivityBoxProps>) => {
     <Link to={`/${locale}/activity/${id ?? 'test'}`}>
       <div className="flex flex-col justify-start items-stretch">
         <div
-          className="aspect-[0.8291] bg-gray-300"
+          className="aspect-[16/9] lg:aspect-[4/3] rounded-xl bg-gray-300"
           style={{ background: `url(${pickImage(thumbnail, 480)}) no-repeat center/cover` }}
         />
         <ActivityBoxDetails locale={locale} activity={activity} />

@@ -6,7 +6,7 @@
 
 ## Recommended: Cloudflare Pages (or Netlify)
 
-Serves deep links with HTTP 200 through `public/_redirects` (`/*  /index.html  200`).
+Every route is prerendered to its own file, so deep links return HTTP 200. An unknown address returns `404.html` with a real 404 status; that file is the app itself (written by `scripts/prerender.js`, `noindex`), so a project added in the CMS still opens for visitors before the next build. Redeploy after adding a project so its page is indexable.
 
 ### Settings
 
@@ -17,7 +17,9 @@ Serves deep links with HTTP 200 through `public/_redirects` (`/*  /index.html  2
 | Build output directory | `build` |
 | Node version | 18 or 20 (set `NODE_VERSION`) |
 
-`build:pages` is the normal build with `build/404.html` removed. A `404.html` on Cloudflare Pages turns off its single-page-app handling, so it must not be shipped there. (`npm run deploy` for GitHub Pages is unchanged and still needs `404.html`.)
+`build:pages` is the same as `npm run build` (kept because the deploy commands use it).
+
+After adding projects or activities in the CMS, run `python scripts/optimize-images.py` and `python scripts/make-og-images.py`, commit the images, then build and deploy.
 
 ### Move over without downtime
 

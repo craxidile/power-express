@@ -59,11 +59,7 @@
     <link rel="manifest" href="%PUBLIC_URL%/manifest.json" />
     <link rel="preload" href="%PUBLIC_URL%/fonts/noto-sans-thai/NotoSansThai.woff2" as="font" type="font/woff2" crossorigin />
     <link rel="preload" href="%PUBLIC_URL%/fonts/inter/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin />
-    <link rel="stylesheet" href="%PUBLIC_URL%/fonts/inter/stylesheet.css" />
-    <link
-      rel="stylesheet"
-      href="%PUBLIC_URL%/fonts/noto-sans-thai/stylesheet.css"
-    />
+    <link rel="preload" href="%PUBLIC_URL%/fonts/inter/Inter-SemiBold.woff2" as="font" type="font/woff2" crossorigin />
     <!--
       Notice the use of %PUBLIC_URL% in the tags above.
       It will be replaced with the URL of the `public` folder during the build.
@@ -74,6 +70,19 @@
       Learn how to configure a non-root public URL by running `npm run build`.
     -->
     <title>Power Express | โซลาร์รูฟท็อป PPA ลงทุน 0 บาท</title>
+      <!-- Font faces inline: two fewer render-blocking requests (same as public/fonts/*/stylesheet.css) -->
+    <style>
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-Bold.woff2') format('woff2'); font-weight: bold; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-ExtraBold.woff2') format('woff2'); font-weight: bold; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-Black.woff2') format('woff2'); font-weight: 900; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-Light.woff2') format('woff2'); font-weight: 300; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-Regular.woff2') format('woff2'); font-weight: normal; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-Thin.woff2') format('woff2'); font-weight: 100; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-SemiBold.woff2') format('woff2'); font-weight: 600; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-ExtraLight.woff2') format('woff2'); font-weight: 200; font-style: normal; font-display: swap; } 
+      @font-face { font-family: 'Inter'; src: url('/fonts/inter/Inter-Medium.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
+      @font-face { font-family: 'NotoSansThai'; src: url('/fonts/noto-sans-thai/NotoSansThai.woff2') format('woff2'); font-weight: 100 900; font-style: normal; font-display: swap; }
+    </style>
   </head>
   <body>
     <noscript

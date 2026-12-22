@@ -11,7 +11,6 @@ const ScrollStrip = (props: PropsWithChildren<ScrollStripProps>) => {
   const { text } = props;
 
   const onClick = useCallback(() => {
-    console.log('>>scroll_up<<');
     scrollUp100Vh();
   }, []);
 

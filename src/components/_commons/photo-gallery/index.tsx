@@ -3,6 +3,7 @@ import { PhotoSlider } from 'react-photo-view';
 
 import { l } from '../../../utils/localization-utils';
 import { Locale } from '../../../models/_commons/localized';
+import { pickImage } from '../../../utils/image-utils';
 import { useVmScreen } from '../../../stores/vm-screen';
 
 const MAX_IMAGES_WITHOUT_HIDDEN = 4;
@@ -44,9 +45,16 @@ const PhotoGallery = (props: PropsWithChildren<PhotoGalleryProps>) => {
             <button
               key={`${image}-${index}`}
               onClick={() => onClick(index)}
-              className="relative block aspect-[519/358] bg-gray-pale"
-              style={{ background: `url(${image}) no-repeat center/cover` }}
+              aria-label={`${l(locale, localizations, 'general.photos')} ${index + 1}`}
+              className="relative block aspect-[519/358] rounded-xl overflow-hidden bg-gray-light"
             >
+              <img
+                src={pickImage(image, 480)}
+                alt=""
+                loading="lazy"
+                decoding="async"
+                className="absolute inset-0 w-full h-full object-cover"
+              />
               {photoCount <= MAX_IMAGES_WITHOUT_HIDDEN ||
               index < lastIndex ? null : (
                 <div className="absolute left-0 top-0 w-full h-full bg-black-a50 gap-y-4 flex flex-col justify-center items-center">

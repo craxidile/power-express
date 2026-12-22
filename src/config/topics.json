@@ -1,0 +1,39 @@
+{
+  "_note": "Guide topics (guides hub sections, and 'read next' picks) and real projects shown on industry pages. A guide missing here still works: it is listed under the last topic. Mirrored logic: src/utils/related-guides.ts and scripts/prerender.js.",
+  "topics": [
+    { "id": "ppa", "th": "สัญญาและอัตรา PPA", "en": "PPA contracts and rates", "slugs": ["guide-private-ppa", "guide-ppa-vs-buy-vs-lease", "guide-solar-ppa-rate-how-set", "guide-choose-solar-ppa-provider", "guide-solar-ppa-process-steps", "guide-ppa-contract-checklist", "guide-solar-ppa-small-mid-size-factories", "guide-solar-ppa-leased-factory-landlord", "guide-roof-leak-insurance", "guide-ppa-end-of-term", "guide-direct-ppa-explained", "guide-direct-ppa-ugt", "guide-ugt-explained", "guide-solar-ppa-glossary"] },
+    { "id": "cost", "th": "ค่าไฟ ต้นทุน และความคุ้มค่า", "en": "Bills, cost and payback", "slugs": ["guide-read-factory-bill-for-solar", "guide-factory-solar-savings", "guide-solar-cost-per-kw", "guide-solar-payback", "guide-reduce-factory-electricity", "guide-ft-explainer", "guide-tariff-update-2026"] },
+    { "id": "tech", "th": "หลังคา ระบบ และใบอนุญาต", "en": "Roofs, systems and permits", "slugs": ["guide-factory-complete", "guide-roof-suitability", "guide-solar-roof-types", "guide-solar-carport", "guide-registration-process", "guide-rooftop-solar-permits", "guide-net-metering-zero-export", "guide-solar-battery", "guide-solar-om", "guide-solar-output-degradation-monitoring", "guide-solar-chiller", "guide-solar-ice-cold-food", "guide-solar-packaging-paper", "guide-solar-sme-retail-farm"] },
+    { "id": "esg", "th": "คาร์บอนและ ESG", "en": "Carbon and ESG", "slugs": ["guide-scope2-reporting", "guide-co2-avoided", "guide-cbam-solar", "guide-one-report-scope2", "guide-climate-change-act"] },
+    { "id": "cases", "th": "กรณีศึกษาและข่าว", "en": "Case studies and news", "slugs": ["case-study-sifco-ranong", "case-study-hong-thai-packaging", "case-study-psp-samut-sakhon", "case-study-nakhonchaiair", "press-release-sifco-ranong"] }
+  ],
+  "related": {
+    "industry-cold-storage-food": ["case-study-sifco-ranong", "guide-solar-ice-cold-food", "guide-solar-chiller"],
+    "industry-plastics-packaging": ["case-study-hong-thai-packaging", "guide-solar-packaging-paper", "guide-solar-payback"],
+    "industry-automotive": ["guide-scope2-reporting", "guide-factory-complete", "guide-cbam-solar"],
+    "industry-metal-machinery": ["guide-cbam-solar", "guide-solar-roof-types", "guide-read-factory-bill-for-solar"],
+    "industry-electronics-components": ["guide-scope2-reporting", "guide-one-report-scope2", "guide-solar-ppa-rate-how-set"],
+    "industry-textiles-garments": ["guide-solar-ppa-small-mid-size-factories", "guide-co2-avoided", "guide-factory-solar-savings"],
+    "industry-agro-food-processing": ["guide-solar-sme-retail-farm", "guide-solar-carport", "guide-roof-suitability"],
+    "industry-warehouses-logistics": ["case-study-nakhonchaiair", "guide-solar-ppa-leased-factory-landlord", "guide-solar-carport"],
+    "industry-hospitals": ["guide-solar-chiller", "guide-solar-battery", "guide-solar-om"],
+    "industry-hotels": ["guide-solar-chiller", "guide-solar-carport", "guide-ppa-vs-buy-vs-lease"],
+    "industry-education": ["guide-solar-carport", "guide-solar-ppa-process-steps", "guide-solar-om"],
+    "solar-ppa": ["guide-private-ppa", "guide-solar-ppa-rate-how-set", "guide-ppa-vs-buy-vs-lease"],
+    "factory-rooftop-solar": ["guide-factory-complete", "guide-roof-suitability", "guide-solar-cost-per-kw"],
+    "cooling-as-a-service": ["guide-solar-chiller", "guide-solar-ice-cold-food", "guide-reduce-factory-electricity"],
+    "faq": ["guide-solar-ppa-glossary", "guide-choose-solar-ppa-provider", "guide-ppa-contract-checklist"],
+    "impact": ["case-study-sifco-ranong", "case-study-hong-thai-packaging", "guide-co2-avoided"],
+    "press": ["press-release-sifco-ranong", "case-study-sifco-ranong", "case-study-psp-samut-sakhon"]
+  },
+  "industryProjects": {
+    "industry-cold-storage-food": [19, 14, 13],
+    "industry-plastics-packaging": [5, 8],
+    "industry-agro-food-processing": [23, 22, 6],
+    "industry-metal-machinery": [2],
+    "industry-automotive": [21],
+    "industry-textiles-garments": [4],
+    "industry-warehouses-logistics": [15],
+    "industry-education": [18]
+  }
+}
