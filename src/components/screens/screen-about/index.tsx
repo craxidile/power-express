@@ -1,7 +1,6 @@
 import { useEffect, useMemo } from 'react';
 import { Link } from 'react-router-dom';
 
-import { l } from '../../../utils/localization-utils';
 import { m } from '../../../utils/media-utils';
 import { useVmScreen } from '../../../stores/vm-screen';
 import { useVmScreenAbout } from '../../../stores/vm-screen-about';
@@ -13,15 +12,15 @@ import SectionPartners, {
 import SectionDetails from './sections/section-details';
 import SectionGrowth from './sections/section-growth';
 import SectionCompanyFacts from './sections/section-company-facts';
-import TextLines from '../../_commons/text-lines';
 import Seo from '../../_commons/seo';
 import { seoText } from '../../../config/seo-text';
+import homeExtra from '../../../config/home-extra.json';
 import pageExtra from '../../../config/page-extra.json';
 import ExtraList from '../../_commons/extra-list';
 import { pickImage, bannerWidth } from '../../../utils/image-utils';
 
 const ScreenAbout = () => {
-  const { locale = 'th', localizations = [], media } = useVmScreen();
+  const { locale = 'th', media } = useVmScreen();
 
   const vmScreenAbout = useVmScreenAbout();
   const { partners = [] } = vmScreenAbout;
@@ -42,20 +41,15 @@ const ScreenAbout = () => {
         <div className="py-16 lg:py-[84px] bg-black-a40 absolute left-0 top-0 w-full h-full flex flex-col justify-start items-start">
           <SafeArea>
             <div className="flex-1 flex flex-col justify-center items-stretch">
-              <h1 className="hidden lg:block text-white text-9xl font-medium">
-                {l(locale, localizations, 'about.title-company')}
-              </h1>
-              <h1 className="lg:hidden text-white text-7xl font-medium">
-                <TextLines
-                  text={l(locale, localizations, 'about.sm:title-company')}
-                />
+              <h1 className="max-w-[900px] text-white text-3xl lg:text-6xl font-semibold !leading-tight">
+                {homeExtra[locale].aboutH1}
               </h1>
             </div>
           </SafeArea>
         </div>
       </div>
     );
-  }, [locale, localizations, media]);
+  }, [locale, media]);
 
   return (
     <LayoutBanner isFilled banner={banner}>

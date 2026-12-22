@@ -18,7 +18,23 @@ const legalName = {
 const apiPrefix = 'https://yttnuerixoafmhpdghdm.supabase.co/functions/v1';
 const apiKey = 'sb_publishable_zBpJVvLrBXI_-CoV28r75w_hSubLVMx';
 const locales = ['th', 'en'];
-const ogImageDefault = `${siteUrl}/logo512.png`;
+const ogImageDefault = `${siteUrl}/img/og/default.jpg`;
+// 1200x630 JPG made by scripts/make-og-images.py, or the original photo if there is none yet.
+const imageManifest = require('../src/config/image-manifest.json');
+const ogImage = (src) => {
+  if (!src) return ogImageDefault;
+  const e = imageManifest[src];
+  const file = e && `img/og/${e.id}.jpg`;
+  return file && fs.existsSync(path.join(buildDir, file)) ? `${siteUrl}/${file}` : src;
+};
+// Resized WebP copy of a CMS photo (about 960 px wide), so crawlers and slow phones never pull the original.
+const webImage = (src) => {
+  const e = imageManifest[src];
+  return e ? `${siteUrl}/img/cms/${e.id}-${e.w.find((w) => w >= 900) || e.w[e.w.length - 1]}.webp` : src;
+};
+const siteLinks = require('../src/config/site-links.json');
+const homeExtra = require('../src/config/home-extra.json');
+const topicData = require('../src/config/topics.json');
 const author = {
   name: { th: 'ภานุวัจน์ ทองร่มโพธิ์', en: 'Panuwat Thongrompo' },
   title: { th: 'ประธานเจ้าหน้าที่บริหาร', en: 'Chief Executive Officer' },
@@ -213,6 +229,8 @@ const fixDeep = (v) => {
     for (const k of Object.keys(v)) out[k] = fixDeep(v[k]);
     const ov = typeof v.key === 'string' ? copyFixes.localizations[v.key] : undefined;
     if (ov && out.text && typeof out.text === 'object') out.text = { ...out.text, ...ov };
+    const pj = v.capacity !== undefined ? copyFixes.projects[String(v.id)] : undefined;
+    if (pj) for (const f of Object.keys(pj)) out[f] = { ...out[f], ...pj[f] };
     return out;
   }
   return v;
@@ -231,6 +249,11 @@ const get = async (fn) => {
 
 const loc = (obj, l) => (obj && (obj[l] || obj.th || obj.en)) || '';
 const url = (l, p) => `${siteUrl}/${l}${p ? `/${p}` : ''}`;
+
+const linkLabel = (p, l) => {
+  const hit = siteLinks.columns.flatMap((c) => c.links).find(([x]) => x === p);
+  return hit ? hit[l === 'th' ? 1 : 2] : p;
+};
 
 const buildOrg = (contacts, l) => {
   const find = (type) => contacts.find((c) => c.type === type);
@@ -283,7 +306,19 @@ const buildOrg = (contacts, l) => {
       jobTitle: companyFacts.ceoTitle[l],
       sameAs: [companyFacts.linkedin],
     },
-    areaServed: { '@type': 'Country', name: 'Thailand' },
+    areaServed: [
+      { '@type': 'Country', name: 'Thailand' },
+      ...PROVINCES.map(([en]) => ({ '@type': 'AdministrativeArea', name: `${en}, Thailand` })),
+    ],
+    foundingDate: '2008-05-12',
+    hasOfferCatalog: {
+      '@type': 'OfferCatalog',
+      name: siteLinks.columns[0][l],
+      itemListElement: ['solar-ppa', 'solar-rooftop-factory', 'cooling-as-a-service'].map((p) => ({
+        '@type': 'Offer',
+        itemOffered: { '@type': 'Service', name: linkLabel(p, l), url: url(l, p) },
+      })),
+    },
     knowsAbout: [
       'Rooftop solar',
       'Solar PPA',
@@ -316,6 +351,83 @@ const buildService = (l) => ({
   areaServed: { '@type': 'Country', name: 'Thailand' },
   audience: { '@type': 'BusinessAudience', audienceType: 'Factories and commercial buildings' },
 });
+
+// Service offered by an industry, area or service page.
+const pageService = (g, l) => {
+  const place = g.kind === 'area' ? PROVINCES.find((x) => x[3] === g.path.replace('areas/', '')) : null;
+  return {
+    '@context': 'https://schema.org',
+    '@type': 'Service',
+    '@id': `${url(l, g.path)}#service`,
+    name: g.text[l].title,
+    description: g.text[l].description,
+    serviceType: g.slug === 'cooling-as-a-service' ? 'Cooling as a Service' : 'Rooftop solar power purchase agreement',
+    url: url(l, g.path),
+    provider: { '@id': `${siteUrl}/#organization` },
+    areaServed: place ? { '@type': 'AdministrativeArea', name: `${place[2]}, Thailand` } : { '@type': 'Country', name: 'Thailand' },
+  };
+};
+
+const faqLd = (items) => ({
+  '@context': 'https://schema.org',
+  '@type': 'FAQPage',
+  mainEntity: items.map(([q, a]) => ({
+    '@type': 'Question',
+    name: q,
+    acceptedAnswer: { '@type': 'Answer', text: a },
+  })),
+});
+
+// Same picks as src/utils/related-guides.ts.
+const strHash = (s) => Array.from(s).reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
+const relatedGuides = (slug, n = 3) => {
+  let slugs = topicData.related[slug];
+  if (!slugs) {
+    const topic = topicData.topics.find((t) => t.slugs.includes(slug));
+    const pool = topic ? topic.slugs : topicData.topics[0].slugs;
+    const start = topic ? pool.indexOf(slug) + 1 : strHash(slug) % pool.length;
+    slugs = [];
+    for (let i = 0; i < pool.length && slugs.length < n; i += 1) {
+      const s = pool[(start + i) % pool.length];
+      if (s !== slug) slugs.push(s);
+    }
+  }
+  return slugs.map((s) => guides.find((g) => g.slug === s)).filter(Boolean);
+};
+const hubTopics = () => {
+  const published = guides.filter((g) => g.kind === 'guide' && g.published);
+  const known = new Set(topicData.topics.flatMap((t) => t.slugs));
+  return topicData.topics.map((t, i) => ({
+    ...t,
+    items: [
+      ...t.slugs.map((s) => published.find((g) => g.slug === s)).filter(Boolean),
+      ...(i === topicData.topics.length - 1 ? published.filter((g) => !known.has(g.slug)) : []),
+    ],
+  }));
+};
+
+// Home explainer, comparison table and FAQ (config/home-extra.json), as on the React page.
+const homeExtraHtml = (l) => {
+  const x = homeExtra[l];
+  return (
+    `<section><h2>${esc(x.howTitle)}</h2><p>${esc(x.howLead)}</p><ol>${x.steps.map(([t, b]) => `<li><strong>${esc(t)}</strong>: ${esc(b)}</li>`).join('')}</ol></section>` +
+    `<section><h2>${esc(x.compareTitle)}</h2><table><thead><tr>${x.compareHead.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${x.compare
+      .map(([a, b, c]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td>${esc(c)}</td></tr>`)
+      .join('')}</tbody></table><p><a href="${url(l, x.compareLink[0])}">${esc(x.compareLink[1])}</a></p></section>` +
+    `<section><h2>${esc(x.faqTitle)}</h2>${x.faq
+      .map(([q, a, p, t]) => `<h3>${esc(q)}</h3><p>${esc(a)} <a href="${url(l, p)}">${esc(t)}</a></p>`)
+      .join('')}</section>`
+  );
+};
+
+// Footer of every page: service, industry, area and guide links plus full company details.
+const footerHtml = (l) => {
+  const f = companyFacts;
+  const x = homeExtra[l];
+  return `<footer>${siteLinks.columns
+    .map((c) => `<section><h2>${esc(c[l])}</h2><ul>${c.links.map(([p, th, en]) => `<li><a href="${url(l, p)}">${esc(l === 'th' ? th : en)}</a></li>`).join('')}</ul></section>`)
+    .join('')}<address>${esc(f.legalName[l])}<br/>${esc(f.address[l])}<br/>${esc(x.footerReg)} ${esc(f.registrationNo)}<br/><a href="tel:+66${f.phone.replace(/\D/g, '').replace(/^0/, '')}">${esc(f.phone)}</a> · <a href="mailto:${f.email}">${esc(f.email)}</a><br/>${esc(x.footerHours)}</address></footer>`;
+};
 
 const crumbs = (l, items) => ({
   '@context': 'https://schema.org',
@@ -456,9 +568,11 @@ const projectList = (projects, l) =>
 
 // "[text](path)" -> <a>; the text is escaped first.
 const inline = (text, l) =>
-  esc(text).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, t, h) => `<a href="${url(l, h)}">${t}</a>`);
+  esc(text).replace(/\[([^\]]+)\]\(([^)]+)\)/g, (m, t, h) => `<a href="${/^https?:/.test(h) ? h : url(l, h)}">${t}</a>`);
 
 const relatedProjects = (g, projects, l) => {
+  const ids = topicData.industryProjects[g.slug];
+  if (ids) return ids.map((id) => projects.find((p) => Number(p.id) === id)).filter(Boolean);
   if (!g.match) return [];
   return projects.filter((p) => {
     const loc = `${(p.location && p.location.th) || ''} ${(p.location && p.location.en) || ''}`;
@@ -478,7 +592,7 @@ const figureHtml = (ph, projects, l) => {
   const src = photoSrc(ph, projects);
   if (!src) return '';
   const pr = projects.find((x) => Number(x.id) === Number(ph.project));
-  return `<figure><img src="${esc(src)}" alt="${esc(ph.alt[l])}" width="1200" loading="lazy"/><figcaption>${esc(ph.alt[l])} · <a href="${url(l, `project/${pr.id}`)}">${esc(plain(loc(pr.title, l)))}</a> (${esc(pr.capacity)} kW)</figcaption></figure>`;
+  return `<figure><img src="${esc(webImage(src))}" alt="${esc(ph.alt[l])}" width="1200" loading="lazy"/><figcaption>${esc(ph.alt[l])} · <a href="${url(l, `project/${pr.id}`)}">${esc(plain(loc(pr.title, l)))}</a> (${esc(pr.capacity)} kW)</figcaption></figure>`;
 };
 
 const guideImages = (g, projects) =>
@@ -494,7 +608,7 @@ const guideBody = (g, l, projects) => {
       ? `<p>${l === 'th' ? 'โดย' : 'By'} ${esc(author.name[l])}, ${esc(author.title[l])}, ${siteName} · ${g.published}</p>`
       : '';
   const related = relatedProjects(g, projects, l);
-  const more = guides.filter((x) => x.slug !== g.slug && x.kind !== 'area').slice(0, 6);
+  const more = g.slug === 'guides-hub' ? [] : relatedGuides(g.slug);
   // area and industry pages link to each other and to the press page (same as the React screen)
   const siblings =
     g.kind === 'area' || g.kind === 'industry'
@@ -506,10 +620,14 @@ const guideBody = (g, l, projects) => {
       ? `<ul>${impactFacts(projects, l).map((f) => `<li>${esc(f)}</li>`).join('')}</ul>`
       : '') +
     (g.slug === 'guides-hub'
-      ? `<ul>${guides
-          .filter((x) => x.kind === 'guide' && x.published)
-          .map((x) => `<li>${x.hero ? figureHtml(x.hero, projects, l) : ''}<a href="${url(l, x.path)}">${esc(x.text[l].title)}</a><p>${esc(x.text[l].description)}</p></li>`)
-          .join('')}</ul>`
+      ? hubTopics()
+          .map(
+            (tp) =>
+              `<section><h2>${esc(tp[l])}</h2><ul>${tp.items
+                .map((x) => `<li><a href="${url(l, x.path)}">${esc(x.text[l].title)}</a><p>${esc(x.text[l].description)}</p></li>`)
+                .join('')}</ul></section>`
+          )
+          .join('')
       : '') +
     t.sections
       .map(
@@ -520,7 +638,7 @@ const guideBody = (g, l, projects) => {
       )
       .join('') +
     (related.length
-      ? `<section><h2>${l === 'th' ? 'โครงการของเราในพื้นที่นี้' : 'Our projects in this area'}</h2>${projectList(related, l)}</section>`
+      ? `<section><h2>${g.kind === 'industry' ? homeExtra[l].industryProjects : l === 'th' ? 'โครงการของเราในพื้นที่นี้' : 'Our projects in this area'}</h2>${projectList(related, l)}</section>`
       : '') +
     (t.faq.length
       ? `<section><h2>${ui[l].faq}</h2>${t.faq.map((f) => `<h3>${esc(f.q)}</h3><p>${esc(f.a)}</p>`).join('')}</section>`
@@ -538,9 +656,11 @@ const guideBody = (g, l, projects) => {
           .map((x) => `<li><a href="${url(l, x.path)}">${esc(x.text[l].title)}</a></li>`)
           .join('')}</ul></nav>`
       : '') +
-    `<section><h2>${l === 'th' ? 'อ่านเพิ่มเติม' : 'Related pages'}</h2><ul>${more
-      .map((x) => `<li><a href="${url(l, x.path)}">${esc(x.text[l].title)}</a></li>`)
-      .join('')}</ul></section>`
+    (more.length
+      ? `<section><h2>${l === 'th' ? 'อ่านต่อ' : 'Read next'}</h2><ul>${more
+          .map((x) => `<li><a href="${url(l, x.path)}">${esc(x.text[l].title)}</a></li>`)
+          .join('')}</ul></section>`
+      : '')
   );
 };
 
@@ -584,9 +704,18 @@ const SR_ONLY = 'position:absolute;width:1px;height:1px;margin:-1px;padding:0;ov
 const heroShell = (l, h1, headline, ctaText, ctaHref) =>
   '<section style="position:relative;height:100vh;min-height:100svh;background:#ccc;display:flex;flex-direction:column;justify-content:center;align-items:center;overflow:hidden">' +
   `<img src="/img/hero-1024.webp" srcset="/img/hero-640.webp 640w, /img/hero-1024.webp 1024w, /img/hero-1600.webp 1600w, /img/hero-1707.webp 1707w" sizes="100vw" alt="${esc(pageExtra.hero[l].alt)}" width="1707" height="960" fetchpriority="high" decoding="async" style="position:absolute;left:0;top:0;width:100%;height:100%;object-fit:cover"/>` +
-  '<div style="position:absolute;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.3)"></div>' +
-  `<div style="position:relative;z-index:1;padding:0 24px;text-align:center;color:#fff"><h1 style="margin:0 auto;max-width:1100px;font-size:34px;line-height:1.25;font-weight:400">${esc(h1)}</h1><p style="margin:16px 0 32px;font-size:20px;line-height:1.3;font-weight:400">${esc(headline).replace(/\n/g, '<br/>')}</p>` +
-  `<a href="${ctaHref}" style="display:inline-block;background:#ff7a3d;color:#fff;border-radius:999px;padding:12px 28px;text-decoration:none">${esc(ctaText)}</a></div></section>`;
+  '<div style="position:absolute;left:0;top:0;width:100%;height:100%;background:rgba(0,0,0,.5)"></div>' +
+  // Same classes as section-slogan, so the headline paints once (LCP). It is 2px larger on phones:
+  // before the web fonts arrive the text is slightly narrower, and a larger redraw would count as a new LCP.
+  '<div class="px-6 relative z-[1] lg:px-0 flex-1 flex flex-col justify-center items-center">' +
+  '<div class="min-h-[190px] lg:min-h-[190px] flex flex-col justify-start items-stretch">' +
+  `<h1 class="max-w-[1100px] text-3hxl lg:text-6xl text-white text-center !leading-[1.25] font-semibold" style="font-size:clamp(34px,calc(60px + (100vw - 1024px)*1000),60px)">${esc(h1)}</h1>` +
+  `<p class="mt-4 text-lg lg:text-2xl text-white text-center !leading-[1.3] font-normal">${esc(headline)}</p></div>` +
+  '<div class="mt-8 w-full sm:w-auto max-w-[360px] sm:max-w-none flex flex-col sm:flex-row gap-3">' +
+  `<a href="${ctaHref}" class="px-8 py-4 rounded-lg bg-cta-primary text-white text-lg font-medium text-center">${esc(ctaText)}</a>` +
+  `<a href="${url(l, 'project')}" class="px-8 py-4 rounded-lg border border-white bg-black-a30 text-white text-lg font-medium text-center">${esc(homeExtra[l].heroSecondary)}</a></div>` +
+  // the height of the live-output chip that React adds here
+  '<div class="mt-6 h-[38px]"></div></div></section>';
 let homeHero = null;
 let bootShared = {};
 let bootHome = {};
@@ -602,6 +731,7 @@ const criticalCss =
   'main.pe-pre h1{font-size:34px;line-height:1.25;font-weight:600;margin:0 0 20px;color:#111}main.pe-pre h2{font-size:25px;line-height:1.3;font-weight:600;margin:40px 0 12px;color:#111}' +
   'main.pe-pre h3{font-size:19px;line-height:1.35;font-weight:600;margin:24px 0 8px;color:#111}main.pe-pre p{margin:0 0 14px}main.pe-pre ul,main.pe-pre ol{margin:0 0 16px;padding-left:24px}main.pe-pre li{margin:4px 0}' +
   'main.pe-pre a{color:#c2410c}main.pe-pre img{max-width:100%;height:auto}main.pe-pre table{border-collapse:collapse;max-width:100%}main.pe-pre td,main.pe-pre th{border:1px solid #e5e7eb;padding:6px 10px;text-align:left}' +
+  '.pe-pre-foot{background:#192114;color:#d1d5db;padding:40px 24px;font-size:14px;line-height:1.8}.pe-pre-foot footer{max-width:960px;margin:0 auto}.pe-pre-foot h2{font-size:14px;color:#fff;margin:16px 0 4px}.pe-pre-foot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 18px}.pe-pre-foot a{color:#d1d5db}.pe-pre-foot address{font-style:normal;margin-top:20px}' +
   '@media (max-width:640px){main.pe-pre{padding-top:28px;font-size:16px}main.pe-pre h1{font-size:28px}main.pe-pre h2{font-size:22px}}</style>';
 const preBar = (l) =>
   `<div class="pe-pre-bar"><a href="/${l}"><img src="/logo-light.png" alt="Power Express" width="165" height="44"/></a></div>`;
@@ -623,12 +753,13 @@ const renderPage = (template, page, org, website, service, isHome) => {
     `<meta property="og:type" content="${ogType || 'website'}"/>`,
     `<meta property="og:site_name" content="${siteName}"/>`,
     `<meta property="og:url" content="${canonical}"/>`,
-    `<meta property="og:image" content="${esc(image || ogImageDefault)}"/>`,
+    `<meta property="og:image" content="${esc(ogImage(image))}"/>`,
+    ...(ogImage(image).includes('/img/og/') ? ['<meta property="og:image:width" content="1200"/>', '<meta property="og:image:height" content="630"/>'] : []),
+    `<meta property="og:image:alt" content="${esc(fullTitle)}"/>`,
     `<meta property="og:locale" content="${l === 'th' ? 'th_TH' : 'en_US'}"/>`,
     `<meta name="twitter:card" content="summary_large_image"/>`,
     ldScript('ld-organization', org),
     ldScript('ld-website', website),
-    bootScript(isHome),
     ...(screenChunkFor(p) ? [`<link rel="preload" as="script" href="${screenChunkFor(p)}"/>`] : []),
     ...(guideChunk && guidePathSet.has(p) ? [`<link rel="preload" as="script" href="${guideChunk}"/>`] : []),
     ...(isHome && homeHero
@@ -652,9 +783,12 @@ const renderPage = (template, page, org, website, service, isHome) => {
       isHome
         ? `<header style="${SR_ONLY}">${nav(l)}</header><main>${bodyHtml}</main>`
         : `${preBar(l)}<header style="${SR_ONLY}">${nav(l)}</header><main class="pe-pre">${bodyHtml}</main>`
-    }</div>`
+    }<div${isHome ? ` style="${SR_ONLY}"` : ' class="pe-pre-foot"'}>${footerHtml(l)}</div></div>`
   );
   html = html.replace('</head>', `${criticalCss}</head>`);
+  // Last in <body>: over 100 KB of data must not sit in front of the visible content. The app
+  // script is deferred, so it still finds this.
+  html = html.replace('</body>', () => `${bootScript(isHome)}</body>`);
   return html;
 };
 
@@ -715,6 +849,7 @@ const writePage = (rel, html) => {
       p: '',
       title: null,
       description: seoText.front[l].description,
+      extraLd: [faqLd(homeExtra[l].faq)],
       bodyHtml:
         (homeHero && homeHero.endsWith('media/front/bg-slogan.jpg')
           ? heroShell(
@@ -730,6 +865,7 @@ const writePage = (rel, html) => {
         `<p>${esc(homeImpactLine(l))}</p>` +
         `<h2>${esc(pageExtra.glance[l].title)}</h2><p>${esc(pageExtra.glance[l].text)}</p><p><a href="${url(l, pageExtra.glance[l].link[1])}">${esc(pageExtra.glance[l].link[0])}</a></p>` +
         `<ul>${t.services.map((s) => `<li>${esc(s)}</li>`).join('')}</ul>` +
+        homeExtraHtml(l) +
         `<p><a href="${url(l, 'free-assessment')}">${esc(t.assessment)}</a></p>` +
         `<section><h2>${t.projects}</h2>${projectList(projects, l)}</section>` +
         ['guide', 'info', 'industry', 'area']
@@ -750,8 +886,11 @@ const writePage = (rel, html) => {
       p: 'about',
       title: seoText.about[l].title,
       description: seoText.about[l].description,
-      extraLd: [bc({ name: t.about, url: url(l, 'about') })],
-      bodyHtml: `<h1>${esc(seoText.about[l].title)}</h1><p>${esc(seoText.about[l].description)}</p>${companyFactsBlock(l)}${aboutExtra(l)}${contactBlock(contacts, l)}`,
+      extraLd: [
+        bc({ name: t.about, url: url(l, 'about') }),
+        { '@context': 'https://schema.org', '@type': 'AboutPage', url: url(l, 'about'), name: seoText.about[l].title, inLanguage: l, mainEntity: { '@id': `${siteUrl}/#organization` } },
+      ],
+      bodyHtml: `<h1>${esc(homeExtra[l].aboutH1)}</h1><p>${esc(seoText.about[l].description)}</p>${companyFactsBlock(l)}${aboutExtra(l)}${contactBlock(contacts, l)}`,
     });
 
     pages.push({
@@ -772,7 +911,7 @@ const writePage = (rel, html) => {
           })),
         },
       ],
-      bodyHtml: `<h1>${esc(seoText.projects[l].title)}</h1><p>${esc(seoText.projects[l].description)}</p>${portfolioTable(projects, l)}`,
+      bodyHtml: `<h1>${esc(homeExtra[l].projectsH1)}</h1><p>${esc(seoText.projects[l].description)}</p>${portfolioTable(projects, l)}`,
     });
 
     pages.push({
@@ -814,11 +953,15 @@ const writePage = (rel, html) => {
         p: g.path,
         title: gt.title,
         description: gt.description,
-        image: guideImages(g, projects)[0],
+        image: guideImages(g, projects)[0] || (relatedProjects(g, projects, l)[0] || {}).banner,
         ogType: isArticle ? 'article' : 'website',
         runtimeLd: faq,
         extraLd: [
-          bc({ name: gt.title, url: url(l, g.path) }),
+          bc(
+            ...(g.path.startsWith('guides/') ? [{ name: t.guides, url: url(l, 'guides') }] : []),
+            { name: gt.title, url: url(l, g.path) }
+          ),
+          ...(['industry', 'area'].includes(g.kind) || ['solar-ppa', 'factory-rooftop-solar', 'cooling-as-a-service'].includes(g.slug) ? [pageService(g, l)] : []),
           isArticle
             ? {
                 '@context': 'https://schema.org',
@@ -908,7 +1051,7 @@ const writePage = (rel, html) => {
         ],
         bodyHtml:
           `<h1>${esc(title)}</h1>${projectFacts(pr, l)}${glance}<p>${esc(plain(loc(pr.details, l) || loc(pr.excerpt, l)))}</p>` +
-          photos.map((src) => `<img src="${esc(src)}" alt="${esc(title)}" width="520" loading="lazy"/>`).join('') +
+          photos.map((src) => `<img src="${esc(webImage(src))}" alt="${esc(title)}" width="520" loading="lazy"/>`).join('') +
           more +
           `<p><a href="${url(l, 'free-assessment')}">${esc(t.assessment)}</a></p>`,
       });
@@ -979,6 +1122,12 @@ const writePage = (rel, html) => {
     `- [About](${url('en', 'about')})`,
     `- [Thai version](${url('th', '')})`,
     '',
+    '## Common questions',
+    ...homeExtra.en.faq.map(([q, a, p]) => `- **${q}** ${a} (${url('en', p)})`),
+    '',
+    `## Track record (as of ${impact.asof})`,
+    ...impactFacts(projects, 'en').map((f) => `- ${f}`),
+    '',
     '## Projects',
     ...projects.map(
       (p) =>
@@ -1000,6 +1149,12 @@ const writePage = (rel, html) => {
       )
     );
   }
+  // Unknown addresses: Cloudflare Pages answers with 404.html and a real 404 status. It is the app
+  // itself, so a project added in the CMS after this build still opens for visitors.
+  fs.writeFileSync(
+    path.join(buildDir, '404.html'),
+    fs.readFileSync(templatePath, 'utf8').replace('</head>', '<meta name="robots" content="noindex"/></head>')
+  );
   fs.writeFileSync(path.join(buildDir, 'llms.txt'), lines.join('\n'));
 
   const full = [

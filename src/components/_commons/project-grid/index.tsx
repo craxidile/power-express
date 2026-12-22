@@ -13,7 +13,7 @@ const ProjectGrid = (props: PropsWithChildren<ProjectGridProps>) => {
   const { locale = 'th', projects } = props;
 
   return (
-    <ul className="gap-x-0 lg:gap-x-12 gap-y-20 grid grid-cols-1 lg:grid-cols-3">
+    <ul className="gap-x-8 gap-y-5 lg:gap-y-12 grid grid-cols-1 lg:grid-cols-3">
       {projects.map((project) => {
         const { id } = project;
         return (

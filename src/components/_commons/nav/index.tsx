@@ -2,13 +2,13 @@ import { PropsWithChildren, useCallback, useEffect, useMemo } from 'react';
 import {
   Link,
   useLocation,
-  useNavigate,
   useSearchParams,
 } from 'react-router-dom';
 
 import { menuHref, scrollIfSamePage } from '../../../utils/menu-utils';
 import { p } from '../../../utils/path-utils';
 import { m } from '../../../utils/media-utils';
+import { track } from '../../../utils/analytics';
 import { useVmScreen } from '../../../stores/vm-screen';
 import { MenuItem } from '../../../models/menu';
 import SafeArea from '../safe-area';
@@ -33,8 +33,6 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
   const rand = querystring.get('rand');
 
   const { pathname } = useLocation();
-
-  const navigate = useNavigate();
 
   const {
     locale = 'th',
@@ -113,11 +111,10 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
     [pathname, locale]
   );
 
-  const onClickLocale = useCallback(() => {
-    const nextLocale = locale === 'th' ? 'en' : 'th';
-    const path = pathname.replace(/^\/[^/]+/, `/${nextLocale}`);
-    navigate(path);
-  }, [locale, pathname, navigate]);
+  const otherLocalePath = pathname.replace(
+    /^\/[^/]+/,
+    `/${locale === 'th' ? 'en' : 'th'}`
+  );
 
   return (
     <>
@@ -129,7 +126,7 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
             </Link>
             <div className="flex-1" />
             <div className="lg:hidden flex flex-row justify-center items-center">
-              <button onClick={onClickMenu}>
+              <button className="p-3 -m-3" onClick={onClickMenu}>
                 <img
                   className="w-6 h-auto"
                   alt="Menu"
@@ -137,14 +134,11 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
                 />
               </button>
             </div>
-            <ul className={`hidden lg:flex flex-row gap-x-6 ${textColor}`}>
+            <ul className={`hidden lg:flex flex-row items-center gap-x-6 ${textColor}`}>
               {menuItems.map((menuItem) => {
-                const { id, title, url, isCta } = menuItem;
+                const { id, title, url } = menuItem;
                 return (
-                  <li
-                    key={id}
-                    className={!isCta ? '' : 'font-semibold text-cta-primary'}
-                  >
+                  <li key={id}>
                     <Link
                       to={menuHref(locale, url)}
                       onClick={(e) => scrollIfSamePage(e, locale, url, pathname)}
@@ -157,12 +151,24 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
                 );
               })}
               <li>
-                <button
-                  onClick={onClickLocale}
+                <Link
+                  to={otherLocalePath}
+                  hrefLang={locale === 'th' ? 'en' : 'th'}
+                  lang={locale === 'th' ? 'en' : 'th'}
                   aria-label={locale === 'th' ? 'Switch to English' : 'เปลี่ยนเป็นภาษาไทย'}
+                  className="font-medium"
                 >
-                  <span className="opacity-50">{locale.toUpperCase()}</span>
-                </button>
+                  {locale === 'th' ? 'EN' : 'ไทย'}
+                </Link>
+              </li>
+              <li>
+                <Link
+                  to={`/${locale}/free-assessment`}
+                  onClick={() => track('click_assessment_cta', { place: 'nav' })}
+                  className="block px-5 py-3 rounded-lg bg-cta-primary text-white font-medium whitespace-nowrap"
+                >
+                  {locale === 'th' ? 'ประเมินฟรี' : 'Free assessment'}
+                </Link>
               </li>
             </ul>
           </div>
@@ -176,7 +182,7 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
               alt="Icon"
               src={p('mock/commons/nav/ic-menu-dark.svg')}
             />
-            <button className="translate-x-3" onClick={onClickMenu}>
+            <button className="translate-x-3" onClick={onClickMenu} aria-label={locale === 'th' ? 'ปิดเมนู' : 'Close menu'}>
               <img
                 className="w-8 h-auto"
                 alt="Menu"
@@ -186,11 +192,11 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
           </div>
           <ul className="flex flex-col justify-start items-stretch">
             {menuItems.map((menuItem) => {
-              const { id, title, url, isCta } = menuItem;
+              const { id, title, url } = menuItem;
               return (
                 <li
                   key={id}
-                  className={`py-4 ${!isCta ? '' : 'font-semibold text-cta-primary'}`}
+                  className="py-3"
                 >
                   <Link
                     to={menuHref(locale, url)}
@@ -205,18 +211,24 @@ const Nav = (props: PropsWithChildren<NavProps>) => {
                 </li>
               );
             })}
-            <li className="py-6">
-              <div className="h-px bg-sep-pale" />
+            <li className="py-4">
+              <Link
+                to={`/${locale}/free-assessment`}
+                onClick={() => track('click_assessment_cta', { place: 'menu' })}
+                className="block py-4 rounded-lg bg-cta-primary text-white text-lg font-medium text-center"
+              >
+                {locale === 'th' ? 'ประเมินโซลาร์ฟรี' : 'Free assessment'}
+              </Link>
             </li>
             <li>
-              <button
-                  onClick={onClickLocale}
-                  aria-label={locale === 'th' ? 'Switch to English' : 'เปลี่ยนเป็นภาษาไทย'}
-                >
-                <span className="font-medium text-2xl">
-                  {locale.toUpperCase()}
-                </span>
-              </button>
+              <Link
+                to={otherLocalePath}
+                hrefLang={locale === 'th' ? 'en' : 'th'}
+                lang={locale === 'th' ? 'en' : 'th'}
+                className="text-2xl font-medium"
+              >
+                {locale === 'th' ? 'English' : 'ภาษาไทย'}
+              </Link>
             </li>
           </ul>
         </div>

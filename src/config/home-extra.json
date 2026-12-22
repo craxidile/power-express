@@ -1,0 +1,95 @@
+{
+  "_note": "Home page explainer, comparison table and FAQ. Shared by the React home page and scripts/prerender.js (which also builds the FAQPage data from it). State only facts already published elsewhere on the site. FAQ items: [question, answer, link path, link label].",
+  "th": {
+    "heroSecondary": "ดูผลงานจริง",
+    "howTitle": "โซลาร์รูฟท็อป PPA ทำงานอย่างไร",
+    "howLead": "PPA (Power Purchase Agreement) คือสัญญาซื้อขายไฟฟ้า เราลงทุนติดตั้งระบบโซลาร์บนหลังคาของคุณ คุณจ่ายเฉพาะค่าไฟโซลาร์ตามอัตราในสัญญา และได้เป็นเจ้าของระบบเมื่อครบสัญญา",
+    "steps": [
+      ["ส่งบิลค่าไฟ", "เราประเมินบิลค่าไฟและหลังคาให้ฟรี และส่งรายงานเบื้องต้นภายใน 48 ชั่วโมง"],
+      ["เราออกแบบและลงทุน", "เราออกแบบ ลงทุน และติดตั้งระบบทั้งหมด คุณไม่ต้องใช้เงินลงทุนก้อนแรก"],
+      ["ใช้ไฟโซลาร์ จ่ายตามจริง", "เราดูแลระบบตลอดสัญญา คุณจ่ายเฉพาะค่าไฟโซลาร์ตามอัตราในสัญญา"],
+      ["รับโอนกรรมสิทธิ์", "เมื่อครบสัญญา กรรมสิทธิ์ระบบโอนให้คุณเต็มจำนวน"]
+    ],
+    "compareTitle": "PPA กับการซื้อระบบเอง ต่างกันอย่างไร",
+    "compareHead": ["", "PPA กับ Power Express", "ซื้อระบบเอง"],
+    "compare": [
+      ["เงินลงทุนก้อนแรก", "0 บาท เราเป็นผู้ลงทุน", "คุณจ่ายค่าระบบทั้งหมด"],
+      ["ค่าใช้จ่ายระหว่างใช้งาน", "ค่าไฟโซลาร์ตามอัตราในสัญญา", "ค่าบำรุงรักษาและเปลี่ยนอุปกรณ์"],
+      ["การดูแลและบำรุงรักษา", "เราดูแลตลอดสัญญา", "คุณรับผิดชอบเอง"],
+      ["ความเสี่ยงด้านผลผลิต", "ผู้ให้บริการรับภาระ", "คุณรับความเสี่ยงเอง"],
+      ["เจ้าของระบบ", "โอนให้คุณเมื่อครบสัญญา", "คุณเป็นเจ้าของตั้งแต่วันแรก"]
+    ],
+    "compareLink": ["guides/ppa-vs-buy-vs-lease", "อ่านการเปรียบเทียบ PPA ซื้อ และเช่า แบบละเอียด"],
+    "servicesTitle": "บริการของเรา",
+    "learnMore": "ดูรายละเอียด",
+    "industriesTitle": "โซลาร์สำหรับอุตสาหกรรมของคุณ",
+    "industriesLead": "ดูสิ่งที่ควรพิจารณาในแต่ละอุตสาหกรรม พร้อมตัวอย่างโครงการจริง",
+    "industriesExample": "ตัวอย่าง",
+    "industriesMore": "อุตสาหกรรมและพื้นที่อื่น",
+    "faqTitle": "คำถามที่ผู้บริหารโรงงานถามบ่อย",
+    "faqAll": "ดูคำถามทั้งหมด",
+    "faq": [
+      ["Solar PPA คืออะไร", "ผู้ให้บริการลงทุนติดตั้งและดูแลระบบโซลาร์รูฟท็อปบนหลังคาของคุณ และคุณจ่ายเฉพาะค่าไฟโซลาร์ตามอัตราที่ตกลงในสัญญา โดยไม่ต้องใช้เงินลงทุนก้อนแรก", "guides/private-ppa-complete-guide", "อ่านคู่มือ Private PPA"],
+      ["อัตราค่าไฟ PPA กำหนดอย่างไร", "ไม่มีตัวเลขเดียวที่ใช้ได้กับทุกโรงงาน อัตราอ้างอิงจากอัตราค่าไฟของการไฟฟ้าที่ใช้อยู่ ต้นทุนระบบ ปริมาณไฟโซลาร์ที่ใช้ได้จริงช่วงกลางวัน และอายุสัญญา", "guides/how-solar-ppa-electricity-rate-is-set-thailand", "ดูวิธีกำหนดอัตรา"],
+      ["โรงงานขนาดเล็กทำโซลาร์ PPA ได้หรือไม่", "ได้ ถ้าหลังคาแข็งแรง ใช้ไฟช่วงกลางวันสม่ำเสมอ และมีสิทธิ์ใช้หลังคาตลอดสัญญา โครงการของเรามีตั้งแต่ประมาณ 50 kW ถึง 1.25 MW และออกแบบได้ทุกขนาด", "guides/solar-ppa-for-small-and-mid-size-factories-thailand", "โซลาร์ PPA สำหรับโรงงานขนาดเล็กและกลาง"],
+      ["โรงงานเช่าติดโซลาร์ PPA ได้หรือไม่", "ได้ แต่ต้องได้รับความยินยอมจากเจ้าของอาคาร และสัญญาเช่าควรครอบคลุมระยะเวลาของสัญญา PPA", "guides/rooftop-solar-ppa-leased-factory-landlord-consent", "อ่านเรื่องโรงงานเช่า"],
+      ["ถ้าหลังคารั่ว ใครรับผิดชอบ", "ต้องระบุในสัญญาตั้งแต่ต้น ทั้งความรับผิดจากงานติดตั้งและค่าถอดแผงเมื่อซ่อมหลังคา", "guides/solar-ppa-roof-leak-insurance-liability", "อ่านเรื่องความรับผิดและประกันภัย"],
+      ["Power Express รับติดตั้งพื้นที่ไหนบ้าง", "เรามีโครงการในกรุงเทพฯ สมุทรสาคร สมุทรปราการ นครปฐม ราชบุรี ระยอง ระนอง และนครราชสีมา และรับประเมินพื้นที่อื่นทั่วประเทศ", "project", "ดูโครงการทั้งหมด"]
+    ],
+    "projectsH1": "ผลงานโซลาร์รูฟท็อปโรงงานและธุรกิจทั่วไทย",
+    "projectsLead": "โครงการจริงที่ Power Express ออกแบบ ติดตั้ง และดูแล เลือกดูตามจังหวัดได้",
+    "all": "ทั้งหมด",
+    "aboutH1": "Power Express ผู้ให้บริการโซลาร์รูฟท็อป PPA สำหรับโรงงานไทย",
+    "relatedProjects": "โครงการอื่นที่เกี่ยวข้อง",
+    "industryProjects": "ผลงานจริงในกลุ่มอุตสาหกรรมนี้และที่เกี่ยวข้อง",
+    "footerContact": "ติดต่อเรา",
+    "footerHours": "จันทร์ถึงศุกร์ 9.30 ถึง 18.30 น. (หยุดวันนักขัตฤกษ์)",
+    "footerReg": "เลขทะเบียนนิติบุคคล"
+  },
+  "en": {
+    "heroSecondary": "See real projects",
+    "howTitle": "How a rooftop solar PPA works",
+    "howLead": "A PPA (power purchase agreement) is a contract to buy electricity. We fund and install the solar system on your roof, you pay only for the solar electricity at the contract rate, and you own the system at the end of the term.",
+    "steps": [
+      ["Send your electricity bill", "We assess your bill and roof for free and send a preliminary report within 48 hours."],
+      ["We design and invest", "We design, fund and install the whole system. You need no upfront capital."],
+      ["Use solar, pay for what it makes", "We maintain the system for the whole term. You pay for the solar electricity at the contract rate."],
+      ["Take ownership", "At the end of the term, ownership of the system transfers to you in full."]
+    ],
+    "compareTitle": "PPA or buying your own system?",
+    "compareHead": ["", "PPA with Power Express", "Buying the system"],
+    "compare": [
+      ["Upfront cost", "THB 0, we fund it", "You pay for the whole system"],
+      ["Running cost", "Solar electricity at the contract rate", "Maintenance and equipment replacement"],
+      ["Operation and maintenance", "We handle it for the whole term", "You are responsible"],
+      ["Output risk", "Carried by the provider", "Carried by you"],
+      ["Ownership", "Transfers to you at the end of the term", "Yours from day one"]
+    ],
+    "compareLink": ["guides/ppa-vs-buy-vs-lease", "Read the full comparison: PPA, buying and leasing"],
+    "servicesTitle": "What we do",
+    "learnMore": "Learn more",
+    "industriesTitle": "Solar for your industry",
+    "industriesLead": "What to consider in each sector, with a real project as an example.",
+    "industriesExample": "Example",
+    "industriesMore": "Other industries and areas",
+    "faqTitle": "Questions factory managers ask us",
+    "faqAll": "See all questions",
+    "faq": [
+      ["What is a solar PPA?", "A provider funds, installs and maintains a rooftop solar system on your building, and you pay only for the solar electricity at the rate agreed in the contract, with no upfront capital.", "guides/private-ppa-complete-guide", "Read the private PPA guide"],
+      ["How is a PPA rate set?", "There is no single number for every factory. The rate is based on your current utility tariff, the system cost, how much solar power your site can use in the daytime, and the contract term.", "guides/how-solar-ppa-electricity-rate-is-set-thailand", "See how the rate is set"],
+      ["Can a small factory use a solar PPA?", "Yes, if the roof is sound, daytime power use is steady, and you have the right to use the roof for the whole term. Our projects range from about 50 kW to 1.25 MW, and we design systems of any size.", "guides/solar-ppa-for-small-and-mid-size-factories-thailand", "Solar PPA for small and mid-size factories"],
+      ["Can a leased factory use a solar PPA?", "Yes, but the building owner must consent, and the lease should cover the length of the PPA.", "guides/rooftop-solar-ppa-leased-factory-landlord-consent", "Read about leased factories"],
+      ["Who is responsible if the roof leaks?", "It must be set out in the contract from day one, including liability for installation work and who pays to remove panels during roof repairs.", "guides/solar-ppa-roof-leak-insurance-liability", "Read about liability and insurance"],
+      ["Which areas does Power Express cover?", "We have projects in Bangkok, Samut Sakhon, Samut Prakan, Nakhon Pathom, Ratchaburi, Rayong, Ranong and Nakhon Ratchasima, and we assess sites across Thailand.", "project", "See all projects"]
+    ],
+    "projectsH1": "Rooftop solar projects for factories and businesses in Thailand",
+    "projectsLead": "Real systems that Power Express designed, installed and maintains. Filter by province.",
+    "all": "All",
+    "aboutH1": "Power Express: rooftop solar PPA for Thai factories",
+    "relatedProjects": "Related projects",
+    "industryProjects": "Our projects in this and related sectors",
+    "footerContact": "Contact",
+    "footerHours": "Monday to Friday, 9:30 to 18:30 (closed on public holidays)",
+    "footerReg": "Company registration no."
+  }
+}

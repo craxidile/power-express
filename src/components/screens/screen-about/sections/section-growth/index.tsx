@@ -41,7 +41,7 @@ const SectionGrowth = () => {
   if (!projectSummary) return null;
   return (
     <section className="bg-pale py-20 flex flex-col justify-start items-stretch">
-      <div className="w-full max-w-[1466] gap-y-10 px-6 max-auto flex flex-col justify-start items-stretch">
+      <div className="w-full max-w-[1466px] gap-y-10 px-6 mx-auto flex flex-col justify-start items-stretch">
         <h2 className="text-title-light font-medium text-sm lg:text-2xl text-center uppercase">
           {l(locale, localizations, 'about.title-impact')}
         </h2>
@@ -104,13 +104,13 @@ const SectionGrowth = () => {
               <img
                 loading="lazy"
                 decoding="async"
-                className="w-[404px] h-auto"
+                className="w-full max-w-[404px] h-auto"
                 alt={mapLabel}
                 src={customMap}
               />
             ) : (
               <ThailandMap
-                className="w-[404px] h-auto"
+                className="w-full max-w-[404px] h-auto"
                 highlighted={provinceIds}
                 color={MAP_GREEN}
                 locale={locale}

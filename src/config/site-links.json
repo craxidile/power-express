@@ -1,0 +1,83 @@
+{
+  "_note": "Footer link columns and home industry cards. Shared by the React footer/home and scripts/prerender.js. Each link is [path, Thai label, English label], path without locale prefix. 'project' on an industry is the id of a real project in that sector.",
+  "columns": [
+    {
+      "th": "บริการ", "en": "Services",
+      "links": [
+        ["solar-ppa", "โซลาร์ PPA", "Solar PPA"],
+        ["solar-rooftop-factory", "โซลาร์รูฟท็อปโรงงาน", "Factory rooftop solar"],
+        ["guides/solar-carport-for-factories", "โซลาร์คาร์พอร์ต", "Solar carport"],
+        ["cooling-as-a-service", "Cooling as a Service", "Cooling as a Service"],
+        ["government", "ภาครัฐและมหาวิทยาลัย", "Public sector"],
+        ["free-assessment", "ประเมินโซลาร์ฟรี", "Free assessment"]
+      ]
+    },
+    {
+      "th": "อุตสาหกรรม", "en": "Industries",
+      "links": [
+        ["industries/cold-storage-food", "ห้องเย็นและอาหาร", "Cold storage and food"],
+        ["industries/plastics-packaging", "พลาสติกและบรรจุภัณฑ์", "Plastics and packaging"],
+        ["industries/agro-food-processing", "โรงสี อาหารสัตว์ แปรรูปเกษตร", "Mills and agro-processing"],
+        ["industries/automotive", "ยานยนต์และชิ้นส่วน", "Automotive"],
+        ["industries/metal-machinery", "โลหะและเครื่องจักร", "Metal and machinery"],
+        ["industries/electronics-components", "อิเล็กทรอนิกส์", "Electronics"],
+        ["industries/textiles-garments", "สิ่งทอและเครื่องนุ่งห่ม", "Textiles and garments"],
+        ["industries/warehouses-logistics", "คลังสินค้าและโลจิสติกส์", "Warehouses and logistics"],
+        ["industries/hospitals", "โรงพยาบาล", "Hospitals"],
+        ["industries/hotels", "โรงแรม", "Hotels"],
+        ["industries/education", "สถานศึกษา", "Education"]
+      ]
+    },
+    {
+      "th": "พื้นที่ให้บริการ", "en": "Areas",
+      "links": [
+        ["areas/bangkok", "กรุงเทพฯ", "Bangkok"],
+        ["areas/samut-sakhon", "สมุทรสาคร", "Samut Sakhon"],
+        ["areas/samut-prakan", "สมุทรปราการ", "Samut Prakan"],
+        ["areas/nakhon-pathom", "นครปฐม", "Nakhon Pathom"],
+        ["areas/pathum-thani", "ปทุมธานี", "Pathum Thani"],
+        ["areas/ayutthaya", "พระนครศรีอยุธยา", "Ayutthaya"],
+        ["areas/chonburi", "ชลบุรี", "Chonburi"],
+        ["areas/rayong", "ระยอง", "Rayong"],
+        ["areas/chachoengsao", "ฉะเชิงเทรา", "Chachoengsao"],
+        ["areas/ratchaburi", "ราชบุรี", "Ratchaburi"],
+        ["areas/nakhon-ratchasima", "นครราชสีมา", "Nakhon Ratchasima"],
+        ["areas/ranong", "ระนอง", "Ranong"],
+        ["areas/amata", "นิคมอมตะ", "Amata estates"],
+        ["areas/wha", "นิคม WHA", "WHA estates"],
+        ["areas/bangpoo", "นิคมบางปู", "Bangpoo estate"]
+      ]
+    },
+    {
+      "th": "คู่มือยอดนิยม", "en": "Key guides",
+      "links": [
+        ["guides/private-ppa-complete-guide", "Private PPA คืออะไร", "Private PPA explained"],
+        ["guides/ppa-vs-buy-vs-lease", "PPA ซื้อ หรือเช่า", "PPA vs buy vs lease"],
+        ["guides/how-solar-ppa-electricity-rate-is-set-thailand", "อัตราค่าไฟ PPA", "How a PPA rate is set"],
+        ["guides/how-to-choose-a-solar-ppa-provider-in-thailand", "วิธีเลือกผู้ให้บริการ", "Choosing a provider"],
+        ["guides/rooftop-solar-cost-per-kw-factory", "ราคาโซลาร์ต่อ kW", "Solar cost per kW"],
+        ["faq", "คำถามที่พบบ่อย", "FAQ"],
+        ["guides", "คู่มือทั้งหมด", "All guides"]
+      ]
+    },
+    {
+      "th": "บริษัท", "en": "Company",
+      "links": [
+        ["about", "เกี่ยวกับเรา", "About us"],
+        ["project", "ผลงานทั้งหมด", "All projects"],
+        ["impact", "ผลงานและผลกระทบ", "Track record and impact"],
+        ["activity", "ข่าวสารและกิจกรรม", "News"],
+        ["press", "สำหรับสื่อมวลชน", "For the media"],
+        ["privacy", "นโยบายความเป็นส่วนตัว", "Privacy policy"]
+      ]
+    }
+  ],
+  "homeIndustries": [
+    { "path": "industries/cold-storage-food", "th": "ห้องเย็นและโรงงานอาหาร", "en": "Cold storage and food", "project": 19 },
+    { "path": "industries/plastics-packaging", "th": "พลาสติกและบรรจุภัณฑ์", "en": "Plastics and packaging", "project": 5 },
+    { "path": "industries/agro-food-processing", "th": "อาหารสัตว์และแปรรูปเกษตร", "en": "Feed mills and agro-processing", "project": 23 },
+    { "path": "industries/metal-machinery", "th": "โลหะและเครื่องจักร", "en": "Metal and machinery", "project": 2 },
+    { "path": "industries/automotive", "th": "ยานยนต์และชิ้นส่วน", "en": "Automotive", "project": 21 },
+    { "path": "industries/textiles-garments", "th": "สิ่งทอและเครื่องนุ่งห่ม", "en": "Textiles and garments", "project": 4 }
+  ]
+}

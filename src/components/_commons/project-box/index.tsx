@@ -1,115 +1,60 @@
-import { PropsWithChildren, useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 import { Locale } from '../../../models/_commons/localized';
 import { Project } from '../../../models/project';
 import { useVmScreen } from '../../../stores/vm-screen';
-import ProjectDetailRow from '../project-detail-row';
 import { l } from '../../../utils/localization-utils';
 import { codLabel, installedEntries, isOperating } from '../../../utils/portfolio';
 import { pickImage } from '../../../utils/image-utils';
+import { provinceOf } from '../../../utils/seo-utils';
 
 export interface ProjectBoxProps {
   locale?: Locale;
   project: Project;
 }
 
-const ProjectBox = (props: PropsWithChildren<ProjectBoxProps>) => {
-  const { localizations = [], windowWidth } = useVmScreen();
-
+/** Project card: photo beside the text on a phone, above it on larger screens. */
+const ProjectBox = (props: ProjectBoxProps) => {
+  const { localizations = [] } = useVmScreen();
   const { locale = 'th', project } = props;
-  const {
-    id,
-    thumbnail,
-    title,
-    excerpt,
-    client,
-    location,
-    capacity,
-    completion,
-  } = project;
+  const { id, thumbnail, title, location, capacity, completion } = project;
 
-  const [isLongText, setLongText] = useState<boolean>(false);
-
-  const localizedTitle = useMemo(
-    () => title[locale ?? 'th'] ?? '',
-    [title, locale]
-  );
-
-  const localizedExcerpt = useMemo(
-    () => excerpt[locale ?? 'th'] ?? '',
-    [excerpt, locale]
-  );
-
-  const localizedClient = useMemo(
-    () => client[locale ?? 'th'] ?? '',
-    [client, locale]
-  );
-
-  const localizedLocation = useMemo(
-    () => location[locale ?? 'th'] ?? '',
-    [location, locale]
-  );
-
-  useEffect(() => {
-    if (!windowWidth || windowWidth <= 1024) {
-      return setLongText(false);
-    }
-    setLongText(true);
-  }, [localizedClient, windowWidth]);
+  const name = (title[locale] ?? '').trim();
+  const place = provinceOf(location, locale).name || location[locale];
+  const kw = Number(capacity) || 0;
+  const status = isOperating(id)
+    ? `${l(locale, localizations, 'project-box.completion')} ${completion}`
+    : codLabel(installedEntries.find((e) => e.id === id)?.cod ?? '', locale);
 
   return (
-    <Link to={`/${locale}/project/${id ?? 'test'}`}>
-      <div className="h-full flex flex-col justify-start items-stretch">
-        <div
-          className="flex-shrink-0 aspect-[0.8291] bg-gray-300"
-          style={{ background: `url(${pickImage(thumbnail, 480)}) no-repeat center/cover` }}
+    <Link
+      to={`/${locale}/project/${id ?? 'test'}`}
+      className="group h-full flex lg:flex-col gap-x-4 gap-y-4"
+    >
+      <div className="w-32 lg:w-full shrink-0 aspect-square lg:aspect-[4/3] rounded-xl overflow-hidden bg-gray-light">
+        <img
+          src={pickImage(thumbnail, 480)}
+          alt={
+            locale === 'th'
+              ? `โซลาร์รูฟท็อป ${kw} kW ${name} ${place}`
+              : `${kw} kW rooftop solar, ${name}, ${place}`
+          }
+          loading="lazy"
+          decoding="async"
+          className="w-full h-full object-cover"
         />
-        <h2 className="flex-shrink-0 block mt-6 text-3hxl font-medium leading-[1.2]">
-          {localizedTitle}
-        </h2>
-        <div className="flex-1" />
-        <span className="mt-3 text-base text-gray-excerpt line-clamp-3">
-          {localizedExcerpt}
-        </span>
-        <div className="flex-shrink-0 my-4 h-px bg-sep-pale" />
-        <ul className="flex-shrink-0 gap-4 grid grid-cols-2">
-          <li>
-            <ProjectDetailRow
-              title={l(locale, localizations, 'project-box.client')}
-              isLongText={isLongText}
-              text={localizedClient}
-            />
-          </li>
-          <li>
-            <ProjectDetailRow
-              title={l(locale, localizations, 'project-box.location')}
-              isLongText={isLongText}
-              text={localizedLocation}
-            />
-          </li>
-          <li>
-            <ProjectDetailRow
-              isCta
-              title={l(locale, localizations, 'project-box.capacity')}
-              text={`${capacity} kW`}
-            />
-          </li>
-          <li>
-            <ProjectDetailRow
-              title={l(locale, localizations, 'project-box.completion')}
-              text={
-                isOperating(id)
-                  ? `${completion}`
-                  : codLabel(
-                      installedEntries.find((e) => e.id === id)?.cod ?? '',
-                      locale
-                    )
-              }
-            />
-          </li>
-        </ul>
-        <div className="mt-5 h-px bg-sep-pale" />
+      </div>
+      <div className="min-w-0 flex flex-col justify-center lg:justify-start gap-y-1">
+        <h3 className="text-lg lg:text-xl font-semibold leading-snug text-title-dark group-hover:text-green-tag">
+          {name}
+        </h3>
+        <p className="text-base font-medium text-cta-primary">
+          {kw.toLocaleString('en-US')} kW
+        </p>
+        <p className="text-sm lg:text-base text-gray-content">
+          {place}
+          <span className="block">{status}</span>
+        </p>
       </div>
     </Link>
   );

@@ -21,12 +21,12 @@
   },
   "projects": {
     "th": {
-      "title": "ผลงานและโครงการโซลาร์รูฟท็อป",
-      "description": "ตัวอย่างโครงการโซลาร์รูฟท็อปของ พาวเวอร์ เอ็กซ์เพรส กำลังผลิต ลูกค้า และสถานที่ติดตั้งจริง"
+      "title": "ผลงานโซลาร์รูฟท็อปโรงงานและธุรกิจ",
+      "description": "ตัวอย่างโครงการโซลาร์รูฟท็อปของ Power Express สำหรับโรงงานและธุรกิจ พร้อมกำลังผลิต จังหวัด ลูกค้า และปีที่แล้วเสร็จ"
     },
     "en": {
-      "title": "Rooftop Solar Projects",
-      "description": "Operating rooftop solar projects by Power Express: capacity, clients and locations."
+      "title": "Rooftop Solar Projects for Factories in Thailand",
+      "description": "Rooftop solar projects by Power Express for factories and businesses in Thailand: capacity, province, client and completion year."
     }
   },
   "activities": {

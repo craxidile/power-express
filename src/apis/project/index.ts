@@ -27,16 +27,19 @@ export const listLatestProjects = async (): Promise<Project[]> => {
   return data;
 };
 
+// One request per visit: several sections of a page need the same list.
+let allProjects: Promise<Project[]> | null = null;
+
 export const listProjects = async (): Promise<Project[]> => {
-  // return Promise.resolve(mockProjects);
-  const response = await axios.get<Project[]>(
-    `${apiPrefix}/list-all-projects`,
-    {
-      headers: { apiKey },
-    }
-  );
-  const { data } = response;
-  return data;
+  if (!allProjects) {
+    allProjects = axios
+      .get<Project[]>(`${apiPrefix}/list-all-projects`, { headers: { apiKey } })
+      .then(({ data }) => data);
+    allProjects.catch(() => {
+      allProjects = null; // try again next time
+    });
+  }
+  return [...(await allProjects)];
 };
 
 export const listProjectsByCompletion = async (

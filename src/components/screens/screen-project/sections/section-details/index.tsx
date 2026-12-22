@@ -1,4 +1,4 @@
-import { useMemo } from 'react';
+import { useEffect, useMemo, useState } from 'react';
 import { Link } from 'react-router-dom';
 
 import { leadText } from '../../../../../config/lead-text';
@@ -7,6 +7,7 @@ import { p } from '../../../../../utils/path-utils';
 import { l } from '../../../../../utils/localization-utils';
 import { useVmScreen } from '../../../../../stores/vm-screen';
 import { useVmScreenProject } from '../../../../../stores/vm-screen-project';
+import SafeArea from '../../../../_commons/safe-area';
 import SectionTwoCols from '../../../../sections/section-two-cols';
 import ContentTitle from '../../../../_commons/content-title';
 import ContentItem from '../../../../_commons/content-item';
@@ -15,6 +16,10 @@ import TextLines from '../../../../_commons/text-lines';
 import ExtraList from '../../../../_commons/extra-list';
 import pageExtra from '../../../../../config/page-extra.json';
 import impact from '../../../../../config/impact.json';
+import homeExtra from '../../../../../config/home-extra.json';
+import { listProjects } from '../../../../../apis/project';
+import { Project } from '../../../../../models/project';
+import ProjectGrid from '../../../../_commons/project-grid';
 import { provinceOf } from '../../../../../utils/seo-utils';
 import {
   codLabel,
@@ -29,6 +34,27 @@ const SectionDetails = () => {
 
   const vmScreenProject = useVmScreenProject();
   const { project } = vmScreenProject;
+
+  const [all, setAll] = useState<Project[]>([]);
+  useEffect(() => {
+    listProjects()
+      .then(setAll)
+      .catch(() => setAll([]));
+  }, []);
+
+  // Three others: same province first, then the closest in size.
+  const others = useMemo(() => {
+    if (!project) return [];
+    const area = provinceOf(project.location, 'en').area;
+    const kw = Number(project.capacity) || 0;
+    const rank = (p: Project) =>
+      (area && provinceOf(p.location, 'en').area === area ? 0 : 1e6) +
+      Math.abs((Number(p.capacity) || 0) - kw);
+    return all
+      .filter((p) => String(p.id) !== String(project.id))
+      .sort((a, b) => rank(a) - rank(b))
+      .slice(0, 3);
+  }, [all, project]);
 
   const {
     title,
@@ -223,6 +249,16 @@ const SectionDetails = () => {
           </div>
         </div>
       </SectionTwoCols>
+      {others.length > 0 && (
+        <SafeArea>
+          <section className="mt-16 lg:mt-24">
+            <h2 className="mb-6 lg:mb-8 text-2xl lg:text-3hxl font-semibold text-title-dark">
+              {homeExtra[locale].relatedProjects}
+            </h2>
+            <ProjectGrid locale={locale} projects={others} />
+          </section>
+        </SafeArea>
+      )}
     </div>
   );
 };

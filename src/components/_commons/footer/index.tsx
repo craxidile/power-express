@@ -1,120 +1,107 @@
+import { useMemo } from 'react';
 import { Link } from 'react-router-dom';
 
 import { l } from '../../../utils/localization-utils';
 import { m } from '../../../utils/media-utils';
-import { fixContactUrl, menuHref, scrollIfSamePage } from '../../../utils/menu-utils';
-import { useLocation } from 'react-router-dom';
-import { MenuItem } from '../../../models/menu';
+import { fixContactUrl } from '../../../utils/menu-utils';
+import { track } from '../../../utils/analytics';
 import { useVmScreen } from '../../../stores/vm-screen';
-import { useMemo } from 'react';
+import facts from '../../../config/company-facts.json';
+import siteLinks from '../../../config/site-links.json';
+import homeExtra from '../../../config/home-extra.json';
 import SafeArea from '../safe-area';
 
+// Same links and company details as the footer in the prerendered HTML
+// (config/site-links.json, config/company-facts.json).
 const Footer = () => {
-  const {
-    locale = 'th',
-    localizations = [],
-    footerMenu,
-    contacts,
-    media,
-  } = useVmScreen();
-
-  const { pathname } = useLocation();
-
-  const footerMenuItems = useMemo((): MenuItem[] => {
-    if (!footerMenu) return [];
-    const { items } = footerMenu;
-    return items ?? [];
-  }, [footerMenu]);
+  const { locale = 'th', localizations = [], contacts, media } = useVmScreen();
+  const x = homeExtra[locale];
 
   const socialContacts = useMemo(() => {
-    if (!contacts) return [];
     const otherTypes = ['address', 'tel', 'email', 'maps'];
-    return contacts.filter((c) => !otherTypes.includes(c.type));
+    return (contacts ?? []).filter((c) => !otherTypes.includes(c.type));
   }, [contacts]);
 
   return (
-    <footer className="bg-gray-footer pt-16 lg:pb-0 flex flex-col justify-start items-stretch">
+    <footer className="bg-gray-footer text-white pt-14 pb-24 lg:pb-6">
       <SafeArea>
-        <div className="gap-y-6 flex flex-col justify-start items-stretch">
-          <div className="pb-10 lg:pb-0 gap-y-6 lg:gap-y-0 lg:gap-x-10 flex flex-col lg:flex-row justify-start items-stretch">
+        <div className="flex flex-col lg:flex-row gap-10 lg:gap-14">
+          <div className="lg:w-[300px] lg:shrink-0 flex flex-col items-start gap-y-4">
             <Link to={`/${locale}`}>
-              <img loading="lazy" decoding="async"
-                className="block mx-auto lg:mx-0 w-full max-w-80 lg:w-auto lg:max-w-none lg:h-[106px]"
-                alt="Logo"
+              <img
+                loading="lazy"
+                decoding="async"
+                className="block h-14 w-auto"
+                alt="Power Express"
                 src={m(media, 'general.logo-footer')}
               />
             </Link>
-            <div className="relative flex-1 flex flex-col justify-center items-center">
-              <div className="gap-y-3 w-full lg:max-w-[800px] lg:pt-4 lg:pb-9 flex flex-col justify-start items-center lg:items-stretch">
-                {/*<span className="block text-lime text-base font-medium">*/}
-                {/*  {l(locale, localizations, 'footer.title-menu')}*/}
-                {/*</span>*/}
-                <ul className="gap-y-4 lg:gap-3 flex flex-col lg:flex-row justify-start items-center lg:items-start flex-wrap">
-                  {footerMenuItems.map((menuItem) => {
-                    const { id, title, url } = menuItem;
-                    // A CMS row can hold a full address (e.g. LinkedIn). It must not get the
-                    // /th/ prefix, which produced a 404 URL like /th/https://...
-                    const external = /^https?:\/\//i.test(url);
-                    const label = (
-                      <span className="text-sm text-white whitespace-nowrap">
-                        {l(locale, localizations, title)}
-                      </span>
-                    );
-                    return (
-                      <li key={id} className="flex-1 flex-shrink-0">
-                        {external ? (
-                          <a href={url} target="_blank" rel="noreferrer noopener">
-                            {label}
-                          </a>
-                        ) : (
-                          <Link
-                            to={menuHref(locale, url)}
-                            onClick={(e) => scrollIfSamePage(e, locale, url, pathname)}
-                          >
-                            {label}
-                          </Link>
-                        )}
-                      </li>
-                    );
-                  })}
+            <address className="not-italic text-sm leading-6 text-white-a70 flex flex-col gap-y-1">
+              <span className="font-medium text-white">
+                {facts.legalName[locale]}
+              </span>
+              <span>{facts.address[locale]}</span>
+              <span>
+                {x.footerReg} {facts.registrationNo}
+              </span>
+              <a
+                href={`tel:+66${facts.phone.replace(/\D/g, '').replace(/^0/, '')}`}
+                onClick={() => track('click_phone', { place: 'footer' })}
+                className="py-1 text-lg font-medium text-white"
+              >
+                {facts.phone}
+              </a>
+              <a href={`mailto:${facts.email}`} className="underline">
+                {facts.email}
+              </a>
+              <span>{x.footerHours}</span>
+            </address>
+            <div className="flex gap-x-3">
+              {socialContacts.map((contact) => (
+                <a
+                  key={contact.id}
+                  target="_blank"
+                  href={fixContactUrl(contact.type, contact.url)}
+                  rel="noreferrer"
+                  className="rounded-full bg-white-a10 w-11 h-11 flex justify-center items-center"
+                >
+                  <img
+                    loading="lazy"
+                    decoding="async"
+                    className="h-5 w-auto"
+                    alt={contact.text[locale]}
+                    src={contact.icon}
+                  />
+                </a>
+              ))}
+            </div>
+          </div>
+          <nav
+            aria-label={locale === 'th' ? 'ลิงก์ท้ายหน้า' : 'Footer'}
+            className="flex-1 grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-x-6 gap-y-10"
+          >
+            {siteLinks.columns.map((col) => (
+              <div key={col.en} className="flex flex-col gap-y-3">
+                <p className="text-sm font-semibold">{col[locale]}</p>
+                <ul className="flex flex-col text-sm text-white-a70">
+                  {(col.links as string[][]).map(([path, th, en]) => (
+                    <li key={path}>
+                      <Link
+                        to={`/${locale}/${path}`}
+                        className="block py-1.5 hover:text-white hover:underline"
+                      >
+                        {locale === 'th' ? th : en}
+                      </Link>
+                    </li>
+                  ))}
                 </ul>
               </div>
-            </div>
-            <div className="h-px bg-white-a10 lg:hidden" />
-            <div className="gap-y-4 lg:w-[164px] lg:pt-4 lg:pb-9 flex flex-col justify-start items-center lg:items-stretch">
-              {/*<span className="text-lime text-base font-medium">*/}
-              {/*  {l(locale, localizations, 'footer.title-follow-us')}*/}
-              {/*</span>*/}
-              <div className="gap-x-4 flex flex-row justify-start items-stretch">
-                {socialContacts.map((contact) => {
-                  const { id, icon, text, type } = contact;
-                  const url = fixContactUrl(type, contact.url);
-                  return (
-                    <a
-                      key={id}
-                      target="_blank"
-                      href={url}
-                      rel="noreferrer"
-                    >
-                      <div className="rounded-full bg-white-a10 w-10 h-10 flex flex-col justify-center items-center">
-                        <img loading="lazy" decoding="async"
-                          className="h-5 w-auto"
-                          alt={text[locale]}
-                          src={icon}
-                        />
-                      </div>
-                    </a>
-                  );
-                })}
-              </div>
-            </div>
-          </div>
-          <div className="p-4 flex flex-col justify-start items-stretch border-t border-t-white-a20">
-            <span className="block text-white text-2xs lg:text-sm text-center">
-              {l(locale, localizations, 'general.copyrights')}
-            </span>
-          </div>
+            ))}
+          </nav>
         </div>
+        <p className="mt-12 pt-5 border-t border-t-white-a20 text-xs lg:text-sm text-white-a70 text-center">
+          {l(locale, localizations, 'general.copyrights')}
+        </p>
       </SafeArea>
     </footer>
   );

@@ -13,6 +13,14 @@ import { Project } from '../../../models/project';
 import { track } from '../../../utils/analytics';
 import LayoutStandard from '../../layouts/layout-standard';
 import impact from '../../../config/impact.json';
+import homeExtra from '../../../config/home-extra.json';
+import { bannerWidth, pickImage } from '../../../utils/image-utils';
+import { portfolioFromImpact } from '../../../utils/portfolio';
+import {
+  industryProjects,
+  relatedGuides,
+  topics,
+} from '../../../utils/related-guides';
 import SafeArea from '../../_commons/safe-area';
 import Seo from '../../_commons/seo';
 
@@ -81,6 +89,21 @@ const renderInline = (text: string, locale: string): ReactNode => {
   let m: RegExpExecArray | null;
   while ((m = re.exec(text)) !== null) {
     if (m.index > last) parts.push(text.slice(last, m.index));
+    if (/^https?:/.test(m[2])) {
+      parts.push(
+        <a
+          key={m.index}
+          href={m[2]}
+          target="_blank"
+          rel="noopener noreferrer"
+          className="text-green-bullet underline underline-offset-2"
+        >
+          {m[1]}
+        </a>
+      );
+      last = m.index + m[0].length;
+      continue;
+    }
     parts.push(
       <Link
         key={m.index}
@@ -99,11 +122,15 @@ const renderInline = (text: string, locale: string): ReactNode => {
 const LINKEDIN = 'https://www.linkedin.com/in/panuwat-thongrompo-18760b15/';
 
 const impactFacts = (projects: Project[], locale: 'th' | 'en') => {
-  const kw = projects.reduce((n, p) => n + Number(p.capacity || 0), 0);
+  // Same source as the prerendered page and the home page: installed vs in operation.
+  const pf = portfolioFromImpact(impact.sites, impact.kWp);
+  const kw = pf.installedKWp;
   const years = projects.map((p) => Number(p.completion)).filter(Boolean);
   const th = locale === 'th';
   const facts = [
-    th ? `จำนวนโครงการที่ติดตั้งแล้ว: ${projects.length} โครงการ` : `Projects installed: ${projects.length}`,
+    th
+      ? `จำนวนโครงการที่ติดตั้งแล้ว: ${pf.installedSites} โครงการ (เดินระบบแล้ว ${pf.operatingSites} โครงการ)`
+      : `Projects installed: ${pf.installedSites} (${pf.operatingSites} in operation)`,
     `${th ? 'กำลังติดตั้งรวม' : 'Total installed capacity'}: ${(kw / 1000).toFixed(2)} MW (${Math.round(kw).toLocaleString('en-US')} kW)`,
   ];
   if (years.length)
@@ -162,9 +189,13 @@ const ScreenGuide = () => {
       ? pr.banner || pr.thumbnail
       : pr.photos?.[ph.index];
   };
-  const photoFor = (g: Guide, offset = 0) =>
-    photoUrl(g.hero) ??
-    (photos.length ? photos[(hash(g.slug) + offset) % photos.length] : undefined);
+  // Resized copy (utils/image-utils), not the multi-megabyte original.
+  const photoFor = (g: Guide, offset = 0, width = 480) => {
+    const src =
+      photoUrl(g.hero) ??
+      (photos.length ? photos[(hash(g.slug) + offset) % photos.length] : undefined);
+    return src ? pickImage(src, width) : undefined;
+  };
   const figureFor = (ph: GuidePhoto) => {
     const src = photoUrl(ph);
     const pr = projects.find((x) => Number(x.id) === ph.project);
@@ -172,7 +203,7 @@ const ScreenGuide = () => {
     return (
       <figure className="flex flex-col gap-y-2">
         <img
-          src={src}
+          src={pickImage(src, 960)}
           alt={ph.alt[locale]}
           loading="lazy"
           className="w-full aspect-[16/9] object-cover rounded-xl"
@@ -189,6 +220,12 @@ const ScreenGuide = () => {
   };
 
   const related = useMemo(() => {
+    const ids = guide && industryProjects[guide.slug];
+    if (ids) {
+      return ids
+        .map((id) => projects.find((p) => Number(p.id) === id))
+        .filter((p): p is Project => !!p);
+    }
     if (!guide?.match) return [];
     const keywords = guide.match;
     return projects.filter((p) => {
@@ -227,9 +264,23 @@ const ScreenGuide = () => {
   const isDisclaimer = (h: string) => h === 'ข้อสงวน' || h === 'Disclaimer';
   const bodySections = t.sections.filter((s) => !isDisclaimer(s.heading));
   const disclaimer = t.sections.filter((s) => isDisclaimer(s.heading));
-  const moreCards = guides
-    .filter((g) => g.kind === 'guide' && g.published && g.slug !== guide.slug)
-    .slice(0, 3);
+  const moreCards = isHub ? [] : relatedGuides(guide.slug, guides);
+  const published = guides.filter((g) => g.kind === 'guide' && g.published);
+  const known = new Set(topics.flatMap((tp) => tp.slugs));
+  const hubTopics = !isHub
+    ? []
+    : topics.map((tp, i) => ({
+        ...tp,
+        items: [
+          ...tp.slugs
+            .map((x) => published.find((g) => g.slug === x))
+            .filter((g): g is Guide => !!g),
+          // a guide nobody has filed under a topic yet still shows up, in the last group
+          ...(i === topics.length - 1
+            ? published.filter((g) => !known.has(g.slug))
+            : []),
+        ],
+      }));
   // Area and industry pages link to each other (and to the press page), so none of them
   // is reachable from a single hub only.
   const siblings =
@@ -240,8 +291,8 @@ const ScreenGuide = () => {
             (g.kind === 'area' || g.kind === 'industry' || g.slug === 'press')
         )
       : [];
-  const heroImage = photoFor(guide);
-  const ctaImage = photoFor(guide, 3);
+  const heroImage = photoFor(guide, 0, bannerWidth());
+  const ctaImage = photoFor(guide, 3, 960);
 
   return (
     <LayoutStandard>
@@ -285,7 +336,7 @@ const ScreenGuide = () => {
                   ? CASE_LABEL
                   : KIND_LABEL[guide.kind])[locale]}
             </span>
-            <h1 className="text-3xl lg:text-5xl font-medium leading-tight">
+            <h1 className="text-3xl lg:text-5xl font-semibold leading-tight">
               {t.title}
             </h1>
             {isArticle && (
@@ -355,39 +406,62 @@ const ScreenGuide = () => {
                 )}
 
               {isHub && (
-                <ul className="grid grid-cols-1 md:grid-cols-2 gap-5">
-                  {guides
-                    .filter((g) => g.kind === 'guide' && g.published)
-                    .map((g) => {
-                      const img = photoFor(g);
-                      return (
-                        <li
-                          key={g.slug}
-                          className="rounded-2xl overflow-hidden border border-sep-smoke bg-white flex flex-col"
+                <>
+                  <ul className="flex flex-wrap gap-2">
+                    {hubTopics.map((tp) => (
+                      <li key={tp.id}>
+                        <a
+                          href={`#${tp.id}`}
+                          className="block px-4 py-2.5 rounded-full border border-sep-gray text-sm text-gray-content hover:border-green-tag hover:text-green-tag"
                         >
-                          {img && (
-                            <img
-                              src={img}
-                              alt=""
-                              loading="lazy"
-                              className="w-full h-40 object-cover"
-                            />
-                          )}
-                          <div className="p-5 flex flex-col gap-y-2">
-                            <Link
-                              to={`/${locale}/${g.path}`}
-                              className="text-lg font-medium text-title-dark hover:text-green-bullet"
-                            >
-                              {g.text[locale].title}
-                            </Link>
-                            <p className="text-sm text-gray-content">
-                              {g.text[locale].description}
-                            </p>
-                          </div>
-                        </li>
-                      );
-                    })}
-                </ul>
+                          {tp[locale]} ({tp.items.length})
+                        </a>
+                      </li>
+                    ))}
+                  </ul>
+                  {hubTopics.map((tp) => (
+                    <section
+                      key={tp.id}
+                      id={tp.id}
+                      className="scroll-mt-6 flex flex-col gap-y-3"
+                    >
+                      <h2 className="text-2xl lg:text-3hxl font-semibold text-title-dark">
+                        {tp[locale]}
+                      </h2>
+                      <ul className="border-t border-sep-gray">
+                        {tp.items.map((g) => {
+                          const img = photoFor(g, 0, 200);
+                          return (
+                            <li key={g.slug} className="border-b border-sep-smoke">
+                              <Link
+                                to={`/${locale}/${g.path}`}
+                                className="group py-5 flex gap-x-5"
+                              >
+                                <div className="flex-1 flex flex-col gap-y-1.5">
+                                  <h3 className="text-lg font-semibold leading-snug text-title-dark group-hover:text-green-tag">
+                                    {g.text[locale].title}
+                                  </h3>
+                                  <p className="text-base text-gray-content line-clamp-2">
+                                    {g.text[locale].description}
+                                  </p>
+                                </div>
+                                {img && (
+                                  <img
+                                    src={img}
+                                    alt=""
+                                    loading="lazy"
+                                    decoding="async"
+                                    className="hidden md:block w-40 h-24 shrink-0 rounded-lg object-cover"
+                                  />
+                                )}
+                              </Link>
+                            </li>
+                          );
+                        })}
+                      </ul>
+                    </section>
+                  ))}
+                </>
               )}
 
               {bodySections.map((s, i) => (
@@ -426,7 +500,9 @@ const ScreenGuide = () => {
               {related.length > 0 && (
                 <section className="flex flex-col gap-y-4">
                   <h2 className="text-2xl font-medium text-title-dark">
-                    {l.projects}
+                    {guide.kind === 'industry'
+                      ? homeExtra[locale].industryProjects
+                      : l.projects}
                   </h2>
                   <ul className="grid grid-cols-1 md:grid-cols-2 gap-5">
                     {related.map((p) => (
@@ -435,7 +511,7 @@ const ScreenGuide = () => {
                         className="rounded-2xl overflow-hidden border border-sep-smoke bg-white"
                       >
                         <img
-                          src={p.thumbnail || p.banner}
+                          src={pickImage(p.thumbnail || p.banner, 480)}
                           alt={p.title[locale]}
                           loading="lazy"
                           className="w-full h-40 object-cover"
@@ -526,10 +602,8 @@ const ScreenGuide = () => {
                   </a>
                   <p className="text-base text-gray-content">
                     {l.authorBio(
-                      projects.length,
-                      Math.round(
-                        projects.reduce((n, p) => n + Number(p.capacity || 0), 0)
-                      ).toLocaleString('en-US')
+                      portfolioFromImpact(impact.sites, impact.kWp).installedSites,
+                      Math.round(impact.kWp).toLocaleString('en-US')
                     )}
                   </p>
                   <Link

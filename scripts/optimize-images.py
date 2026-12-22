@@ -6,11 +6,11 @@ Run this after adding or replacing images in the CMS, then commit public/img/cms
 
 The site looks each image URL up in the manifest (src/utils/image-utils.ts). A URL that is not in
 the manifest is served from Supabase unchanged, so a new upload still works before this is re-run.
-Needs Python 3 with Pillow (pip install pillow). Photos inside project galleries are left alone:
-they only load on a project page and below the fold.
+Needs Python 3 with Pillow (pip install pillow). Gallery photos get one 960 px copy; the
+full-size original still opens in the photo viewer.
 """
 import hashlib, io, json, os, re, sys, urllib.request
-from PIL import Image
+from PIL import Image, ImageOps
 
 KEY = "sb_publishable_zBpJVvLrBXI_-CoV28r75w_hSubLVMx"  # public read-only key, as in the site
 API = "https://yttnuerixoafmhpdghdm.supabase.co/functions/v1/"
@@ -19,6 +19,7 @@ OUT = os.path.join(ROOT, "public", "img", "cms")
 MANIFEST = os.path.join(ROOT, "src", "config", "image-manifest.json")
 IMG = re.compile(r"^https://[a-z0-9]+\.supabase\.co/storage/v1/object/public/.*\.(jpe?g|png|webp)$", re.I)
 THUMB_WIDTHS = [480, 960]   # cards
+GALLERY_WIDTHS = [960]        # project gallery photos, also used inside guides
 BANNER_WIDTHS = [960, 1600]  # banners, hero images, section backgrounds
 
 
@@ -42,6 +43,8 @@ def collect():
     for row in api("list-all-projects") + api("list-all-activities"):
         add(row.get("thumbnail"), THUMB_WIDTHS)
         add(row.get("banner"), BANNER_WIDTHS)
+        for photo in row.get("photos") or []:
+            add(photo, GALLERY_WIDTHS)
     for row in api("list-all-hero-banners") + api("list-all-media"):
         for v in row.values():
             add(v, BANNER_WIDTHS)
@@ -54,7 +57,7 @@ def main():
     for url, wanted in sorted(collect().items()):
         h = hashlib.sha1(url.encode()).hexdigest()[:12]
         try:
-            im = Image.open(io.BytesIO(get(url)))
+            im = ImageOps.exif_transpose(Image.open(io.BytesIO(get(url))))
         except Exception as e:  # keep going; the original URL still works
             print("skip", url, e)
             continue
