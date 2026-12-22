@@ -16,6 +16,7 @@ module.exports = [
   ...require('./articles8'),
   ...require('./articles9'),
   ...require('./articles10'),
+  ...require('./articles11'),
   {
     slug: 'guide-private-ppa',
     path: 'guides/private-ppa-complete-guide',

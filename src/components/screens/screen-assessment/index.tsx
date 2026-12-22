@@ -1,5 +1,5 @@
 import { FormEvent, ReactNode, useState } from 'react';
-import { Link } from 'react-router-dom';
+import { Link, useSearchParams } from 'react-router-dom';
 
 import { useVmScreen } from '../../../stores/vm-screen';
 import { leadText } from '../../../config/lead-text';
@@ -35,6 +35,11 @@ const ScreenAssessment = () => {
   const { locale = 'th' } = useVmScreen();
   const t = leadText[locale];
   const rate = rateBox[locale];
+
+  // The savings calculator links here with ?bill=<band>.
+  const [query] = useSearchParams();
+  const asked = query.get('bill') ?? '';
+  const billFromUrl = t.billOptions.some((o) => o.value === asked) ? asked : '';
 
   const [sending, setSending] = useState(false);
   const [done, setDone] = useState(false);
@@ -215,7 +220,7 @@ const ScreenAssessment = () => {
                 </div>
                 <p className="-mt-3 text-xs text-secondary">{t.contactHint}</p>
                 <Field label={t.bill}>
-                  <select className={inputClass} name="monthly_bill_band" defaultValue="">
+                  <select className={inputClass} name="monthly_bill_band" defaultValue={billFromUrl}>
                     <option value="">{t.choose}</option>
                     {t.billOptions.map((o) => (
                       <option key={o.value} value={o.value}>

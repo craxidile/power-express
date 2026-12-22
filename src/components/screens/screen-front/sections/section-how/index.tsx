@@ -67,12 +67,20 @@ const SectionHow = () => {
             ))}
           </tbody>
         </table>
-        <Link
-          to={`/${locale}/${x.compareLink[0]}`}
-          className="mt-5 self-start text-base font-medium underline underline-offset-4 text-green-tag"
-        >
-          {x.compareLink[1]}
-        </Link>
+        <div className="mt-6 flex flex-col sm:flex-row sm:items-center gap-x-6 gap-y-4">
+          <Link
+            to={`/${locale}/${x.calcLink[0]}`}
+            className="self-start px-6 py-3.5 rounded-lg border-2 border-green-tag text-base font-medium text-green-tag bg-white"
+          >
+            {x.calcLink[1]}
+          </Link>
+          <Link
+            to={`/${locale}/${x.compareLink[0]}`}
+            className="text-base font-medium underline underline-offset-4 text-green-tag"
+          >
+            {x.compareLink[1]}
+          </Link>
+        </div>
       </SafeArea>
     </section>
   );

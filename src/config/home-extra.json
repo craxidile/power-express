@@ -19,6 +19,7 @@
       ["ความเสี่ยงด้านผลผลิต", "ผู้ให้บริการรับภาระ", "คุณรับความเสี่ยงเอง"],
       ["เจ้าของระบบ", "โอนให้คุณเมื่อครบสัญญา", "คุณเป็นเจ้าของตั้งแต่วันแรก"]
     ],
+    "calcLink": ["solar-savings-calculator", "คำนวณค่าไฟที่ประหยัดได้"],
     "compareLink": ["guides/ppa-vs-buy-vs-lease", "อ่านการเปรียบเทียบ PPA ซื้อ และเช่า แบบละเอียด"],
     "servicesTitle": "บริการของเรา",
     "learnMore": "ดูรายละเอียด",
@@ -65,6 +66,7 @@
       ["Output risk", "Carried by the provider", "Carried by you"],
       ["Ownership", "Transfers to you at the end of the term", "Yours from day one"]
     ],
+    "calcLink": ["solar-savings-calculator", "Estimate your savings"],
     "compareLink": ["guides/ppa-vs-buy-vs-lease", "Read the full comparison: PPA, buying and leasing"],
     "servicesTitle": "What we do",
     "learnMore": "Learn more",
