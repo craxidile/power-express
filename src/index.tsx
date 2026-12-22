@@ -25,11 +25,32 @@ window.__PE_PRE_PATH__ = window.location.pathname;
 const root = ReactDOM.createRoot(
   document.getElementById('root') as HTMLElement
 );
-root.render(
-  <React.StrictMode>
-    <App />
-  </React.StrictMode>
-);
+let started = false;
+const start = () => {
+  if (started) return;
+  started = true;
+  root.render(
+    <React.StrictMode>
+      <App />
+    </React.StrictMode>
+  );
+};
+
+// The HTML already shows this page. Let the browser put it on screen before React replaces it:
+// swapping it out in the same frame delays the first view (and the measured LCP) for nothing.
+if (window.__PE_PRE__ && document.visibilityState === 'visible') {
+  window.setTimeout(start, 300);
+  try {
+    new PerformanceObserver((_, observer) => {
+      observer.disconnect();
+      start();
+    }).observe({ type: 'largest-contentful-paint', buffered: true });
+  } catch {
+    start();
+  }
+} else {
+  start();
+}
 
 // If you want to start measuring performance in your app, pass a function
 // to log results (for example: reportWebVitals(console.log))

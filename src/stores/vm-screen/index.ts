@@ -12,7 +12,10 @@ import { listContacts } from '../../apis/contact';
 import { Media } from '../../models/media';
 import { listMedia } from '../../apis/media';
 
-const localeState = atom<'th' | 'en'>('th');
+// Start in the language of the address, so an English page never renders in Thai first.
+const localeState = atom<'th' | 'en'>(
+  /^\/en(\/|$)/.test(window.location.pathname) ? 'en' : 'th'
+);
 const navMenuState = atom<Menu | null>(null);
 const footerMenuState = atom<Menu | null>(null);
 const contactsState = atom<Contact[]>([]);
