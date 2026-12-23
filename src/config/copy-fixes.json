@@ -1,29 +1,85 @@
 {
   "_note": "Wording fixes applied to CMS text (localizations, projects, activities, benefits) when it is loaded, in the app and in scripts/prerender.js. Fix the source in the CMS when convenient; these keep the site correct until then. 'replace' rules are [regex, replacement] applied to every string. 'localizations' replace a localization row's text by key. 'projects' replace fields of a project row by id.",
   "replace": [
-    ["โซล่าเอจ", "SolarEdge"],
-    ["โซล่า", "โซลา"],
-    ["Our experience team", "Our experienced team"],
-    ["All right reserved", "All rights reserved"],
-    ["Headquarter(?!s)", "Headquarters"],
-    ["admin@powerexpress1980\\.com", "am@powerexpress1980.com"],
-    ["designed for large-scale commercial and industrial facilities,$", "designed for commercial and industrial facilities, funded, installed and maintained for you."],
-    ["Solaredge", "SolarEdge"],
-    ["We now operate 23 rooftop solar projects totalling about 8\\.8 MW", "We have now installed 23 solar projects totalling about 8.8 MW, 22 of them in commercial operation"],
-    ["ปัจจุบันเราดำเนินโครงการโซลาร์รูฟท็อป 23 โครงการ รวมประมาณ 8\\.8 เมกะวัตต์", "ปัจจุบันเราติดตั้งโซลาร์แล้ว 23 โครงการ รวมประมาณ 8.8 เมกะวัตต์ โดยเดินระบบเชิงพาณิชย์แล้ว 22 โครงการ"]
+    [
+      "โซล่าเอจ",
+      "SolarEdge"
+    ],
+    [
+      "โซล่า",
+      "โซลา"
+    ],
+    [
+      "Our experience team",
+      "Our experienced team"
+    ],
+    [
+      "All right reserved",
+      "All rights reserved"
+    ],
+    [
+      "Headquarter(?!s)",
+      "Headquarters"
+    ],
+    [
+      "admin@powerexpress1980\\.com",
+      "am@powerexpress1980.com"
+    ],
+    [
+      "designed for large-scale commercial and industrial facilities,$",
+      "designed for commercial and industrial facilities, funded, installed and maintained for you."
+    ],
+    [
+      "Solaredge",
+      "SolarEdge"
+    ],
+    [
+      "We now operate 23 rooftop solar projects totalling about 8\\.8 MW",
+      "We have now installed 23 solar projects totalling about 8.8 MW, 22 of them in commercial operation"
+    ],
+    [
+      "ปัจจุบันเราดำเนินโครงการโซลาร์รูฟท็อป 23 โครงการ รวมประมาณ 8\\.8 เมกะวัตต์",
+      "ปัจจุบันเราติดตั้งโซลาร์แล้ว 23 โครงการ รวมประมาณ 8.8 เมกะวัตต์ โดยเดินระบบเชิงพาณิชย์แล้ว 22 โครงการ"
+    ]
   ],
   "projects": {
+    "10": {
+      "excerpt": {
+        "th": "การติดตั้งโซลาร์รูฟท็อปขนาดเล็กบนสาขาที่จัดจำหน่ายที่นอน, เครื่องนอน เพื่อตอบโจทย์การใช้พลังงานสะอาด เพื่อลดค่าใช้จ่ายในส่วนของค่าไฟฟ้าและลดผลกระทบโลกร้อน โดยใช้แผ่นโซลาร์ที่มีประสิทธิภาพสูงสุด (Tier 1) และใช้อินเวอร์เตอร์ยี่ห้อหัวเว่ย",
+        "en": "Installation of a small-sized solar rooftop on a branch distributing mattresses and bedding, to meet the demand for clean energy to reduce electricity costs and mitigate global warming impact, using high-efficiency (Tier 1) solar panels and Huawei inverters."
+      },
+      "details": {
+        "th": "การติดตั้งโซลาร์รูฟท็อปขนาดเล็กบนสาขาที่จัดจำหน่ายที่นอน, เครื่องนอน เพื่อตอบโจทย์การใช้พลังงานสะอาด เพื่อลดค่าใช้จ่ายในส่วนของค่าไฟฟ้าและลดผลกระทบโลกร้อน โดยใช้แผ่นโซลาร์ที่มีประสิทธิภาพสูงสุด (Tier 1) และใช้อินเวอร์เตอร์ยี่ห้อหัวเว่ย",
+        "en": "Installation of a small-sized solar rooftop on a branch distributing mattresses and bedding, to meet the demand for clean energy to reduce electricity costs and mitigate global warming impact, using high-efficiency (Tier 1) solar panels and Huawei inverters."
+      }
+    },
     "16": {
-      "excerpt": { "th": "การติดตั้งโซลาร์รูฟท็อปขนาดใหญ่บนโรงงานผลิตผลิตภัณฑ์กระดาษแปรรูปสำหรับใช้ในครัวเรือนและงานสุขอนามัย เพื่อตอบโจทย์การใช้พลังงานสะอาด ลดค่าใช้จ่ายด้านไฟฟ้า และลดผลกระทบจากภาวะโลกร้อน โดยใช้แผงโซลาร์ประสิทธิภาพสูง (Tier 1) และอินเวอร์เตอร์ SolarEdge" },
-      "details": { "th": "การติดตั้งโซลาร์รูฟท็อปขนาดใหญ่บนโรงงานผลิตผลิตภัณฑ์กระดาษแปรรูปสำหรับใช้ในครัวเรือนและงานสุขอนามัย เพื่อตอบโจทย์การใช้พลังงานสะอาด ลดค่าใช้จ่ายด้านไฟฟ้า และลดผลกระทบจากภาวะโลกร้อน โดยใช้แผงโซลาร์ประสิทธิภาพสูง (Tier 1) และอินเวอร์เตอร์ SolarEdge" }
+      "excerpt": {
+        "th": "การติดตั้งโซลาร์รูฟท็อปขนาดใหญ่บนโรงงานผลิตผลิตภัณฑ์กระดาษแปรรูปสำหรับใช้ในครัวเรือนและงานสุขอนามัย เพื่อตอบโจทย์การใช้พลังงานสะอาด ลดค่าใช้จ่ายด้านไฟฟ้า และลดผลกระทบจากภาวะโลกร้อน โดยใช้แผงโซลาร์ประสิทธิภาพสูง (Tier 1) และอินเวอร์เตอร์ SolarEdge"
+      },
+      "details": {
+        "th": "การติดตั้งโซลาร์รูฟท็อปขนาดใหญ่บนโรงงานผลิตผลิตภัณฑ์กระดาษแปรรูปสำหรับใช้ในครัวเรือนและงานสุขอนามัย เพื่อตอบโจทย์การใช้พลังงานสะอาด ลดค่าใช้จ่ายด้านไฟฟ้า และลดผลกระทบจากภาวะโลกร้อน โดยใช้แผงโซลาร์ประสิทธิภาพสูง (Tier 1) และอินเวอร์เตอร์ SolarEdge"
+      }
     }
   },
   "localizations": {
-    "about.caption-established": { "th": "ก่อตั้ง" },
-    "about.text-established": { "th": "12 พ.ค. 2551" },
-    "about.caption-capital": { "th": "ทุนจดทะเบียน" },
-    "about.text-capital": { "th": "40 ล้านบาท" },
-    "about.caption-headquarter": { "th": "สำนักงานใหญ่" },
-    "about.text-headquarter": { "th": "กรุงเทพฯ" }
+    "about.caption-established": {
+      "th": "ก่อตั้ง"
+    },
+    "about.text-established": {
+      "th": "12 พ.ค. 2551"
+    },
+    "about.caption-capital": {
+      "th": "ทุนจดทะเบียน"
+    },
+    "about.text-capital": {
+      "th": "40 ล้านบาท"
+    },
+    "about.caption-headquarter": {
+      "th": "สำนักงานใหญ่"
+    },
+    "about.text-headquarter": {
+      "th": "กรุงเทพฯ"
+    }
   }
 }
