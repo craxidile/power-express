@@ -1032,15 +1032,19 @@ const writePage = (rel, html) => {
       const kw = Number(pr.capacity || 0);
       const kwText = kw ? String(Math.round(kw * 100) / 100) : '';
       // Descriptive title and description built from the project's own facts.
+      // A carport project is not a rooftop one, so name it correctly.
+      const carport = /carport|คาร์พอร์ต/i.test(name);
+      const kindTh = carport ? 'โซลาร์คาร์พอร์ต' : 'โซลาร์รูฟท็อป';
+      const kindEn = carport ? 'Solar Carport' : 'Rooftop Solar';
       const title = kwText
         ? l === 'th'
-          ? `${name}: โซลาร์รูฟท็อป ${kwText} kW${prov ? ` ${prov}` : ''}`
-          : `${name}: ${kwText} kW Rooftop Solar${prov ? ` in ${prov}` : ''}`
+          ? `${name}: ${kindTh} ${kwText} kW${prov ? ` ${prov}` : ''}`
+          : `${name}: ${kwText} kW ${kindEn}${prov ? ` in ${prov}` : ''}`
         : name;
       const lead = kwText
         ? l === 'th'
           ? `โครงการโซลาร์ ${kwText} kW ของ ${name}${prov ? ` ที่${prov}` : ''} แล้วเสร็จปี ${pr.completion}. `
-          : `${kwText} kW rooftop solar for ${name}${prov ? ` in ${prov}` : ''}, completed ${pr.completion}. `
+          : `${kwText} kW ${kindEn.toLowerCase()} for ${name}${prov ? ` in ${prov}` : ''}, completed ${pr.completion}. `
         : '';
       const desc = clip(lead + (loc(pr.excerpt, l) || loc(pr.details, l)));
       const photos = (pr.photos || []).slice(0, 6);

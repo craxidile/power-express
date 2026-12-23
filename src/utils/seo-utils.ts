@@ -70,15 +70,19 @@ export const projectSeo = (
   const { name: prov } = provinceOf(project.location, locale);
   const kw = Number(project.capacity || 0);
   const kwText = kw ? String(Math.round(kw * 100) / 100) : '';
+  // A carport project is not a rooftop one, so name it correctly.
+  const carport = /carport|คาร์พอร์ต/i.test(name);
+  const kindTh = carport ? 'โซลาร์คาร์พอร์ต' : 'โซลาร์รูฟท็อป';
+  const kindEn = carport ? 'Solar Carport' : 'Rooftop Solar';
   const title = kwText
     ? locale === 'th'
-      ? `${name}: โซลาร์รูฟท็อป ${kwText} kW${prov ? ` ${prov}` : ''}`
-      : `${name}: ${kwText} kW Rooftop Solar${prov ? ` in ${prov}` : ''}`
+      ? `${name}: ${kindTh} ${kwText} kW${prov ? ` ${prov}` : ''}`
+      : `${name}: ${kwText} kW ${kindEn}${prov ? ` in ${prov}` : ''}`
     : name;
   const lead = kwText
     ? locale === 'th'
       ? `โครงการโซลาร์ ${kwText} kW ของ ${name}${prov ? ` ที่${prov}` : ''} แล้วเสร็จปี ${project.completion}. `
-      : `${kwText} kW rooftop solar for ${name}${prov ? ` in ${prov}` : ''}, completed ${project.completion}. `
+      : `${kwText} kW ${kindEn.toLowerCase()} for ${name}${prov ? ` in ${prov}` : ''}, completed ${project.completion}. `
     : '';
   const body = project.excerpt?.[locale] || project.details?.[locale] || '';
   return { name, prov, kwText, title, description: clipText(lead + body) };
