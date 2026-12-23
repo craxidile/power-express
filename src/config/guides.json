@@ -1290,8 +1290,8 @@
       "project": 23,
       "index": "banner",
       "alt": {
-        "th": "โซลาร์คาร์พอร์ตและโซลาร์รูฟท็อปของโรงงานผลิตอาหารสัตว์ จังหวัดราชบุรี",
-        "en": "Solar carport and rooftop at a feed mill in Ratchaburi"
+        "th": "ระบบโซลาร์บนโครงเหล็กยกสูงของโรงงานผลิตอาหารสัตว์ จังหวัดราชบุรี",
+        "en": "Solar on raised steel structures at a feed mill in Ratchaburi"
       }
     },
     "text": {
@@ -1306,8 +1306,8 @@
               "project": 23,
               "index": 0,
               "alt": {
-                "th": "โซลาร์คาร์พอร์ตมองจากด้านบน แผงเรียงบนโครงเหล็กในพื้นที่โล่งข้างอาคารโรงงาน",
-                "en": "Aerial view of a solar carport: panels on steel structures in open ground beside factory buildings"
+                "th": "มองจากด้านบน แผงโซลาร์เรียงบนโครงเหล็กในพื้นที่โล่งข้างอาคารโรงงาน",
+                "en": "Aerial view of solar panels on raised steel structures in open ground beside factory buildings"
               }
             },
             "body": [
@@ -1346,12 +1346,12 @@
               "project": 23,
               "index": 1,
               "alt": {
-                "th": "โครงเหล็กรับแผงโซลาร์คาร์พอร์ตระหว่างการก่อสร้าง ฐานรากและเสาตั้งบนพื้นที่โล่ง",
-                "en": "Steel structure of the solar carport under construction, footings and columns on open ground"
+                "th": "โครงเหล็กรับแผงโซลาร์ระหว่างการก่อสร้าง ฐานรากและเสาตั้งบนพื้นที่โล่ง",
+                "en": "Steel structure for the solar panels under construction, footings and columns on open ground"
               }
             },
             "body": [
-              "ที่ [ท็อป ฟีด มิลล์](project/23) ซึ่งเป็นโรงผลิตอาหารสัตว์ในจังหวัดราชบุรี เรามีทั้งระบบโซลาร์รูฟท็อป 151.575 kW บนหลังคาโรงงาน ([ดูโครงการ](project/22)) และระบบแบบคาร์พอร์ต 402.48 kW บนโครงเหล็กในพื้นที่โล่งข้างอาคาร",
+              "ที่ [ท็อป ฟีด มิลล์](project/23) ซึ่งเป็นโรงผลิตอาหารสัตว์ในจังหวัดราชบุรี เรามีทั้งระบบโซลาร์รูฟท็อป 151.575 kW บนหลังคาโรงงาน ([ดูโครงการ](project/22)) และโซลาร์รูฟท็อปอีก 402.48 kW บนโครงหลังคาเหล็กยกสูงในพื้นที่โล่งข้างอาคาร ซึ่งใช้โครงสร้างลักษณะเดียวกับคาร์พอร์ต",
               "การใช้ทั้งสองแบบร่วมกันทำให้โรงงานผลิตไฟได้มากกว่าที่หลังคาอย่างเดียวจะรองรับ ภาพด้านบนแสดงโครงสร้างระหว่างก่อสร้างและหลังติดแผงของโครงการจริง"
             ]
           },
@@ -1407,8 +1407,8 @@
               "project": 23,
               "index": 0,
               "alt": {
-                "th": "Aerial view of a solar carport: panels on steel structures in open ground beside factory buildings",
-                "en": "Aerial view of a solar carport: panels on steel structures in open ground beside factory buildings"
+                "th": "Aerial view of solar panels on raised steel structures in open ground beside factory buildings",
+                "en": "Aerial view of solar panels on raised steel structures in open ground beside factory buildings"
               }
             },
             "body": [
@@ -1447,12 +1447,12 @@
               "project": 23,
               "index": 1,
               "alt": {
-                "th": "Steel structure of the solar carport under construction, footings and columns on open ground",
-                "en": "Steel structure of the solar carport under construction, footings and columns on open ground"
+                "th": "Steel structure for the solar panels under construction, footings and columns on open ground",
+                "en": "Steel structure for the solar panels under construction, footings and columns on open ground"
               }
             },
             "body": [
-              "At [TOP FEED MILLS](project/23), an animal-feed plant in Ratchaburi province, we built a 151.575 kW rooftop system on the factory roof ([see the project](project/22)) and a 402.48 kW carport-style system on a steel structure in the open area beside the buildings.",
+              "At [TOP FEED MILLS](project/23), an animal-feed plant in Ratchaburi province, we built a 151.575 kW rooftop system on the factory roof ([see the project](project/22)) and a second 402.48 kW solar roof on a raised steel structure in the open area beside the buildings. The structure is similar to the one a carport needs.",
               "Using both lets the plant generate more than the roof alone could carry. The photos above show the structure during construction and the finished installation at the real site."
             ]
           },
@@ -4752,8 +4752,8 @@
               "project": 17,
               "index": 0,
               "alt": {
-                "th": "หลังคาโรงงานเคมีภัณฑ์ที่ติดโซลาร์ ซึ่งลดการปล่อยก๊าซเรือนกระจกจากไฟฟ้าที่ซื้อ",
-                "en": "A chemicals plant roof with solar, cutting emissions from purchased electricity"
+                "th": "ระบบโซลาร์รูฟท็อปของ พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร",
+                "en": "A chemicals plant with rooftop solar, cutting emissions from purchased electricity"
               }
             },
             "body": [],
@@ -4845,8 +4845,8 @@
               "project": 17,
               "index": 0,
               "alt": {
-                "th": "A chemicals plant roof with solar, cutting emissions from purchased electricity",
-                "en": "A chemicals plant roof with solar, cutting emissions from purchased electricity"
+                "th": "A chemicals plant with rooftop solar, cutting emissions from purchased electricity",
+                "en": "A chemicals plant with rooftop solar, cutting emissions from purchased electricity"
               }
             },
             "body": [],
@@ -6050,8 +6050,8 @@
               "project": 17,
               "index": 0,
               "alt": {
-                "th": "แผงโซลาร์บนหลังคาโรงงาน พี.เอส.พี.สเปเชียลตี้ส์ สมุทรสาคร",
-                "en": "Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon"
+                "th": "ระบบโซลาร์รูฟท็อปของ พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร",
+                "en": "Rooftop solar system at P.S.P. Specialties in Samut Sakhon"
               }
             },
             "body": [],
@@ -6113,8 +6113,8 @@
               "project": 17,
               "index": 0,
               "alt": {
-                "th": "Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon",
-                "en": "Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon"
+                "th": "Rooftop solar system at P.S.P. Specialties in Samut Sakhon",
+                "en": "Rooftop solar system at P.S.P. Specialties in Samut Sakhon"
               }
             },
             "body": [],
@@ -6654,7 +6654,7 @@
     "text": {
       "th": {
         "title": "ผลงานและผลกระทบของ Power Express: โซลาร์รูฟท็อปที่ติดตั้งและเดินเครื่องแล้ว",
-        "description": "ตัวเลขรวมของโครงการโซลาร์รูฟท็อปและคาร์พอร์ตที่ Power Express ติดตั้งสำหรับโรงงานและธุรกิจในประเทศไทย: จำนวนโครงการ กำลังติดตั้งรวม และผลกระทบด้านพลังงานสะอาด",
+        "description": "ตัวเลขรวมของโครงการโซลาร์รูฟท็อปที่ Power Express ติดตั้งสำหรับโรงงานและธุรกิจในประเทศไทย: จำนวนโครงการ กำลังติดตั้งรวม และผลกระทบด้านพลังงานสะอาด",
         "intro": "หน้านี้รวมตัวเลขภาพรวมของโครงการที่เราติดตั้งและดูแล โดยตัวเลขจำนวนโครงการและกำลังติดตั้งคำนวณสดจากรายการโครงการบนเว็บไซต์ ไม่ระบุชื่อลูกค้าเกินกว่าที่ลูกค้าอนุญาตให้เผยแพร่",
         "sections": [
           {
@@ -6686,7 +6686,7 @@
       },
       "en": {
         "title": "Power Express Track Record and Impact: Rooftop Solar Installed and Operating",
-        "description": "Overall figures for the rooftop and carport solar projects Power Express has installed for factories and businesses in Thailand: number of projects, total installed capacity and clean-energy impact.",
+        "description": "Overall figures for the rooftop solar projects Power Express has installed for factories and businesses in Thailand: number of projects, total installed capacity and clean-energy impact.",
         "intro": "This page gives overall figures for the projects we have installed and look after. The project count and installed capacity are calculated live from the project list on this website. Client names are not shown beyond what each client has allowed us to publish.",
         "sections": [
           {

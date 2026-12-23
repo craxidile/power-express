@@ -21,6 +21,7 @@ import { listProjects } from '../../../../../apis/project';
 import { Project } from '../../../../../models/project';
 import ProjectGrid from '../../../../_commons/project-grid';
 import { provinceOf } from '../../../../../utils/seo-utils';
+import { projectNotes } from '../../../../../utils/project-notes';
 import {
   codLabel,
   installedEntries,
@@ -207,6 +208,8 @@ const SectionDetails = () => {
       : '';
     const links: [string, string][] = [];
     if (caseStudy) links.push([x.caseStudy, caseStudy]);
+    const notes = projectNotes(project.id, capacity, locale);
+    if (notes) links.push([notes.link, notes.path]);
     if (area) links.push([`${x.areaPrefix}${prov}`, `areas/${area}`]);
     links.push(x.guide as [string, string], x.faq as [string, string]);
     return (
@@ -216,6 +219,38 @@ const SectionDetails = () => {
             <h2 className="text-2xl font-medium text-title-dark">{x.glanceTitle}</h2>
             <p className="text-base text-gray-content">{glance}</p>
           </section>
+        )}
+        {notes && (
+          <>
+            <section className="p-6 lg:p-8 rounded-2xl bg-pale flex flex-col gap-y-3">
+              <h2 className="text-2xl font-medium text-title-dark">
+                {notes.numbersTitle}
+              </h2>
+              <ul className="list-disc pl-6 flex flex-col gap-y-2 text-lg text-title-dark">
+                <li>{notes.output}</li>
+                <li>{notes.co2}</li>
+              </ul>
+              <p className="text-sm text-gray-content">{notes.basis}</p>
+            </section>
+            <section className="flex flex-col gap-y-3">
+              <h2 className="text-2xl font-medium text-title-dark">
+                {notes.whyTitle}
+              </h2>
+              <p className="text-base text-gray-content">{notes.why}</p>
+            </section>
+            <ExtraList
+              locale={locale}
+              title={notes.checkTitle}
+              items={notes.checks}
+            />
+            <section className="flex flex-col gap-y-3">
+              <h2 className="text-2xl font-medium text-title-dark">
+                {notes.faqTitle}
+              </h2>
+              <h3 className="text-lg font-medium text-title-dark">{notes.q}</h3>
+              <p className="text-base text-gray-content">{notes.a}</p>
+            </section>
+          </>
         )}
         <ExtraList locale={locale} title={x.relatedTitle} items={links} />
       </div>

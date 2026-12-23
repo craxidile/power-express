@@ -516,6 +516,36 @@ const extraList = (items, l, ordered = false) => {
     .map((it) => (Array.isArray(it) ? (it[1] ? `<li><a href="${url(l, it[1])}">${esc(it[0])}</a></li>` : `<li>${esc(it[0])}</li>`) : `<li>${esc(it)}</li>`))
     .join('')}</${tag}>`;
 };
+// Project page text (src/config/project-notes.json); mirrors src/utils/project-notes.ts.
+const noteData = require('../src/config/project-notes.json');
+const calcConfig = require('../src/config/calculator.json');
+const impactConfig = require('../src/config/impact.json');
+const projectNotes = (pr, l) => {
+  const hit = noteData.projects[String(pr.id)];
+  const kw = Number(pr.capacity) || 0;
+  if (!hit || !kw) return null;
+  const kwh = kw * calcConfig.yieldKwhPerKwp;
+  const factor = impactConfig.factors.co2KgPerKwh;
+  const round = (v, step) => (Math.round(v / step) * step).toLocaleString('en-US');
+  const values = {
+    kw: String(Math.round(kw * 100) / 100),
+    kwh: round(kwh, 1000),
+    co2: round((kwh * factor) / 1000, 1),
+    yield: calcConfig.yieldKwhPerKwp.toLocaleString('en-US'),
+    factor: String(factor),
+  };
+  const fill = (s) => s.replace(/\{(\w+)\}/g, (m, key) => values[key] ?? m);
+  const t = noteData.text[l];
+  const n = hit[l];
+  return { ...t, ...n, path: hit.path, output: fill(t.output), co2: fill(t.co2), basis: fill(t.basis), why: fill(n.why), a: fill(n.a) };
+};
+const projectNotesHtml = (n, l) =>
+  n
+    ? `<section><h2>${esc(n.numbersTitle)}</h2><ul><li>${esc(n.output)}</li><li>${esc(n.co2)}</li></ul><p>${esc(n.basis)}</p></section>` +
+      `<section><h2>${esc(n.whyTitle)}</h2><p>${esc(n.why)}</p></section>` +
+      `<section><h2>${esc(n.checkTitle)}</h2>${extraList(n.checks, l)}</section>` +
+      `<section><h2>${esc(n.faqTitle)}</h2><h3>${esc(n.q)}</h3><p>${esc(n.a)}</p></section>`
+    : '';
 const aboutExtra = (l) => {
   const x = pageExtra.about[l];
   const g = pageExtra.glance[l];
@@ -1023,9 +1053,11 @@ const writePage = (rel, html) => {
                 : `This ${kwText} kW system for ${name}${prov ? ` in ${prov}` : ''} was completed in ${pr.completion}. It is one of ${portfolio.installedSites} projects that Power Express designed, installed and maintains, about ${Math.round(portfolio.installedKWp).toLocaleString('en-US')} kW in total.`
             )}</p>`
           : '';
+      const notes = projectNotes(pr, l);
       const more =
         `<h2>${l === 'th' ? 'อ่านเพิ่มเติม' : 'Related reading'}</h2><ul>` +
         (pageExtra.project.caseStudies[pr.id] ? `<li><a href="${url(l, pageExtra.project.caseStudies[pr.id])}">${esc(pageExtra.project[l].caseStudy)}</a></li>` : '') +
+        (notes ? `<li><a href="${url(l, notes.path)}">${esc(notes.link)}</a></li>` : '') +
         (areaOf(pr) && guidePathSet.has(`areas/${areaOf(pr)}`) ? `<li><a href="${url(l, `areas/${areaOf(pr)}`)}">${esc(pageExtra.project[l].areaPrefix + prov)}</a></li>` : '') +
         `<li><a href="${url(l, pageExtra.project[l].guide[1])}">${esc(pageExtra.project[l].guide[0])}</a></li>` +
         `<li><a href="${url(l, pageExtra.project[l].faq[1])}">${esc(pageExtra.project[l].faq[0])}</a></li>` +
@@ -1055,10 +1087,23 @@ const writePage = (rel, html) => {
             author: { '@id': `${siteUrl}/#organization` },
             publisher: { '@id': `${siteUrl}/#organization` },
           },
+          ...(notes
+            ? [
+                {
+                  '@context': 'https://schema.org',
+                  '@type': 'FAQPage',
+                  inLanguage: l,
+                  mainEntity: [
+                    { '@type': 'Question', name: notes.q, acceptedAnswer: { '@type': 'Answer', text: notes.a } },
+                  ],
+                },
+              ]
+            : []),
         ],
         bodyHtml:
           `<h1>${esc(title)}</h1>${projectFacts(pr, l)}${glance}<p>${esc(plain(loc(pr.details, l) || loc(pr.excerpt, l)))}</p>` +
           photos.map((src) => `<img src="${esc(webImage(src))}" alt="${esc(title)}" width="520" loading="lazy"/>`).join('') +
+          projectNotesHtml(notes, l) +
           more +
           `<p><a href="${url(l, 'free-assessment')}">${esc(t.assessment)}</a></p>`,
       });
@@ -1125,7 +1170,7 @@ const writePage = (rel, html) => {
     `- [Home](${url('en', '')}): overview of services`,
     `- [Free rooftop solar assessment](${url('en', 'free-assessment')}): submit a bill for a free assessment`,
     ...guides.map((g) => `- [${g.text.en.title}](${url('en', g.path)}): ${g.text.en.description}`),
-    `- [Projects](${url('en', 'project')}): ${portfolio.operatingSites} operating and ${portfolio.installedSites - portfolio.operatingSites} installed rooftop and carport solar projects`,
+    `- [Projects](${url('en', 'project')}): ${portfolio.operatingSites} operating and ${portfolio.installedSites - portfolio.operatingSites} installed rooftop solar projects`,
     `- [About](${url('en', 'about')})`,
     `- [Thai version](${url('th', '')})`,
     '',

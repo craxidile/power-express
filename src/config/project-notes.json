@@ -1,0 +1,531 @@
+{
+  "_note": "Extra text for project pages, shared by the React screen and scripts/prerender.js. Written about this TYPE of site in general; never state a client's load, tariff, savings or contract terms. `projects.<id>.path` is the matching industry or service page. {name} {kw} {kwh} {co2} {year} are filled from the project table, the average yield in calculator.json and the CO2 factor in impact.json. Output is always labelled an estimate, not a meter reading.",
+  "text": {
+    "th": {
+      "numbersTitle": "ตัวเลขโดยประมาณของระบบขนาดนี้",
+      "output": "ผลิตไฟฟ้าได้ประมาณ {kwh} หน่วย (kWh) ต่อปี",
+      "co2": "เทียบเท่าลดการปล่อย CO₂ ประมาณ {co2} ตันต่อปี",
+      "basis": "เป็นค่าประมาณจากผลผลิตเฉลี่ยของระบบที่ Power Express เดินเครื่องอยู่ {yield} หน่วยต่อ kWp ต่อปี และค่าการปล่อย {factor} กก. CO₂ ต่อหน่วย ไม่ใช่ค่าที่อ่านจากมิเตอร์ของโครงการนี้ ผลผลิตจริงขึ้นกับพื้นที่ เงา และฤดูกาล",
+      "whyTitle": "ทำไมโซลาร์จึงเหมาะกับสถานประกอบการแบบนี้",
+      "checkTitle": "ธุรกิจคล้ายกันควรเช็กอะไรก่อน",
+      "faqTitle": "คำถามที่พบบ่อย"
+    },
+    "en": {
+      "numbersTitle": "What a system this size produces",
+      "output": "About {kwh} kWh of electricity a year",
+      "co2": "About {co2} tonnes of CO₂ avoided a year",
+      "basis": "These are estimates, not meter readings from this site. They use the average output of the systems Power Express operates, {yield} kWh per kWp a year, and {factor} kg of CO₂ per kWh. Actual output depends on location, shading and season.",
+      "whyTitle": "Why solar suits this kind of site",
+      "checkTitle": "What similar businesses should check first",
+      "faqTitle": "Common questions"
+    }
+  },
+  "projects": {
+    "1": {
+      "path": "solar-rooftop-factory",
+      "th": {
+        "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
+        "why": "โรงงานของเล่นมักใช้ไฟกับเครื่องขึ้นรูป สายประกอบ ระบบอากาศอัด และแสงสว่าง ซึ่งเดินในเวลาทำงานกลางวันเป็นหลัก จึงตรงกับช่วงที่แผงผลิตไฟได้ ผู้ผลิตเพื่อส่งออกยังได้ข้อมูลไฟฟ้าสะอาดไว้ตอบคำถามด้านสิ่งแวดล้อมของคู่ค้าต่างประเทศ",
+        "checks": [
+          "คู่ค้าต่างประเทศขอข้อมูลคาร์บอนแบบใด และต้องใช้ข้อมูลการผลิตไฟรายเดือนหรือไม่",
+          "การใช้ไฟในช่วงนอกฤดูการผลิตลดลงมากแค่ไหน เพราะมีผลต่อขนาดระบบที่เหมาะ"
+        ],
+        "q": "โรงงานส่งออกใช้ไฟโซลาร์ช่วยเรื่องคาร์บอนได้อย่างไร",
+        "a": "ไฟที่ผลิตและใช้ในโรงงานช่วยลดไฟที่ซื้อจากการไฟฟ้า จึงลดการปล่อยก๊าซเรือนกระจกจากการใช้ไฟฟ้า (Scope 2) ข้อมูลจากมิเตอร์โซลาร์ใช้ประกอบรายงานคาร์บอนได้"
+      },
+      "en": {
+        "link": "Factory rooftop solar: what to check",
+        "why": "Toy factories typically use power for moulding machines, assembly lines, compressed air and lighting, mostly during the working day. That matches the hours when panels produce. For an exporter, solar also gives clean-energy data to share with overseas buyers who ask about emissions.",
+        "checks": [
+          "What carbon data overseas buyers ask for, and whether they need monthly solar generation records",
+          "How far power use drops outside the busy season, because that affects the right system size"
+        ],
+        "q": "How does solar help an exporting factory with carbon reporting?",
+        "a": "Solar power used on site replaces grid electricity, so it lowers the emissions a factory reports from purchased electricity (Scope 2). Readings from the solar meter can support the carbon report."
+      }
+    },
+    "2": {
+      "path": "industries/metal-machinery",
+      "th": {
+        "link": "โซลาร์สำหรับโรงงานโลหะและเครื่องจักร",
+        "why": "งานผลิตประตู หน้าต่าง และวงกบ มักมีเครื่องตัด เครื่องเจาะ เครื่องเชื่อม และปั๊มลมที่ทำงานในกะกลางวัน อาคารประเภทนี้มักเป็นหลังคากว้างช่วงยาว ซึ่งวางแผงได้ต่อเนื่องและเดินสายได้เป็นระเบียบ",
+        "checks": [
+          "เครื่องจักรที่กินไฟเป็นช่วงสั้นทำให้โหลดขึ้นลงเร็ว ควรดูข้อมูลการใช้ไฟราย 15 นาที ไม่ใช่ดูแค่ยอดบิล",
+          "ฝุ่นโลหะหรือไอสีจากกระบวนการผลิตอาจเกาะแผง ควรวางแผนรอบทำความสะอาดไว้ตั้งแต่แรก"
+        ],
+        "q": "โหลดของเครื่องเชื่อมและเครื่องตัดที่ขึ้นลงเร็วเป็นปัญหากับโซลาร์ไหม",
+        "a": "โดยทั่วไปไม่เป็นปัญหา ระบบโซลาร์ทำงานขนานกับไฟจากการไฟฟ้า เมื่อเครื่องจักรต้องการไฟมากกว่าที่แผงผลิตได้ ไฟจากการไฟฟ้าจะเข้ามาเสริมทันที"
+      },
+      "en": {
+        "link": "Solar for metal and machinery factories",
+        "why": "Making doors, windows and frames usually means cutting, drilling, welding and compressed air on a day shift. Buildings for this work tend to have wide, long-span roofs, which allow continuous rows of panels and tidy cable runs.",
+        "checks": [
+          "Machines that draw power in short bursts make the load jump, so look at 15-minute load data and not only the monthly bill",
+          "Metal dust or paint fumes can settle on panels, so plan the cleaning schedule from the start"
+        ],
+        "q": "Is the changing load of welding and cutting machines a problem for solar?",
+        "a": "Normally not. The solar system runs in parallel with the grid. When machines need more power than the panels are producing, the grid supplies the difference immediately."
+      }
+    },
+    "3": {
+      "path": "solar-rooftop-factory",
+      "th": {
+        "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
+        "why": "โรงงานเครื่องสำอาง ยา และอาหารเสริม มักต้องคุมอุณหภูมิ ความชื้น และความสะอาดของอากาศในพื้นที่ผลิต ระบบปรับอากาศจึงใช้ไฟมากในช่วงที่แดดแรง ซึ่งเป็นช่วงเดียวกับที่แผงผลิตไฟได้มากที่สุด",
+        "checks": [
+          "งานติดตั้งต้องไม่กระทบพื้นที่ผลิตที่ควบคุมความสะอาด ควรตกลงเส้นทางเดินสายและเวลาทำงานล่วงหน้า",
+          "จุดยึดแผงต้องไม่ทำให้หลังคารั่ว เพราะน้ำรั่วในห้องผลิตเสียหายมากกว่าโรงงานทั่วไป"
+        ],
+        "q": "ติดตั้งโซลาร์โดยไม่รบกวนห้องผลิตที่ควบคุมความสะอาดได้ไหม",
+        "a": "ได้ งานส่วนใหญ่ทำบนหลังคาและในห้องไฟฟ้า ส่วนการดับไฟเพื่อเชื่อมต่อระบบควรนัดในวันหยุดหรือช่วงหยุดการผลิต"
+      },
+      "en": {
+        "link": "Factory rooftop solar: what to check",
+        "why": "Factories making cosmetics, medicines and supplements often need to control temperature, humidity and air cleanliness in production areas. Air conditioning therefore works hardest when the sun is strongest, which is also when panels produce the most.",
+        "checks": [
+          "Installation must not affect clean production areas, so agree cable routes and working hours in advance",
+          "Panel fixings must keep the roof watertight, because a leak above a production room costs more than in an ordinary factory"
+        ],
+        "q": "Can solar be installed without disturbing clean production rooms?",
+        "a": "Yes. Most of the work is on the roof and in the electrical room. The power shutdown needed to connect the system should be booked for a holiday or a planned production stop."
+      }
+    },
+    "4": {
+      "path": "industries/textiles-garments",
+      "th": {
+        "link": "โซลาร์สำหรับโรงงานสิ่งทอและเครื่องนุ่งห่ม",
+        "why": "งานเย็บและประกอบเสื้อผ้ากีฬาใช้คนมากและมักทำในกะกลางวัน ไฟส่วนใหญ่จึงไปกับจักรเย็บ แสงสว่าง และเครื่องปรับอากาศ โหลดค่อนข้างสม่ำเสมอในเวลาทำงาน ทำให้ใช้ไฟจากแผงได้เกือบทันทีที่ผลิต",
+        "checks": [
+          "วันอาทิตย์และวันหยุดยาวโรงงานใช้ไฟน้อย ควรนำวันหยุดมาคิดในขนาดระบบด้วย",
+          "แบรนด์ผู้ซื้อมีเป้าหมายพลังงานหมุนเวียนสำหรับซัพพลายเออร์หรือไม่"
+        ],
+        "q": "โรงงานที่หยุดวันอาทิตย์ยังคุ้มไหม",
+        "a": "ยังเป็นไปได้ แต่ควรออกแบบขนาดระบบจากการใช้ไฟจริงทั้งวันทำงานและวันหยุด เพื่อไม่ให้มีไฟเหลือที่ไม่ได้ใช้มากเกินไป"
+      },
+      "en": {
+        "link": "Solar for textile and garment factories",
+        "why": "Sewing and assembling sportswear needs many people and is usually day-shift work. Most of the power goes to sewing machines, lighting and air conditioning. The load is fairly steady in working hours, so solar power can be used almost as soon as it is produced.",
+        "checks": [
+          "Factories use little power on Sundays and long holidays, so include those days when sizing the system",
+          "Whether the brands you supply set renewable energy targets for their suppliers"
+        ],
+        "q": "Is solar still worthwhile if the factory closes on Sundays?",
+        "a": "It can be. The system should be sized from real power use on both working days and days off, so that not too much solar power goes unused."
+      }
+    },
+    "5": {
+      "path": "industries/plastics-packaging",
+      "th": {
+        "link": "โซลาร์สำหรับโรงงานพลาสติกและบรรจุภัณฑ์",
+        "why": "สายผลิตกระดาษลูกฟูกใช้มอเตอร์ขนาดใหญ่ ปั๊มลม และระบบลำเลียงที่เดินต่อเนื่อง โหลดพื้นฐานช่วงกลางวันจึงสูง โรงงานที่มีโหลดแบบนี้และหลังคากว้างรองรับระบบขนาดใกล้ 1 เมกะวัตต์ได้โดยยังใช้ไฟเองเป็นส่วนใหญ่",
+        "checks": [
+          "ถ้ามีแผนเพิ่มเครื่องจักรหรือขยายอาคาร ควรเผื่อพื้นที่หลังคาและห้องไฟฟ้าสำหรับเฟสถัดไป",
+          "ฝุ่นกระดาษสะสมบนหลังคาได้ ควรตรวจและล้างแผงตามรอบ"
+        ],
+        "q": "ติดตั้งโซลาร์เป็นเฟสได้ไหม",
+        "a": "ได้ หลายโรงงานเริ่มจากขนาดที่ใช้ไฟหมดแน่นอนก่อน แล้วขยายเมื่อการใช้ไฟหรือพื้นที่หลังคาเพิ่มขึ้น หงส์ไทยบรรจุภัณฑ์เป็นตัวอย่างหนึ่งที่มีการขยายเฟส 2"
+      },
+      "en": {
+        "link": "Solar for plastics and packaging factories",
+        "why": "Corrugated board lines run large motors, compressed air and conveyors continuously, which gives a high daytime base load. A factory with that load and a wide roof can take a system close to 1 MW and still use most of the power itself.",
+        "checks": [
+          "If you plan more machines or a new building, reserve roof area and electrical room space for the next phase",
+          "Paper dust can build up on the roof, so inspect and wash the panels on a schedule"
+        ],
+        "q": "Can solar be installed in phases?",
+        "a": "Yes. Many factories start with a size they are sure to use, then expand when power use or roof area grows. Hong Thai Packaging is one example with a second phase."
+      }
+    },
+    "6": {
+      "path": "industries/agro-food-processing",
+      "th": {
+        "link": "โซลาร์สำหรับโรงสี อาหารสัตว์ และแปรรูปเกษตร",
+        "why": "ธุรกิจเกษตรที่คัดแยก แปรรูป และเก็บผลผลิตมักมีห้องเย็น ปั๊มน้ำ และเครื่องแปรรูป ระบบทำความเย็นทำงานหนักที่สุดตอนกลางวันที่อากาศร้อน ระบบขนาดเล็กจึงช่วยลดไฟที่ซื้อได้ในช่วงนั้น",
+        "checks": [
+          "ปริมาณงานเปลี่ยนตามฤดูเก็บเกี่ยว ควรดูบิลย้อนหลังให้ครบ 12 เดือน",
+          "โครงหลังคาโรงเรือนเกษตรมักเบากว่าโรงงาน ต้องให้วิศวกรตรวจการรับน้ำหนักก่อน"
+        ],
+        "q": "ฟาร์มหรือธุรกิจเกษตรขนาดเล็กติดโซลาร์ได้ไหม",
+        "a": "ได้ ถ้ามีการใช้ไฟช่วงกลางวันสม่ำเสมอและหลังคารับน้ำหนักได้ โครงการนี้มีขนาด {kw} kW ซึ่งเป็นหนึ่งในระบบขนาดเล็กของเรา"
+      },
+      "en": {
+        "link": "Solar for mills and agro-processing",
+        "why": "Farm businesses that sort, process and store produce often run cold rooms, water pumps and processing machines. Cooling works hardest in the heat of the day, so even a small system reduces the power bought during those hours.",
+        "checks": [
+          "Work changes with the harvest, so look at a full 12 months of bills",
+          "Farm building roofs are often lighter than factory roofs, so an engineer must check the load first"
+        ],
+        "q": "Can a farm or small agricultural business install solar?",
+        "a": "Yes, if it uses power steadily during the day and the roof can carry the panels. This project is {kw} kW, one of our smaller systems."
+      }
+    },
+    "7": {
+      "path": "solar-rooftop-factory",
+      "th": {
+        "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
+        "why": "ระบบนี้ติดตั้งบนอาคารสำนักงาน สำนักงานใช้ไฟกับเครื่องปรับอากาศ แสงสว่าง และคอมพิวเตอร์ในเวลาทำงาน จึงตรงกับช่วงแดดเกือบทั้งวัน บริษัทที่มีหลายอาคารจึงควรดูหลังคาสำนักงานด้วย ไม่ใช่เฉพาะโรงงาน",
+        "checks": [
+          "หลังคาสำนักงานมักมีคอมเพรสเซอร์แอร์และแท็งก์น้ำ ซึ่งกินพื้นที่และทำให้เกิดเงา",
+          "สำนักงานใช้ไฟน้อยวันเสาร์และอาทิตย์ ควรคิดขนาดระบบตามนั้น"
+        ],
+        "q": "อาคารสำนักงานเหมาะกับโซลาร์เท่าโรงงานไหม",
+        "a": "ช่วงเวลาใช้ไฟเหมาะมาก แต่พื้นที่หลังคามักเล็กกว่าและมีอุปกรณ์มากกว่า ขนาดระบบจึงมักถูกจำกัดด้วยหลังคา ไม่ใช่ด้วยปริมาณไฟที่ใช้"
+      },
+      "en": {
+        "link": "Factory rooftop solar: what to check",
+        "why": "This system serves an office building. Offices use power for air conditioning, lighting and computers in working hours, which match the sun for most of the day. A company with several buildings should therefore look at its office roof as well as the factory.",
+        "checks": [
+          "Office roofs often hold air-conditioning units and water tanks, which take up space and cast shade",
+          "Offices use little power at weekends, so size the system with that in mind"
+        ],
+        "q": "Is an office building as suitable for solar as a factory?",
+        "a": "The hours of use fit very well, but the roof is usually smaller and more crowded. System size is often limited by the roof, not by how much power the office uses."
+      }
+    },
+    "8": {
+      "path": "industries/plastics-packaging",
+      "th": {
+        "link": "โซลาร์สำหรับโรงงานพลาสติกและบรรจุภัณฑ์",
+        "why": "การพิมพ์ ตัด และพับกล่องกระดาษใช้มอเตอร์และปั๊มลมในเวลาทำงาน บรรจุภัณฑ์อาหารยังต้องเก็บในที่แห้งและสะอาด จึงมีโหลดระบายอากาศและแสงสว่างเพิ่ม โครงการนี้ใช้อินเวอร์เตอร์ SolarEdge ซึ่งทำงานร่วมกับอุปกรณ์ปรับกำลังไฟที่แผง ช่วยลดผลของเงาบางส่วน",
+        "checks": [
+          "หลังคามีปล่อง ช่องแสง หรืออาคารข้างเคียงที่ทำให้เกิดเงาบางช่วงหรือไม่",
+          "วัตถุดิบกระดาษเสียหายง่ายเมื่อโดนน้ำ ควรตรวจและซ่อมจุดรั่วก่อนติดตั้งแผง"
+        ],
+        "q": "หลังคาที่มีเงาบางส่วนติดโซลาร์ได้ไหม",
+        "a": "ได้ในหลายกรณี ทีมออกแบบจะเว้นบริเวณที่มีเงามาก และเลือกอุปกรณ์ที่ควบคุมกำลังไฟระดับแผงในจุดที่มีเงาบางเวลา"
+      },
+      "en": {
+        "link": "Solar for plastics and packaging factories",
+        "why": "Printing, cutting and folding boxes uses motors and compressed air in working hours. Food packaging must also be kept dry and clean, which adds ventilation and lighting. This project uses SolarEdge inverters, which work with power optimisers at the panels to reduce the effect of partial shade.",
+        "checks": [
+          "Whether vents, skylights or nearby buildings shade parts of the roof at certain times",
+          "Paper stock is easily damaged by water, so find and repair leaks before panels go on"
+        ],
+        "q": "Can a partly shaded roof have solar?",
+        "a": "In many cases, yes. The designer leaves out heavily shaded areas and uses panel-level equipment where shade comes and goes."
+      }
+    },
+    "9": {
+      "path": "industries/warehouses-logistics",
+      "th": {
+        "link": "โซลาร์สำหรับคลังสินค้าและโลจิสติกส์",
+        "why": "สาขาจำหน่ายที่นอนและเครื่องนอนเป็นพื้นที่แสดงสินค้าและเก็บสินค้าขนาดใหญ่ ใช้ไฟกับเครื่องปรับอากาศและแสงสว่างตลอดเวลาเปิดร้าน รวมถึงวันเสาร์อาทิตย์ จึงใช้ไฟจากแผงได้เกือบทุกวันในสัปดาห์",
+        "checks": [
+          "เวลาเปิดร้านช่วงเย็นอยู่นอกเวลาแดด ไฟส่วนนั้นยังต้องซื้อจากการไฟฟ้า",
+          "ถ้าเป็นอาคารเช่า ต้องได้รับความยินยอมจากเจ้าของอาคารตลอดอายุสัญญา"
+        ],
+        "q": "ร้านค้าปลีกหรือโชว์รูมเหมาะกับโซลาร์ไหม",
+        "a": "เหมาะถ้ามีหลังคากว้างและเปิดแอร์ช่วงกลางวัน การเปิดวันหยุดเป็นข้อดี เพราะมีไฟเหลือที่ไม่ได้ใช้น้อยกว่าธุรกิจที่ปิดเสาร์อาทิตย์"
+      },
+      "en": {
+        "link": "Solar for warehouses and logistics",
+        "why": "A mattress and bedding branch is a large space for display and storage. It uses air conditioning and lighting throughout opening hours, usually including weekends, so solar power can be used on most days of the week.",
+        "checks": [
+          "Evening opening hours fall outside solar hours, so that power still comes from the grid",
+          "If the building is leased, the owner must agree for the whole contract term"
+        ],
+        "q": "Is a shop or showroom suitable for solar?",
+        "a": "Yes, if it has a wide roof and runs air conditioning in the daytime. Weekend opening helps, because less solar power goes unused than in a business that closes on Saturday and Sunday."
+      }
+    },
+    "10": {
+      "path": "industries/warehouses-logistics",
+      "th": {
+        "link": "โซลาร์สำหรับคลังสินค้าและโลจิสติกส์",
+        "why": "โครงการนี้เป็นหนึ่งในระบบขนาดเล็กที่สุดของเรา ติดตั้งบนสาขาจำหน่ายที่นอนและเครื่องนอน อาคารขนาดนี้ใช้ไฟหลักกับแอร์และแสงสว่าง ระบบเล็กที่ออกแบบให้พอดีกับโหลดกลางวันจึงใช้ไฟได้คุ้มกว่าระบบใหญ่ที่ผลิตเกินความต้องการ",
+        "checks": [
+          "เริ่มจากโหลดต่ำสุดในช่วงกลางวัน ไม่ใช่จากพื้นที่หลังคาทั้งหมด",
+          "ธุรกิจหลายสาขาควรเทียบบิลและหลังคาทุกสาขา แล้วเริ่มจากสาขาที่เหมาะที่สุด"
+        ],
+        "q": "ธุรกิจหลายสาขาควรเริ่มติดโซลาร์จากสาขาไหน",
+        "a": "เริ่มจากสาขาที่ใช้ไฟกลางวันมาก หลังคาอยู่ในสภาพดี ไม่มีเงา และเป็นเจ้าของอาคารเองหรือมีสัญญาเช่าระยะยาว"
+      },
+      "en": {
+        "link": "Solar for warehouses and logistics",
+        "why": "This is one of our smallest systems, on a branch selling mattresses and bedding. A building like this uses most of its power for air conditioning and lighting. A small system matched to the daytime load is a better use of solar than a large one that produces more than the site needs.",
+        "checks": [
+          "Start from the lowest daytime load, not from the full roof area",
+          "A business with many branches should compare bills and roofs, then begin with the best one"
+        ],
+        "q": "Which branch should a multi-site business start with?",
+        "a": "Start with one that uses a lot of power in the daytime, has a sound and unshaded roof, and is either owned or on a long lease."
+      }
+    },
+    "11": {
+      "path": "guides/rooftop-solar-ppa-leased-factory-landlord-consent",
+      "th": {
+        "link": "โซลาร์ PPA สำหรับอาคารเช่า",
+        "why": "อาคารให้เช่าเชิงพาณิชย์มีไฟส่วนกลาง เช่น แสงสว่าง ลิฟต์ ปั๊มน้ำ และแอร์ส่วนกลาง ที่ใช้ทุกวันไม่ว่าผู้เช่าจะเป็นใคร เจ้าของอาคารที่ดูแลหลังคาเองจึงตัดสินใจเรื่องโซลาร์ได้ง่ายกว่าผู้เช่า และใช้เป็นจุดเด่นของอาคารได้",
+        "checks": [
+          "ใครเป็นผู้จ่ายค่าไฟ เจ้าของอาคารหรือผู้เช่า และมิเตอร์แยกกันอย่างไร",
+          "สัญญาเช่าให้สิทธิ์ใช้หลังคากับใคร"
+        ],
+        "q": "เจ้าของอาคารให้เช่าได้ประโยชน์จากโซลาร์อย่างไร",
+        "a": "ลดไฟที่ซื้อสำหรับพื้นที่ส่วนกลาง และมีข้อมูลพลังงานสะอาดให้ผู้เช่าที่สนใจเรื่องสิ่งแวดล้อม ส่วนการขายไฟต่อให้ผู้เช่าต้องตรวจกฎเกณฑ์และมิเตอร์เป็นรายกรณี"
+      },
+      "en": {
+        "link": "Solar PPA for leased buildings",
+        "why": "Rented commercial buildings have shared loads such as lighting, lifts, water pumps and common-area cooling, used every day whoever the tenants are. An owner who controls the roof can decide on solar more easily than a tenant, and can present it as a feature of the building.",
+        "checks": [
+          "Who pays the electricity bill, the owner or the tenants, and how the meters are split",
+          "Who has the right to use the roof under the lease"
+        ],
+        "q": "How does the owner of a rented building benefit from solar?",
+        "a": "It reduces the power bought for shared areas and gives clean-energy data to tenants who care about it. Passing solar power on to tenants is a separate matter: the rules and meters need checking case by case."
+      }
+    },
+    "12": {
+      "path": "guides/rooftop-solar-ppa-leased-factory-landlord-consent",
+      "th": {
+        "link": "โซลาร์ PPA สำหรับอาคารเช่า",
+        "why": "อสังหาริมทรัพย์ให้เช่าเปลี่ยนผู้เช่าได้ตลอดเวลา การใช้ไฟจึงเปลี่ยนตามอัตราการเช่า ระบบขนาดพอดีที่อิงกับโหลดส่วนที่มีแน่นอนทุกวันช่วยลดความเสี่ยงนี้ได้ โครงการขนาด {kw} kW นี้เป็นตัวอย่างระบบขนาดเล็กบนอาคารประเภทนี้",
+        "checks": [
+          "ประเมินการใช้ไฟในกรณีที่มีพื้นที่ว่าง ไม่ใช่เฉพาะตอนผู้เช่าเต็ม",
+          "ถ้าอาจขายอาคารในอนาคต สัญญาควรระบุการโอนสิทธิ์ให้ผู้ซื้อ"
+        ],
+        "q": "ถ้าขายอาคารระหว่างสัญญาโซลาร์จะเกิดอะไรขึ้น",
+        "a": "ขึ้นกับสัญญา โดยทั่วไปมีทางเลือก เช่น โอนสัญญาให้เจ้าของใหม่ หรือซื้อระบบตามราคาที่กำหนดในสัญญา จึงควรตกลงข้อนี้ก่อนเซ็น"
+      },
+      "en": {
+        "link": "Solar PPA for leased buildings",
+        "why": "Tenants in rented property come and go, so power use changes with occupancy. A modest system based on the load that is there every day reduces that risk. At {kw} kW, this project is an example of a small system on this type of building.",
+        "checks": [
+          "Estimate power use with some space empty, not only when fully let",
+          "If the building might be sold, the contract should cover transfer to the buyer"
+        ],
+        "q": "What happens if the building is sold during a solar contract?",
+        "a": "It depends on the contract. Common options are transferring the contract to the new owner or buying the system at a price set in the contract, so settle this point before signing."
+      }
+    },
+    "13": {
+      "path": "industries/cold-storage-food",
+      "th": {
+        "link": "โซลาร์สำหรับห้องเย็นและโรงงานอาหาร",
+        "why": "การทำน้ำแข็งใช้คอมเพรสเซอร์ทำความเย็นเป็นโหลดหลัก และค่าไฟเป็นต้นทุนสำคัญของธุรกิจ คอมเพรสเซอร์ที่เดินช่วงกลางวันใช้ไฟจากแผงได้โดยตรง และความต้องการน้ำแข็งมักสูงในช่วงอากาศร้อน ซึ่งเป็นช่วงที่แดดดีเช่นกัน",
+        "checks": [
+          "โรงน้ำแข็งบางแห่งเดินเครื่องกลางคืนเพื่อใช้ไฟช่วง Off-Peak ควรดูว่าเลื่อนการผลิตบางส่วนมากลางวันได้หรือไม่",
+          "ความชื้นและเกลือจากกระบวนการผลิตเร่งสนิม ต้องเลือกอุปกรณ์ยึดที่ทนการกัดกร่อน"
+        ],
+        "q": "โรงน้ำแข็งที่ผลิตกลางคืนยังใช้โซลาร์ได้ไหม",
+        "a": "ใช้ได้กับโหลดที่ยังเดินตอนกลางวัน เช่น ห้องเก็บน้ำแข็งและปั๊มน้ำ แต่ขนาดระบบจะเล็กลง ควรเทียบกับค่าไฟ Off-Peak ก่อนย้ายเวลาผลิต"
+      },
+      "en": {
+        "link": "Solar for cold storage and food factories",
+        "why": "Ice making runs mainly on refrigeration compressors, and electricity is a major cost of the business. Compressors that run in the daytime can use solar power directly. Demand for ice also tends to be high in hot weather, when sunshine is good.",
+        "checks": [
+          "Some ice plants run at night for off-peak rates, so see whether part of production could move to the daytime",
+          "Moisture and salt speed up rust, so choose corrosion-resistant fixings"
+        ],
+        "q": "Can an ice plant that produces at night still use solar?",
+        "a": "Yes, for loads that still run in the daytime, such as ice storage and water pumps, but the system would be smaller. Compare with the off-peak rate before moving production hours."
+      }
+    },
+    "14": {
+      "path": "industries/cold-storage-food",
+      "th": {
+        "link": "โซลาร์สำหรับห้องเย็นและโรงงานอาหาร",
+        "why": "โรงงานน้ำแข็งขนาดใหญ่มีคอมเพรสเซอร์ ปั๊มน้ำ และระบบระบายความร้อนที่เดินเกือบตลอดเวลา โหลดพื้นฐานจึงสูงทั้งวันธรรมดาและวันหยุด ทำให้รองรับระบบขนาดใหญ่อย่างโครงการ {kw} kW นี้ได้ดีกว่าโรงงานที่ทำงานวันละกะเดียว",
+        "checks": [
+          "ระบบทำความเย็นเก่ากินไฟมาก ควรดูการปรับปรุงเครื่องทำความเย็นควบคู่กับโซลาร์",
+          "ระบบขนาดใหญ่ต้องตรวจขนาดหม้อแปลงและตู้ไฟหลักตั้งแต่ช่วงออกแบบ"
+        ],
+        "q": "ควรปรับปรุงระบบทำความเย็นก่อนหรือติดโซลาร์ก่อน",
+        "a": "ควรวางแผนพร้อมกัน ถ้าลดการใช้ไฟของเครื่องทำความเย็นได้มาก ขนาดโซลาร์ที่เหมาะจะเปลี่ยนไป การรู้โหลดหลังปรับปรุงช่วยให้ออกแบบได้พอดี"
+      },
+      "en": {
+        "link": "Solar for cold storage and food factories",
+        "why": "A large ice factory has compressors, water pumps and heat rejection equipment running most of the time, so its base load is high on working days and holidays alike. That supports a large system, such as this {kw} kW project, better than a factory working a single shift.",
+        "checks": [
+          "Old refrigeration equipment uses a lot of power, so look at upgrading it alongside solar",
+          "Large systems need the transformer and main switchboard checked at the design stage"
+        ],
+        "q": "Should we upgrade refrigeration first or install solar first?",
+        "a": "Plan them together. If an upgrade cuts refrigeration power use sharply, the right solar size changes. Knowing the load after the upgrade helps the design fit."
+      }
+    },
+    "15": {
+      "path": "industries/warehouses-logistics",
+      "th": {
+        "link": "โซลาร์สำหรับคลังสินค้าและโลจิสติกส์",
+        "why": "สถานีและสำนักงานของผู้ให้บริการรถโดยสารเปิดทุกวันตลอดปี ใช้ไฟกับพื้นที่พักคอย สำนักงาน แสงสว่าง และงานบำรุงรักษารถ การไม่มีวันหยุดประจำสัปดาห์ทำให้ใช้ไฟจากแผงได้สม่ำเสมอ",
+        "checks": [
+          "ถ้ามีแผนใช้รถไฟฟ้า ควรคิดโหลดเครื่องชาร์จไว้ในการออกแบบตั้งแต่ตอนนี้",
+          "ลานจอดรถอาจเหมาะกับโซลาร์คาร์พอร์ตเพิ่มจากหลังคาอาคาร"
+        ],
+        "q": "ธุรกิจขนส่งใช้โซลาร์ชาร์จรถไฟฟ้าได้ไหม",
+        "a": "ได้เมื่อชาร์จในช่วงกลางวัน ส่วนการชาร์จกลางคืนยังใช้ไฟจากการไฟฟ้า จึงควรดูตารางเดินรถก่อนกำหนดขนาดระบบ"
+      },
+      "en": {
+        "link": "Solar for warehouses and logistics",
+        "why": "A coach operator's terminals and offices are open every day of the year. Power goes to waiting areas, offices, lighting and vehicle maintenance. With no weekly closing day, solar power can be used steadily.",
+        "checks": [
+          "If electric vehicles are planned, include the charger load in the design now",
+          "Parking areas may suit a solar carport in addition to the roof"
+        ],
+        "q": "Can a transport business charge electric vehicles with solar?",
+        "a": "Yes, when vehicles charge in the daytime. Night charging still uses grid power, so look at the vehicle timetable before deciding the system size."
+      }
+    },
+    "16": {
+      "path": "guides/rooftop-solar-packaging-plastic-paper-factories",
+      "th": {
+        "link": "โซลาร์สำหรับโรงงานบรรจุภัณฑ์ พลาสติก และกระดาษ",
+        "why": "การแปรรูปกระดาษทิชชูและกระดาษเพื่อสุขอนามัยใช้เครื่องกรอ เครื่องตัด และเครื่องบรรจุความเร็วสูง พร้อมระบบดูดฝุ่นที่ต้องเดินตามเครื่องจักร สินค้ามีน้ำหนักเบาแต่กินพื้นที่ อาคารจึงมักใหญ่ และมีหลังคาให้วางแผงมาก",
+        "checks": [
+          "กระดาษติดไฟง่าย ควรทบทวนระบบป้องกันอัคคีภัย เส้นทางเดินสายไฟ DC และจุดตัดไฟฉุกเฉินกับบริษัทประกัน",
+          "ฝุ่นกระดาษเกาะแผงได้ ควรกำหนดรอบล้างแผงในสัญญาบำรุงรักษา"
+        ],
+        "q": "โรงงานที่เก็บวัสดุติดไฟง่ายติดโซลาร์ได้ไหม",
+        "a": "ได้ แต่ต้องออกแบบเรื่องความปลอดภัยให้ชัดเจน เช่น เส้นทางสายไฟ อุปกรณ์ตัดไฟ และทางเข้าของนักดับเพลิง และควรแจ้งบริษัทประกันก่อนเริ่มงาน"
+      },
+      "en": {
+        "link": "Solar for packaging, plastic and paper factories",
+        "why": "Converting tissue and hygiene paper uses high-speed winding, cutting and packing machines, with dust extraction that runs alongside them. The products are light but bulky, so the buildings are often large, with plenty of roof for panels.",
+        "checks": [
+          "Paper burns easily, so review fire protection, DC cable routes and emergency shut-off with your insurer",
+          "Paper dust can settle on panels, so set the washing schedule in the maintenance agreement"
+        ],
+        "q": "Can a factory that stores flammable materials have solar?",
+        "a": "Yes, but safety must be designed in clearly: cable routes, shut-off equipment and access for firefighters. Tell your insurer before work starts."
+      }
+    },
+    "17": {
+      "path": "solar-rooftop-factory",
+      "th": {
+        "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
+        "why": "โรงงานน้ำมันหล่อลื่นและเคมีภัณฑ์ใช้ไฟกับปั๊ม เครื่องกวนผสม และสายบรรจุในเวลาทำงาน บริษัทจดทะเบียนยังต้องรายงานข้อมูลด้านความยั่งยืน ไฟฟ้าสะอาดที่ผลิตในพื้นที่จึงมีประโยชน์ทั้งด้านต้นทุนและการรายงาน",
+        "checks": [
+          "ต้องกันแผงและอุปกรณ์ไฟฟ้าออกจากพื้นที่ที่อาจมีไอระเหยติดไฟ ตามแบบการแบ่งพื้นที่อันตรายของโรงงาน",
+          "งานบนหลังคาต้องผ่านระบบใบอนุญาตทำงานของโรงงาน ควรเผื่อเวลาไว้ในแผน"
+        ],
+        "q": "โรงงานน้ำมันหรือเคมีติดโซลาร์บนหลังคาได้ไหม",
+        "a": "ได้ โดยเลือกอาคารที่อยู่นอกพื้นที่อันตราย และให้ทีมความปลอดภัยของโรงงานร่วมตรวจแบบก่อนติดตั้ง"
+      },
+      "en": {
+        "link": "Factory rooftop solar: what to check",
+        "why": "Lubricant and chemical plants use power for pumps, blending and filling lines in working hours. Listed companies also report on sustainability, so clean power produced on site helps with both cost and reporting.",
+        "checks": [
+          "Keep panels and electrical equipment out of areas where flammable vapour may be present, following the plant's hazardous-area plan",
+          "Roof work must go through the plant's permit-to-work system, so allow time for it"
+        ],
+        "q": "Can an oil or chemical plant have rooftop solar?",
+        "a": "Yes, by choosing buildings outside hazardous areas and having the plant's safety team review the design before installation."
+      }
+    },
+    "18": {
+      "path": "industries/education",
+      "th": {
+        "link": "โซลาร์สำหรับสถานศึกษา",
+        "why": "ศูนย์ฝึกอบรมด้านการบินใช้ไฟกับห้องเรียน สำนักงาน และระบบปรับอากาศในช่วงกลางวัน อาคารใกล้สนามบินต้องคิดเรื่องแสงสะท้อนจากแผงด้วย ซึ่งเป็นขั้นตอนที่โรงงานทั่วไปมักไม่ต้องทำ",
+        "checks": [
+          "อาคารใกล้สนามบินควรหารือเรื่องแสงสะท้อนและความสูงกับผู้ดูแลสนามบินก่อนออกแบบ",
+          "ช่วงปิดหลักสูตรใช้ไฟน้อยลง ควรดูบิลทั้งปี"
+        ],
+        "q": "ติดโซลาร์ใกล้สนามบินได้ไหม",
+        "a": "ได้ในหลายกรณี แต่ต้องตรวจเรื่องแสงสะท้อนต่อนักบินและข้อจำกัดความสูงกับหน่วยงานที่ดูแลสนามบินก่อน"
+      },
+      "en": {
+        "link": "Solar for education",
+        "why": "An aviation training centre uses power for classrooms, offices and air conditioning during the day. Buildings near an airfield must also consider glare from the panels, a step most factories do not need.",
+        "checks": [
+          "Near an airfield, discuss glare and height with the airport operator before design",
+          "Power use falls between courses, so look at a full year of bills"
+        ],
+        "q": "Can solar be installed near an airfield?",
+        "a": "In many cases, yes. Glare for pilots and height limits must first be checked with the authority that runs the airfield."
+      }
+    },
+    "19": {
+      "path": "industries/cold-storage-food",
+      "th": {
+        "link": "โซลาร์สำหรับห้องเย็นและโรงงานอาหาร",
+        "why": "โรงงานอาหารทะเลแช่แข็งต้องรักษาอุณหภูมิตลอดเวลา เครื่องแช่แข็งและห้องเย็นจึงเป็นโหลดต่อเนื่องที่หยุดไม่ได้ เมื่อโหลดกลางวันสูงกว่าที่แผงผลิตได้เกือบตลอด ไฟโซลาร์จึงถูกใช้ในโรงงานเป็นส่วนใหญ่",
+        "checks": [
+          "พื้นที่ใกล้ทะเลมีไอเกลือ ต้องเลือกโครงยึดและอุปกรณ์ที่ทนการกัดกร่อน",
+          "จังหวัดฝนชุกอย่างระนองมีผลผลิตต่างกันมากตามฤดู ควรดูค่าทั้งปี ไม่ใช่เดือนที่ดีที่สุด"
+        ],
+        "q": "จังหวัดที่ฝนตกมากอย่างระนองยังติดโซลาร์ได้ไหม",
+        "a": "ได้ แผงยังผลิตไฟได้เมื่อมีเมฆ แต่น้อยกว่าวันแดดจัด จึงต้องประเมินจากข้อมูลแดดของพื้นที่จริงตลอดทั้งปี ค่าประมาณด้านบนใช้ค่าเฉลี่ยรวมทุกโครงการ ผลผลิตจริงที่ระนองจึงอาจต่ำกว่า"
+      },
+      "en": {
+        "link": "Solar for cold storage and food factories",
+        "why": "A frozen seafood factory has to hold its temperature at all times, so freezers and cold rooms are a continuous load that cannot stop. When daytime demand is above solar output for most of the day, most of the solar power is used on site.",
+        "checks": [
+          "Coastal sites have salt in the air, so mounting and equipment must resist corrosion",
+          "In a rainy province such as Ranong, output varies a lot by season, so judge the whole year and not the best month"
+        ],
+        "q": "Does solar work in a rainy province such as Ranong?",
+        "a": "Yes. Panels still produce under cloud, but less than on a clear day, so the estimate must use local sunshine data for the whole year. The estimate above uses our average across all sites, so actual output in Ranong may be lower."
+      }
+    },
+    "21": {
+      "path": "industries/automotive",
+      "th": {
+        "link": "โซลาร์สำหรับยานยนต์และชิ้นส่วน",
+        "why": "ธุรกิจศูนย์ยางใช้ไฟกับปั๊มลม เครื่องถอดและถ่วงล้อ แสงสว่าง และพื้นที่เก็บสินค้าในเวลาทำงานกลางวัน จึงใช้ไฟจากแผงได้ในช่วงที่ผลิต อาคารเก็บยางมักเป็นหลังคาเมทัลชีทกว้าง ซึ่งติดตั้งแผงได้สะดวกเมื่อโครงสร้างแข็งแรงพอ",
+        "checks": [
+          "ยางติดไฟแล้วดับยาก ควรทบทวนระบบป้องกันอัคคีภัยและระยะห่างของอุปกรณ์ไฟฟ้ากับบริษัทประกัน",
+          "ถ้าโหลดกลางวันน้อยกว่าขนาดหลังคามาก ให้ยึดโหลดเป็นหลักในการกำหนดขนาด"
+        ],
+        "q": "หลังคาเมทัลชีทติดแผงโซลาร์ได้ไหม",
+        "a": "ได้ หลังคาเมทัลชีทเป็นแบบที่พบบ่อยในโรงงานและคลังสินค้า ต้องตรวจอายุหลังคา รูปลอน และการรับน้ำหนักของโครงสร้างก่อน"
+      },
+      "en": {
+        "link": "Solar for automotive businesses",
+        "why": "A tyre business uses power for compressed air, wheel equipment, lighting and storage during the working day, when the panels are producing. Tyre storage buildings often have wide metal-sheet roofs, which take panels easily if the structure is strong enough.",
+        "checks": [
+          "Tyre fires are hard to put out, so review fire protection and the distance to electrical equipment with your insurer",
+          "If daytime power use is small compared with the roof, let the load decide the system size"
+        ],
+        "q": "Can solar panels go on a metal-sheet roof?",
+        "a": "Yes. Metal sheet is common on factories and warehouses. Check the age of the roof, the sheet profile and the strength of the structure first."
+      }
+    },
+    "22": {
+      "path": "industries/agro-food-processing",
+      "th": {
+        "link": "โซลาร์สำหรับโรงสี อาหารสัตว์ และแปรรูปเกษตร",
+        "why": "โรงงานอาหารสัตว์ใช้มอเตอร์กำลังสูงกับการบด ผสม อัดเม็ด และลำเลียง โหลดกลางวันจึงมักสูงกว่าที่หลังคาอาคารเดียวผลิตได้ โรงงานแห่งนี้มีโซลาร์รูฟท็อปสองระบบ คือระบบขนาด {kw} kW บนหลังคาโรงงาน และอีกระบบบนโครงหลังคาเหล็กยกสูง",
+        "checks": [
+          "ฝุ่นวัตถุดิบเกาะแผงเร็วกว่าโรงงานทั่วไป ควรคิดรอบล้างแผงไว้ในค่าผลผลิต",
+          "อาคารไซโลและหอผลิตที่สูงทำให้เกิดเงาบนหลังคาข้างเคียง ต้องจำลองเงาก่อนวางแผง"
+        ],
+        "q": "ฝุ่นจากโรงงานอาหารสัตว์ทำให้แผงผลิตไฟน้อยลงไหม",
+        "a": "ทำให้ลดลงได้ถ้าปล่อยสะสม การล้างแผงตามรอบและติดตามผลผลิตช่วยให้เห็นว่าเมื่อใดควรล้างเพิ่ม"
+      },
+      "en": {
+        "link": "Solar for mills and agro-processing",
+        "why": "Feed mills use powerful motors for grinding, mixing, pelleting and conveying, so daytime demand is often more than one roof can supply. This site has two rooftop solar systems: this {kw} kW system on the factory roof and another on a raised steel roof structure.",
+        "checks": [
+          "Raw material dust settles on panels faster than in most factories, so allow for washing in the output estimate",
+          "Tall silos and mill towers shade nearby roofs, so model the shade before placing panels"
+        ],
+        "q": "Does dust from a feed mill reduce solar output?",
+        "a": "It can if it builds up. Regular washing, together with output monitoring, shows when extra cleaning is needed."
+      }
+    },
+    "23": {
+      "path": "solar-rooftop-factory",
+      "th": {
+        "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
+        "why": "เมื่อหลังคาอาคารเดิมมีพื้นที่ไม่พอหรือมีเงา โรงงานที่มีที่ดินว่างสามารถสร้างโครงหลังคาเหล็กยกสูงเพื่อรองรับแผงโซลาร์ได้ ระบบขนาด {kw} kW นี้ใช้แนวทางดังกล่าว และมีขนาดใหญ่กว่าระบบบนหลังคาโรงงานในพื้นที่เดียวกัน",
+        "checks": [
+          "โครงเหล็กต้องมีเสาและฐานราก ต้นทุนต่อ kW จึงมักสูงกว่าการติดตั้งบนหลังคาเดิม",
+          "โครงสร้างใหม่อาจต้องขออนุญาตก่อสร้าง ควรตรวจกับท้องถิ่นก่อนเริ่มงาน"
+        ],
+        "q": "ถ้าหลังคาโรงงานมีพื้นที่ไม่พอ ยังติดโซลาร์ได้ไหม",
+        "a": "ได้ ถ้ามีพื้นที่ว่างที่ไม่มีเงาและอยู่ใกล้จุดเชื่อมต่อไฟฟ้า สามารถสร้างโครงหลังคาเหล็กสำหรับติดแผงได้ โดยทั่วไปควรใช้หลังคาเดิมให้เต็มก่อน เพราะต้นทุนต่ำกว่า"
+      },
+      "en": {
+        "link": "Factory rooftop solar: what to check",
+        "why": "When existing roofs are too small or shaded, a factory with spare land can build a raised steel roof structure to carry the panels. This {kw} kW system does that, and it is larger than the system on the factory roof at the same site.",
+        "checks": [
+          "A steel structure needs columns and foundations, so the cost per kW is usually higher than on an existing roof",
+          "A new structure may need a building permit, so check with the local authority before work starts"
+        ],
+        "q": "Can a factory have solar if its roof is too small?",
+        "a": "Yes, if there is open, unshaded land close to the electrical connection. A steel roof structure can be built to carry the panels. It usually makes sense to fill the existing roof first, because that costs less."
+      }
+    }
+  }
+}
