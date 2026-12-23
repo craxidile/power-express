@@ -177,7 +177,7 @@ module.exports = [
           },
           {
             heading: 'Scope 1, 2, 3 สั้นๆ',
-            photo: ph(17, 0, 'หลังคาโรงงานเคมีภัณฑ์ที่ติดโซลาร์ ซึ่งลดการปล่อยก๊าซเรือนกระจกจากไฟฟ้าที่ซื้อ', 'A chemicals plant roof with solar, cutting emissions from purchased electricity'),
+            photo: ph(17, 0, 'ระบบโซลาร์รูฟท็อปของ พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร', 'A chemicals plant roof with solar, cutting emissions from purchased electricity'),
             body: [],
             bullets: [
               'Scope 1: การปล่อยโดยตรงจากเชื้อเพลิงและกระบวนการของบริษัท',
@@ -890,7 +890,7 @@ module.exports = [
         sections: [
           {
             heading: 'ข้อมูลโครงการโดยสรุป',
-            photo: ph(17, 0, 'แผงโซลาร์บนหลังคาโรงงาน พี.เอส.พี.สเปเชียลตี้ส์ สมุทรสาคร', 'Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon'),
+            photo: ph(17, 0, 'ระบบโซลาร์รูฟท็อปของ พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร', 'Rooftop solar system at P.S.P. Specialties in Samut Sakhon'),
             body: [],
             bullets: [
               'ลูกค้า: บริษัท พี.เอส.พี.สเปเชียลตี้ส์ จำกัด (มหาชน) บริษัทจดทะเบียนใน SET',
@@ -933,7 +933,7 @@ module.exports = [
         sections: [
           {
             heading: 'Project facts at a glance',
-            photo: ph(17, 0, 'Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon', 'Solar panels on the P.S.P. Specialties factory roof in Samut Sakhon'),
+            photo: ph(17, 0, 'Rooftop solar system at P.S.P. Specialties in Samut Sakhon', 'Rooftop solar system at P.S.P. Specialties in Samut Sakhon'),
             body: [],
             bullets: [
               'Client: P.S.P. Specialties Public Company Limited, listed on the SET',
