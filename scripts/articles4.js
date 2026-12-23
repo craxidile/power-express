@@ -13,7 +13,7 @@ module.exports = [
     path: 'guides/solar-carport-for-factories',
     kind: 'guide',
     published,
-    hero: ph(23, 'banner', 'โซลาร์คาร์พอร์ตและโซลาร์รูฟท็อปของโรงงานผลิตอาหารสัตว์ จังหวัดราชบุรี', 'Solar carport and rooftop at a feed mill in Ratchaburi'),
+    hero: ph(23, 'banner', 'ระบบโซลาร์บนโครงเหล็กยกสูงของโรงงานผลิตอาหารสัตว์ จังหวัดราชบุรี', 'Solar on raised steel structures at a feed mill in Ratchaburi'),
     text: {
       th: {
         title: 'โซลาร์คาร์พอร์ตสำหรับโรงงาน: ทางเลือกเมื่อหลังคาไม่พอหรือไม่แข็งแรงพอ',
@@ -22,7 +22,7 @@ module.exports = [
         sections: [
           {
             heading: 'โซลาร์คาร์พอร์ตคืออะไร',
-            photo: ph(23, 0, 'โซลาร์คาร์พอร์ตมองจากด้านบน แผงเรียงบนโครงเหล็กในพื้นที่โล่งข้างอาคารโรงงาน', 'Aerial view of a solar carport: panels on steel structures in open ground beside factory buildings'),
+            photo: ph(23, 0, 'มองจากด้านบน แผงโซลาร์เรียงบนโครงเหล็กในพื้นที่โล่งข้างอาคารโรงงาน', 'Aerial view of solar panels on raised steel structures in open ground beside factory buildings'),
             body: [
               'โซลาร์คาร์พอร์ต (solar carport) คือโครงสร้างเหล็กที่ยกพื้นสูงพอสำหรับรถหรือการสัญจร โดยมีแผงโซลาร์ติดอยู่ด้านบนเป็นหลังคา ทำหน้าที่ทั้งผลิตไฟและให้ร่มเงา',
               'ระบบทำงานเหมือนโซลาร์รูฟท็อปทุกประการ คือแผงผลิตไฟฟ้ากระแสตรง อินเวอร์เตอร์แปลงเป็นกระแสสลับ แล้วจ่ายเข้าระบบไฟของโรงงานเพื่อใช้เองก่อน ต่างกันเพียงโครงสร้างที่รองรับแผง',
@@ -51,9 +51,9 @@ module.exports = [
           },
           {
             heading: 'ตัวอย่างงานจริง: โรงงานผลิตอาหารสัตว์ จังหวัดราชบุรี',
-            photo: ph(23, 1, 'โครงเหล็กรับแผงโซลาร์คาร์พอร์ตระหว่างการก่อสร้าง ฐานรากและเสาตั้งบนพื้นที่โล่ง', 'Steel structure of the solar carport under construction, footings and columns on open ground'),
+            photo: ph(23, 1, 'โครงเหล็กรับแผงโซลาร์ระหว่างการก่อสร้าง ฐานรากและเสาตั้งบนพื้นที่โล่ง', 'Steel structure for the solar panels under construction, footings and columns on open ground'),
             body: [
-              'ที่ [ท็อป ฟีด มิลล์](project/23) ซึ่งเป็นโรงผลิตอาหารสัตว์ในจังหวัดราชบุรี เรามีทั้งระบบโซลาร์รูฟท็อป 151.575 kW บนหลังคาโรงงาน ([ดูโครงการ](project/22)) และระบบแบบคาร์พอร์ต 402.48 kW บนโครงเหล็กในพื้นที่โล่งข้างอาคาร',
+              'ที่ [ท็อป ฟีด มิลล์](project/23) ซึ่งเป็นโรงผลิตอาหารสัตว์ในจังหวัดราชบุรี เรามีทั้งระบบโซลาร์รูฟท็อป 151.575 kW บนหลังคาโรงงาน ([ดูโครงการ](project/22)) และโซลาร์รูฟท็อปอีก 402.48 kW บนโครงหลังคาเหล็กยกสูงในพื้นที่โล่งข้างอาคาร ซึ่งใช้โครงสร้างลักษณะเดียวกับคาร์พอร์ต',
               'การใช้ทั้งสองแบบร่วมกันทำให้โรงงานผลิตไฟได้มากกว่าที่หลังคาอย่างเดียวจะรองรับ ภาพด้านบนแสดงโครงสร้างระหว่างก่อสร้างและหลังติดแผงของโครงการจริง',
             ],
           },
@@ -89,7 +89,7 @@ module.exports = [
         sections: [
           {
             heading: 'What is a solar carport?',
-            photo: ph(23, 0, 'Aerial view of a solar carport: panels on steel structures in open ground beside factory buildings', 'Aerial view of a solar carport: panels on steel structures in open ground beside factory buildings'),
+            photo: ph(23, 0, 'Aerial view of solar panels on raised steel structures in open ground beside factory buildings', 'Aerial view of solar panels on raised steel structures in open ground beside factory buildings'),
             body: [
               'A solar carport is a steel structure raised high enough for vehicles or traffic, with solar panels forming the roof. It generates power and provides shade at the same time.',
               'The system works exactly like rooftop solar: panels make DC power, inverters convert it to AC, and the factory uses it first. Only the structure that carries the panels is different.',
@@ -118,9 +118,9 @@ module.exports = [
           },
           {
             heading: 'A real example: a feed mill in Ratchaburi',
-            photo: ph(23, 1, 'Steel structure of the solar carport under construction, footings and columns on open ground', 'Steel structure of the solar carport under construction, footings and columns on open ground'),
+            photo: ph(23, 1, 'Steel structure for the solar panels under construction, footings and columns on open ground', 'Steel structure for the solar panels under construction, footings and columns on open ground'),
             body: [
-              'At [TOP FEED MILLS](project/23), an animal-feed plant in Ratchaburi province, we built a 151.575 kW rooftop system on the factory roof ([see the project](project/22)) and a 402.48 kW carport-style system on a steel structure in the open area beside the buildings.',
+              'At [TOP FEED MILLS](project/23), an animal-feed plant in Ratchaburi province, we built a 151.575 kW rooftop system on the factory roof ([see the project](project/22)) and a second 402.48 kW solar roof on a raised steel structure in the open area beside the buildings. The structure is similar to the one a carport needs.',
               'Using both lets the plant generate more than the roof alone could carry. The photos above show the structure during construction and the finished installation at the real site.',
             ],
           },

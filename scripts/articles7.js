@@ -1259,7 +1259,7 @@ module.exports = [
     text: {
       th: {
         title: 'ผลงานและผลกระทบของ Power Express: โซลาร์รูฟท็อปที่ติดตั้งและเดินเครื่องแล้ว',
-        description: 'ตัวเลขรวมของโครงการโซลาร์รูฟท็อปและคาร์พอร์ตที่ Power Express ติดตั้งสำหรับโรงงานและธุรกิจในประเทศไทย: จำนวนโครงการ กำลังติดตั้งรวม และผลกระทบด้านพลังงานสะอาด',
+        description: 'ตัวเลขรวมของโครงการโซลาร์รูฟท็อปที่ Power Express ติดตั้งสำหรับโรงงานและธุรกิจในประเทศไทย: จำนวนโครงการ กำลังติดตั้งรวม และผลกระทบด้านพลังงานสะอาด',
         intro: 'หน้านี้รวมตัวเลขภาพรวมของโครงการที่เราติดตั้งและดูแล โดยตัวเลขจำนวนโครงการและกำลังติดตั้งคำนวณสดจากรายการโครงการบนเว็บไซต์ ไม่ระบุชื่อลูกค้าเกินกว่าที่ลูกค้าอนุญาตให้เผยแพร่',
         sections: [
           { heading: 'ตัวเลขนี้มาจากไหน', body: ['จำนวนโครงการและกำลังติดตั้งรวมคำนวณจากรายการโครงการที่แสดงบนเว็บไซต์ ส่วนตัวเลขไฟฟ้าที่ผลิตได้และก๊าซเรือนกระจกที่หลีกเลี่ยงได้ (เมื่อแสดง) มาจากข้อมูลการผลิตจริงของระบบติดตามผลและค่าสัมประสิทธิ์การปล่อยของไฟฟ้าที่ระบุไว้ข้างตัวเลข'] },
@@ -1271,7 +1271,7 @@ module.exports = [
       },
       en: {
         title: 'Power Express Track Record and Impact: Rooftop Solar Installed and Operating',
-        description: 'Overall figures for the rooftop and carport solar projects Power Express has installed for factories and businesses in Thailand: number of projects, total installed capacity and clean-energy impact.',
+        description: 'Overall figures for the rooftop solar projects Power Express has installed for factories and businesses in Thailand: number of projects, total installed capacity and clean-energy impact.',
         intro: 'This page gives overall figures for the projects we have installed and look after. The project count and installed capacity are calculated live from the project list on this website. Client names are not shown beyond what each client has allowed us to publish.',
         sections: [
           { heading: 'Where the numbers come from', body: ['The number of projects and total installed capacity are calculated from the project list shown on this website. Generation and avoided greenhouse-gas figures (when shown) come from real production data in the monitoring system and the emission factor stated next to the figure.'] },

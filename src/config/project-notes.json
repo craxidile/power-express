@@ -163,7 +163,7 @@
       "path": "solar-rooftop-factory",
       "th": {
         "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
-        "why": "ระบบนี้ติดตั้งบนอาคารสำนักงาน ไม่ใช่อาคารผลิต สำนักงานใช้ไฟกับเครื่องปรับอากาศ แสงสว่าง และคอมพิวเตอร์ในเวลาทำงาน จึงตรงกับช่วงแดดเกือบทั้งวัน บริษัทที่มีหลายอาคารจึงควรดูหลังคาสำนักงานด้วย ไม่ใช่เฉพาะโรงงาน",
+        "why": "ระบบนี้ติดตั้งบนอาคารสำนักงาน สำนักงานใช้ไฟกับเครื่องปรับอากาศ แสงสว่าง และคอมพิวเตอร์ในเวลาทำงาน จึงตรงกับช่วงแดดเกือบทั้งวัน บริษัทที่มีหลายอาคารจึงควรดูหลังคาสำนักงานด้วย ไม่ใช่เฉพาะโรงงาน",
         "checks": [
           "หลังคาสำนักงานมักมีคอมเพรสเซอร์แอร์และแท็งก์น้ำ ซึ่งกินพื้นที่และทำให้เกิดเงา",
           "สำนักงานใช้ไฟน้อยวันเสาร์และอาทิตย์ ควรคิดขนาดระบบตามนั้น"
@@ -173,7 +173,7 @@
       },
       "en": {
         "link": "Factory rooftop solar: what to check",
-        "why": "This system is on an office building, not a production hall. Offices use power for air conditioning, lighting and computers in working hours, which match the sun for most of the day. A company with several buildings should therefore look at its office roof as well as the factory.",
+        "why": "This system serves an office building. Offices use power for air conditioning, lighting and computers in working hours, which match the sun for most of the day. A company with several buildings should therefore look at its office roof as well as the factory.",
         "checks": [
           "Office roofs often hold air-conditioning units and water tanks, which take up space and cast shade",
           "Offices use little power at weekends, so size the system with that in mind"
@@ -485,7 +485,7 @@
       "path": "industries/agro-food-processing",
       "th": {
         "link": "โซลาร์สำหรับโรงสี อาหารสัตว์ และแปรรูปเกษตร",
-        "why": "โรงงานอาหารสัตว์ใช้มอเตอร์กำลังสูงกับการบด ผสม อัดเม็ด และลำเลียง โหลดกลางวันจึงมักสูงกว่าที่หลังคาอาคารเดียวผลิตได้ ที่นี่จึงมีทั้งระบบบนหลังคาขนาด {kw} kW และโซลาร์คาร์พอร์ตแยกอีกระบบหนึ่ง",
+        "why": "โรงงานอาหารสัตว์ใช้มอเตอร์กำลังสูงกับการบด ผสม อัดเม็ด และลำเลียง โหลดกลางวันจึงมักสูงกว่าที่หลังคาอาคารเดียวผลิตได้ โรงงานแห่งนี้มีโซลาร์รูฟท็อปสองระบบ คือระบบขนาด {kw} kW บนหลังคาโรงงาน และอีกระบบบนโครงหลังคาเหล็กยกสูง",
         "checks": [
           "ฝุ่นวัตถุดิบเกาะแผงเร็วกว่าโรงงานทั่วไป ควรคิดรอบล้างแผงไว้ในค่าผลผลิต",
           "อาคารไซโลและหอผลิตที่สูงทำให้เกิดเงาบนหลังคาข้างเคียง ต้องจำลองเงาก่อนวางแผง"
@@ -495,7 +495,7 @@
       },
       "en": {
         "link": "Solar for mills and agro-processing",
-        "why": "Feed mills use powerful motors for grinding, mixing, pelleting and conveying, so daytime demand is often more than one roof can supply. This site has both this {kw} kW rooftop system and a separate solar carport.",
+        "why": "Feed mills use powerful motors for grinding, mixing, pelleting and conveying, so daytime demand is often more than one roof can supply. This site has two rooftop solar systems: this {kw} kW system on the factory roof and another on a raised steel roof structure.",
         "checks": [
           "Raw material dust settles on panels faster than in most factories, so allow for washing in the output estimate",
           "Tall silos and mill towers shade nearby roofs, so model the shade before placing panels"
@@ -505,26 +505,26 @@
       }
     },
     "23": {
-      "path": "guides/solar-carport-for-factories",
+      "path": "solar-rooftop-factory",
       "th": {
-        "link": "โซลาร์คาร์พอร์ตสำหรับธุรกิจ",
-        "why": "เมื่อหลังคาอาคารมีพื้นที่ไม่พอหรือมีเงาจากไซโล ลานจอดรถเป็นอีกพื้นที่หนึ่งที่ใช้ผลิตไฟได้ คาร์พอร์ตขนาด {kw} kW นี้ใหญ่กว่าระบบบนหลังคาในโรงงานเดียวกัน และยังให้ร่มเงาแก่รถที่จอดอยู่",
+        "link": "โซลาร์รูฟท็อปโรงงาน ต้องเช็กอะไรบ้าง",
+        "why": "เมื่อหลังคาอาคารเดิมมีพื้นที่ไม่พอหรือมีเงา โรงงานที่มีที่ดินว่างสามารถสร้างโครงหลังคาเหล็กยกสูงเพื่อรองรับแผงโซลาร์ได้ ระบบขนาด {kw} kW นี้ใช้แนวทางดังกล่าว และมีขนาดใหญ่กว่าระบบบนหลังคาโรงงานในพื้นที่เดียวกัน",
         "checks": [
-          "คาร์พอร์ตต้องมีเสาและฐานราก ต้นทุนต่อ kW จึงมักสูงกว่าบนหลังคา",
-          "ความสูงและระยะเสาต้องรองรับรถที่ใช้จริง โดยเฉพาะรถบรรทุก"
+          "โครงเหล็กต้องมีเสาและฐานราก ต้นทุนต่อ kW จึงมักสูงกว่าการติดตั้งบนหลังคาเดิม",
+          "โครงสร้างใหม่อาจต้องขออนุญาตก่อสร้าง ควรตรวจกับท้องถิ่นก่อนเริ่มงาน"
         ],
-        "q": "ควรเลือกโซลาร์คาร์พอร์ตหรือโซลาร์รูฟท็อป",
-        "a": "ถ้าหลังคาแข็งแรงและไม่มีเงา มักเริ่มจากหลังคาก่อนเพราะต้นทุนต่ำกว่า คาร์พอร์ตเหมาะเมื่อหลังคาเต็ม รับน้ำหนักไม่ได้ หรืออยากได้ที่จอดรถมีหลังคาด้วย โรงงานนี้มีทั้งสองแบบ"
+        "q": "ถ้าหลังคาโรงงานมีพื้นที่ไม่พอ ยังติดโซลาร์ได้ไหม",
+        "a": "ได้ ถ้ามีพื้นที่ว่างที่ไม่มีเงาและอยู่ใกล้จุดเชื่อมต่อไฟฟ้า สามารถสร้างโครงหลังคาเหล็กสำหรับติดแผงได้ โดยทั่วไปควรใช้หลังคาเดิมให้เต็มก่อน เพราะต้นทุนต่ำกว่า"
       },
       "en": {
-        "link": "Solar carports for business",
-        "why": "When roofs are too small or shaded by silos, a parking area is another place to generate power. This {kw} kW carport is larger than the rooftop system at the same site, and it also shades the vehicles parked below.",
+        "link": "Factory rooftop solar: what to check",
+        "why": "When existing roofs are too small or shaded, a factory with spare land can build a raised steel roof structure to carry the panels. This {kw} kW system does that, and it is larger than the system on the factory roof at the same site.",
         "checks": [
-          "Carports need columns and foundations, so the cost per kW is usually higher than on a roof",
-          "Height and column spacing must suit the vehicles that will use it, especially trucks"
+          "A steel structure needs columns and foundations, so the cost per kW is usually higher than on an existing roof",
+          "A new structure may need a building permit, so check with the local authority before work starts"
         ],
-        "q": "Should we choose a solar carport or rooftop solar?",
-        "a": "If the roof is strong and unshaded, it usually comes first because it costs less. A carport makes sense when the roof is full, cannot carry the panels, or when covered parking is also wanted. This site has both."
+        "q": "Can a factory have solar if its roof is too small?",
+        "a": "Yes, if there is open, unshaded land close to the electrical connection. A steel roof structure can be built to carry the panels. It usually makes sense to fill the existing roof first, because that costs less."
       }
     }
   }

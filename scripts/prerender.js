@@ -1170,7 +1170,7 @@ const writePage = (rel, html) => {
     `- [Home](${url('en', '')}): overview of services`,
     `- [Free rooftop solar assessment](${url('en', 'free-assessment')}): submit a bill for a free assessment`,
     ...guides.map((g) => `- [${g.text.en.title}](${url('en', g.path)}): ${g.text.en.description}`),
-    `- [Projects](${url('en', 'project')}): ${portfolio.operatingSites} operating and ${portfolio.installedSites - portfolio.operatingSites} installed rooftop and carport solar projects`,
+    `- [Projects](${url('en', 'project')}): ${portfolio.operatingSites} operating and ${portfolio.installedSites - portfolio.operatingSites} installed rooftop solar projects`,
     `- [About](${url('en', 'about')})`,
     `- [Thai version](${url('th', '')})`,
     '',
