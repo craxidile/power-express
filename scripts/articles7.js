@@ -177,7 +177,7 @@ module.exports = [
           },
           {
             heading: 'Scope 1, 2, 3 สั้นๆ',
-            photo: ph(17, 0, 'ระบบโซลาร์รูฟท็อปของ พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร', 'A chemicals plant roof with solar, cutting emissions from purchased electricity'),
+            photo: ph(17, 0, 'ระบบโซลาร์รูฟท็อปของ พี.เอส.พี.สเปเชียลตี้ส์ จังหวัดสมุทรสาคร', 'A chemicals plant with rooftop solar, cutting emissions from purchased electricity'),
             body: [],
             bullets: [
               'Scope 1: การปล่อยโดยตรงจากเชื้อเพลิงและกระบวนการของบริษัท',
@@ -235,7 +235,7 @@ module.exports = [
           },
           {
             heading: 'Scope 1, 2 and 3 in short',
-            photo: ph(17, 0, 'A chemicals plant roof with solar, cutting emissions from purchased electricity', 'A chemicals plant roof with solar, cutting emissions from purchased electricity'),
+            photo: ph(17, 0, 'A chemicals plant with rooftop solar, cutting emissions from purchased electricity', 'A chemicals plant with rooftop solar, cutting emissions from purchased electricity'),
             body: [],
             bullets: [
               'Scope 1: direct emissions from the company’s own fuel and processes',
