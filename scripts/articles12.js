@@ -6,10 +6,10 @@
 // 4 Apr 2025 (1,000 and 200 kVA thresholds); MGR and Infoquest on the NEPC resolution of 13 Nov 2026;
 // Thansettakij 7 and 10 Dec 2026 on Direct PPA timing. Project facts come from the project records.
 const published = '2026-11-01';
-const updated = '2026-12-22';
+const updated = '2026-12-24';
 const cta = { th: 'ส่งบิลค่าไฟ รับรายงานประเมินฟรี', en: 'Send your bill, get a free assessment' };
-const reviewTh = 'เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ';
-const reviewEn = 'This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide.';
+const reviewTh = 'เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ';
+const reviewEn = 'This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide.';
 
 const providerPhoto = {
   project: 19,
@@ -70,7 +70,7 @@ module.exports = [
         sections: [
           {
             heading: 'สรุปกฎที่ใช้กับโซลาร์รูฟท็อปโรงงาน',
-            body: ['ตรวจสอบเมื่อ 22 ธันวาคม 2569'],
+            body: ['ตรวจสอบเมื่อ 24 ธันวาคม 2569'],
             table: {
               head: ['เรื่อง', 'กฎปัจจุบัน', 'หน่วยงาน'],
               rows: [
@@ -79,6 +79,18 @@ module.exports = [
                 ['ใบอนุญาตผลิตไฟฟ้า', 'ยกเว้นสำหรับระบบต่ำกว่า 1,000 kVA ต่อแหล่งผลิต แต่ยังต้องแจ้ง', 'กกพ.'],
                 ['ใบอนุญาตผลิตพลังงานควบคุม (พค.2)', 'ต้องมีสำหรับระบบตั้งแต่ 200 kVA แต่ต่ำกว่า 1,000 kVA', 'กกพ. โดยขอความเห็นจาก พพ.'],
                 ['เชื่อมต่อระบบไฟฟ้า', 'ต้องได้รับความเห็นชอบก่อนเดินระบบขนานกับการไฟฟ้า', 'MEA หรือ PEA'],
+              ],
+            },
+          },
+          {
+            heading: 'ต้องขออะไรบ้าง แยกตามขนาดระบบ',
+            body: ['สำหรับโซลาร์บนหลังคาที่ใช้ไฟในโรงงานและเชื่อมต่อกับการไฟฟ้า ทุกขนาดไม่ต้องขอ รง.4 ขนาดในกฎเป็น kVA ซึ่งไม่เท่ากับ kWp ของแผง ให้ผู้ให้บริการยืนยันขนาดที่ใช้ยื่น'],
+            table: {
+              head: ['ขนาดระบบ', 'ใบอนุญาตผลิตไฟฟ้า', 'พค.2', 'เชื่อมต่อ MEA หรือ PEA'],
+              rows: [
+                ['ต่ำกว่า 200 kVA', 'ยกเว้น', 'ไม่ต้องมี', 'ต้องขอ'],
+                ['200 ถึงต่ำกว่า 1,000 kVA', 'ยกเว้น แต่ต้องแจ้ง', 'ต้องมี', 'ต้องขอ'],
+                ['1,000 kVA ขึ้นไป', 'ต้องขอจาก กกพ.', 'ให้ยืนยันกับ กกพ.', 'ต้องขอ'],
               ],
             },
           },
@@ -145,7 +157,7 @@ module.exports = [
         sections: [
           {
             heading: 'Thailand’s rooftop solar rules at a glance',
-            body: ['Checked on 22 December 2026.'],
+            body: ['Checked on 24 December 2026.'],
             table: {
               head: ['Subject', 'Current rule', 'Authority'],
               rows: [
@@ -154,6 +166,18 @@ module.exports = [
                 ['Electricity generation licence', 'Exempt below 1,000 kVA per site, but notification still applies', 'Energy Regulatory Commission (ERC)'],
                 ['Controlled energy production licence (Por.Kor.2)', 'Needed from 200 kVA to below 1,000 kVA', 'ERC, with an opinion from the energy department (DEDE)'],
                 ['Grid connection', 'Approval needed before running in parallel with the grid', 'MEA or PEA'],
+              ],
+            },
+          },
+          {
+            heading: 'What you need, by system size',
+            body: ['This is for rooftop solar that powers your own factory and connects to the grid. No size needs a factory licence. The rules use kVA, which is not the same as the kWp of the panels, so ask your provider to confirm the figure used in the filing.'],
+            table: {
+              head: ['System size', 'Generation licence', 'Por.Kor.2', 'MEA or PEA connection'],
+              rows: [
+                ['Below 200 kVA', 'Exempt', 'Not needed', 'Approval needed'],
+                ['200 kVA to below 1,000 kVA', 'Exempt, but must be notified', 'Needed', 'Approval needed'],
+                ['1,000 kVA and above', 'ERC licence needed', 'Confirm with the ERC', 'Approval needed'],
               ],
             },
           },
@@ -249,6 +273,26 @@ module.exports = [
               'อัตราต่อหน่วยอาจคงที่ ปรับขึ้นตามที่ตกลง หรืออ้างอิงค่าไฟของการไฟฟ้า ปัจจัยหลักคือขนาดระบบ ลักษณะการใช้ไฟ สภาพหลังคา อายุสัญญา และเครดิตของผู้ซื้อ ดู [อัตราค่าไฟ PPA กำหนดอย่างไร](guides/how-solar-ppa-electricity-rate-is-set-thailand)',
               'เพราะแต่ละหน้างานต่างกัน เราจึงไม่ประกาศส่วนลดตายตัว คุณประมาณขนาดระบบได้เองด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator)',
             ],
+            table: {
+              head: ['รูปแบบราคา', 'ทำงานอย่างไร', 'สิ่งที่ต้องถาม'],
+              rows: [
+                ['คงที่', 'ราคาต่อหน่วยเท่าเดิมตลอดสัญญา', 'ถ้าค่าไฟการไฟฟ้าลดลง ราคานี้ยังต่ำกว่าหรือไม่'],
+                ['ปรับขึ้นตามที่ตกลง', 'ราคาเพิ่มเป็นขั้นตามปี', 'ราคาปีท้าย ๆ ของสัญญาเป็นเท่าไร'],
+                ['ส่วนลดจากค่าไฟการไฟฟ้า', 'ราคาขึ้นลงตามค่าไฟการไฟฟ้า', 'อ้างอิงอัตราใด รวมค่า Ft หรือไม่ และปรับเมื่อใด'],
+              ],
+            },
+          },
+          {
+            heading: 'สัญญา Private PPA: ขั้นตอนตั้งแต่ส่งบิลจนเซ็น',
+            body: ['ดูขั้นตอนครบจนถึงวันเดินระบบที่ [ขั้นตอนโซลาร์รูฟท็อป PPA](guides/rooftop-solar-ppa-process-from-enquiry-to-operation)'],
+            bullets: [
+              '1) ส่งบิลค่าไฟ ถ้ามีย้อนหลัง 12 เดือนจะประเมินได้แม่นขึ้น',
+              '2) รับรายงานประเมินและข้อเสนอ ซึ่งบอกขนาดระบบ ไฟที่คาดว่าจะผลิตได้ และเงื่อนไขสัญญา',
+              '3) ให้วิศวกรตรวจหลังคาและห้องไฟฟ้าก่อนตกลงราคาสุดท้าย',
+              '4) ขอตารางราคารายปีตลอดสัญญา แล้วเทียบกับค่าไฟการไฟฟ้า',
+              '5) ให้ฝ่ายกฎหมายและการเงินตรวจร่างสัญญา และขอหนังสือยินยอมจากเจ้าของอาคารหากเป็นโรงงานเช่า',
+              '6) ลงนามโดยผู้มีอำนาจ จากนั้นผู้ให้บริการเริ่มขออนุญาตและติดตั้ง',
+            ],
           },
           {
             heading: 'เงื่อนไขที่ต้องอ่านก่อนเซ็น',
@@ -264,7 +308,11 @@ module.exports = [
           },
           {
             heading: 'อายุสัญญาและเมื่อสัญญาสิ้นสุด',
-            body: ['สัญญา PPA มักยาวหลายปีถึงมากกว่าสิบปี สัญญาควรระบุทางเลือกเมื่อครบกำหนด เช่น ต่อสัญญา ซื้อระบบ หรือให้ผู้ให้บริการรื้อถอน ดู [เมื่อครบสัญญา PPA](guides/solar-ppa-end-of-term-buyout-ownership)'],
+            body: ['สัญญา PPA มักยาวหลายปีถึงมากกว่าสิบปี สัญญาควรระบุทางเลือกเมื่อครบกำหนด เช่น ต่อสัญญา ซื้อระบบ หรือให้ผู้ให้บริการรื้อถอน ดู [เมื่อครบสัญญา PPA](guides/solar-ppa-end-of-term-buyout-ownership)', 'สัญญา PPA ของ Power Express กำหนดให้โอนกรรมสิทธิ์ระบบทั้งหมดให้โรงงานเมื่อครบสัญญา รายละเอียดเป็นไปตามสัญญาแต่ละฉบับ'],
+          },
+          {
+            heading: 'Private PPA ต้องขออนุญาตอะไรบ้าง',
+            body: ['โซลาร์บนหลังคาที่ใช้ไฟในโรงงานเองไม่ต้องขอ รง.4 แต่ต้องขอเชื่อมต่อกับ MEA หรือ PEA ก่อนเดินระบบ ส่วนใบอนุญาตจาก กกพ. ขึ้นกับขนาดระบบ โดยทั่วไปผู้ให้บริการเป็นผู้ยื่นเอกสาร ดูเกณฑ์ทุกขนาดที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)'],
           },
           {
             heading: 'เหมาะกับโรงงานแบบไหน',
@@ -287,6 +335,8 @@ module.exports = [
           { q: 'Private PPA ต่างจากการซื้อระบบเองอย่างไร', a: 'ใน PPA ผู้ให้บริการลงทุนและเป็นเจ้าของระบบ โรงงานจ่ายค่าไฟตามสัญญา ส่วนการซื้อเอง โรงงานลงทุนและเป็นเจ้าของระบบ' },
           { q: 'ใครเป็นผู้ให้บริการ Private PPA สำหรับโรงงานขนาดเล็กและกลาง', a: 'Power Express เป็นหนึ่งในผู้ให้บริการ โครงการของเรามีขนาดตั้งแต่ประมาณ 50 kW ถึง 1.25 MWp ควรเปรียบเทียบผู้ให้บริการหลายรายด้วยคำถามชุดเดียวกัน' },
           { q: 'ใครจ่ายค่าบำรุงรักษา', a: 'เป็นไปตามสัญญา โดยปกติผู้ให้บริการดูแลและบำรุงรักษาระบบตลอดอายุสัญญา' },
+          { q: 'Private PPA กับ Solar PPA ต่างกันหรือไม่', a: 'สำหรับโซลาร์บนหลังคาโรงงาน สองคำนี้มักหมายถึงสัญญาแบบเดียวกัน คำว่า Private บอกว่าเป็นสัญญาระหว่างเอกชน ส่วนคำว่า Solar บอกว่าไฟมาจากโซลาร์' },
+          { q: 'เมื่อครบสัญญา ใครเป็นเจ้าของระบบโซลาร์', a: 'สัญญา PPA ของ Power Express กำหนดให้โอนกรรมสิทธิ์ระบบทั้งหมดให้โรงงานเมื่อครบสัญญา ผู้ให้บริการรายอื่นอาจกำหนดต่างกัน จึงควรตรวจสัญญา' },
           { q: 'จะรู้ได้อย่างไรว่าคุ้มหรือไม่', a: 'ต้องดูจากบิลค่าไฟและหลังคาจริง ส่งบิลให้เราเพื่อรับรายงานประเมินฟรีภายใน 48 ชั่วโมงทำการ' },
         ],
         cta: cta.th,
@@ -317,6 +367,26 @@ module.exports = [
               'The rate per unit may be fixed, rise by an agreed amount, or follow the utility tariff. The main factors are system size, load pattern, roof condition, contract length and the buyer’s credit. See [how a PPA rate is set](guides/how-solar-ppa-electricity-rate-is-set-thailand).',
               'Every site differs, so we do not publish a fixed discount. You can estimate a system size yourself with the [solar calculator](solar-savings-calculator).',
             ],
+            table: {
+              head: ['Type of rate', 'How it works', 'What to ask'],
+              rows: [
+                ['Fixed', 'The price per unit stays the same for the whole term', 'Is it still lower if the utility tariff falls?'],
+                ['Agreed increases', 'The price rises in steps over the years', 'What is the price in the final years?'],
+                ['Discount to the utility tariff', 'The price moves with the utility tariff', 'Which tariff is used, does it include the Ft, and when does it change?'],
+              ],
+            },
+          },
+          {
+            heading: 'How to sign a private PPA, step by step',
+            body: ['For every stage up to the day the system starts, see [the solar PPA process](guides/rooftop-solar-ppa-process-from-enquiry-to-operation).'],
+            bullets: [
+              '1) Send your electricity bill. Twelve months of bills give a more accurate estimate',
+              '2) Receive the assessment and offer, with the system size, expected output and contract terms',
+              '3) Have an engineer check the roof and electrical room before the final price is agreed',
+              '4) Ask for a year-by-year price table and compare it with the utility tariff',
+              '5) Have your legal and finance teams review the draft. If you lease the building, get the landlord’s written consent',
+              '6) An authorised signatory signs. The provider then starts on permits and installation',
+            ],
           },
           {
             heading: 'Terms to read before you sign',
@@ -332,7 +402,11 @@ module.exports = [
           },
           {
             heading: 'Contract term, and what happens at the end',
-            body: ['PPAs usually run from several years to more than ten. The contract should state your options at the end, such as renewing, buying the system or having the provider remove it. See [the end of a PPA](guides/solar-ppa-end-of-term-buyout-ownership).'],
+            body: ['PPAs usually run from several years to more than ten. The contract should state your options at the end, such as renewing, buying the system or having the provider remove it. See [the end of a PPA](guides/solar-ppa-end-of-term-buyout-ownership).', 'The Power Express PPA transfers full ownership of the system to the factory at the end of the term. Details follow each contract.'],
+          },
+          {
+            heading: 'Which permits does a private PPA need?',
+            body: ['Rooftop solar that powers your own factory needs no factory licence, but MEA or PEA must approve the grid connection before it runs. Whether you need an ERC licence depends on system size. The provider normally files the paperwork. For the rule at each size, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview).'],
           },
           {
             heading: 'Which factories suit a private PPA',
@@ -355,6 +429,8 @@ module.exports = [
           { q: 'How is a private PPA different from buying the system?', a: 'In a PPA the provider funds and owns the system and the factory pays for the power under the contract. When you buy, you fund and own the system yourself.' },
           { q: 'Who provides private PPAs for small and mid-size factories in Thailand?', a: 'Power Express is one provider. Our projects range from about 50 kW to 1.25 MWp. Compare several providers using the same list of questions.' },
           { q: 'Who pays for maintenance?', a: 'The contract decides. Normally the provider maintains the system for the whole term.' },
+          { q: 'Is a private PPA the same as a solar PPA?', a: 'For solar on a factory roof, the two names usually mean the same contract. “Private” says it is between private companies. “Solar” says where the power comes from.' },
+          { q: 'Who owns the solar system when the PPA ends?', a: 'The Power Express PPA transfers full ownership to the factory at the end of the term. Other providers may do this differently, so check the contract.' },
           { q: 'How do I know if it is worth it?', a: 'It depends on your bills and your roof. Send us your bill and get a free assessment within 48 business hours.' },
         ],
         cta: cta.en,
@@ -513,6 +589,28 @@ module.exports = [
             ],
           },
           {
+            heading: 'Solar PPA เทียบกับซื้อระบบเอง',
+            body: ['ดูการเปรียบเทียบที่รวมแบบเช่าด้วยที่ [เช่า PPA หรือซื้อเอง](guides/ppa-vs-buy-vs-lease)'],
+            table: {
+              head: ['เรื่อง', 'Solar PPA', 'ซื้อเอง'],
+              rows: [
+                ['เงินลงทุนก้อนแรก', 'Power Express ลงทุน', 'โรงงานจ่ายทั้งระบบ'],
+                ['ค่าใช้จ่ายรายเดือน', 'ค่าไฟตามหน่วยที่ผลิตได้', 'ค่าดูแลและซ่อมระบบ'],
+                ['ถ้าผลิตไฟได้น้อย', 'จ่ายน้อยลง เว้นแต่สัญญามีขั้นต่ำ', 'โรงงานรับผลทั้งหมด'],
+                ['การดูแลระบบ', 'Power Express ดูแล', 'โรงงานดูแลหรือจ้างผู้รับเหมา'],
+                ['เจ้าของระบบ', 'โอนให้โรงงานเมื่อครบสัญญา', 'โรงงานตั้งแต่วันแรก'],
+              ],
+            },
+          },
+          {
+            heading: 'ราคาไฟใน Solar PPA คิดอย่างไร',
+            body: ['ราคาต่อหน่วยขึ้นกับขนาดระบบ การใช้ไฟกลางวัน สภาพหลังคา และอายุสัญญา ขอตารางราคารายปีเพื่อเทียบกับค่าไฟการไฟฟ้าได้ก่อนตัดสินใจ อ่าน [อัตราค่าไฟ PPA กำหนดอย่างไร](guides/how-solar-ppa-electricity-rate-is-set-thailand) และ [Private PPA คืออะไร](guides/private-ppa-complete-guide)'],
+          },
+          {
+            heading: 'ใบอนุญาตที่ต้องใช้',
+            body: ['เราดำเนินการเรื่องใบอนุญาตและการเชื่อมต่อการไฟฟ้า โรงงานเตรียมข้อมูลและลงนามเอกสาร สิ่งที่ต้องขอขึ้นกับขนาดระบบ ดู [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)'],
+          },
+          {
             heading: 'ต้องใช้ระบบขนาดเท่าไร',
             body: ['ตัวอย่าง: โรงงานที่จ่ายค่าไฟเดือนละ 500,000 บาท และใช้ไฟกลางวันเป็นหลัก อาจเหมาะกับระบบประมาณ 700 kWp ซึ่งใช้หลังคาประมาณ 4,200 ตารางเมตร ตัวเลขนี้เป็นการประมาณเบื้องต้น ลองใส่ค่าไฟของคุณใน [เครื่องคำนวณโซลาร์](solar-savings-calculator)'],
           },
@@ -525,6 +623,7 @@ module.exports = [
         faq: [
           { q: 'โรงงานต้องลงทุนเองหรือไม่', a: 'ไม่ต้องจ่ายเงินลงทุนก้อนแรก ในรูปแบบ PPA ผู้ให้บริการเป็นผู้ลงทุนติดตั้ง รายละเอียดขึ้นกับสัญญา' },
           { q: 'ใครดูแลระบบหลังติดตั้ง', a: 'ผู้ให้บริการดูแลและบำรุงรักษาระบบตลอดอายุสัญญา ตามขอบเขตที่ระบุในสัญญา' },
+          { q: 'เมื่อครบสัญญา ระบบเป็นของใคร', a: 'สัญญา PPA ของเรากำหนดให้โอนกรรมสิทธิ์ระบบทั้งหมดให้โรงงานเมื่อครบสัญญา รายละเอียดเป็นไปตามสัญญาแต่ละฉบับ' },
           { q: 'โรงงานขนาดเล็กทำ Solar PPA ได้หรือไม่', a: 'ได้ หากใช้ไฟกลางวันมากพอและหลังคาเหมาะสม โครงการของเรามีขนาดตั้งแต่ประมาณ 50 kW' },
           { q: 'จะรู้ได้อย่างไรว่าคุ้มหรือไม่', a: 'ต้องดูจากบิลค่าไฟและหลังคาจริง ส่งบิลให้เราเพื่อรับรายงานประเมินฟรีภายใน 48 ชั่วโมงทำการ' },
         ],
@@ -554,6 +653,28 @@ module.exports = [
             ],
           },
           {
+            heading: 'Solar PPA compared with buying the system',
+            body: ['For a comparison that includes leasing, see [solar lease vs PPA vs buying](guides/ppa-vs-buy-vs-lease).'],
+            table: {
+              head: ['Subject', 'Solar PPA', 'Buying'],
+              rows: [
+                ['Upfront cost', 'Power Express pays', 'The factory pays for the whole system'],
+                ['Regular cost', 'The units the system produces', 'Upkeep and repairs'],
+                ['If output is low', 'You pay less, unless the contract has a minimum', 'The factory carries it all'],
+                ['Maintenance', 'Power Express', 'The factory or its contractor'],
+                ['Ownership', 'Transfers to the factory at the end of the term', 'The factory from day one'],
+              ],
+            },
+          },
+          {
+            heading: 'How the solar PPA rate is set',
+            body: ['The price per unit depends on system size, daytime use, roof condition and contract length. You can ask for a year-by-year price table to compare with the utility tariff before you decide. Read [how a PPA rate is set](guides/how-solar-ppa-electricity-rate-is-set-thailand) and [how a private PPA works in Thailand](guides/private-ppa-complete-guide).'],
+          },
+          {
+            heading: 'Permits you need',
+            body: ['We handle the permits and the utility connection. You supply information and sign the documents. What is needed depends on system size. See [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview).'],
+          },
+          {
             heading: 'What size of system do you need?',
             body: ['As an example, a factory with a THB 500,000 monthly bill and mostly daytime use might suit about 700 kWp, which needs around 4,200 square metres of roof. This is a first estimate. Try your own bill in the [solar calculator](solar-savings-calculator).'],
           },
@@ -566,6 +687,7 @@ module.exports = [
         faq: [
           { q: 'Do I have to invest in the system?', a: 'There is no upfront capital from you. Under a PPA the provider funds the installation. Details depend on the contract.' },
           { q: 'Who maintains the system?', a: 'The provider operates and maintains it for the contract term, within the scope set out in the contract.' },
+          { q: 'Who owns the system when the contract ends?', a: 'Our PPA transfers full ownership of the system to the factory at the end of the term. Details follow each contract.' },
           { q: 'Can a small factory use a solar PPA?', a: 'Yes, if it uses enough power in the daytime and the roof is suitable. Our projects start at about 50 kW.' },
           { q: 'How do I know if it is worth it?', a: 'It depends on your bills and your roof. Send us your bill and get a free assessment within 48 business hours.' },
         ],

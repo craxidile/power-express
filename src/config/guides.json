@@ -22,6 +22,7 @@
           {
             "heading": "3. เอกสารและการอนุญาต",
             "body": [
+              "โซลาร์บนหลังคาไม่ต้องขอ รง.4 แต่ต้องขอเชื่อมต่อกับ MEA หรือ PEA และอาจต้องมีใบอนุญาตจาก กกพ. ตามขนาดระบบ ดู [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)",
               "เตรียมเอกสารที่เกี่ยวข้อง เช่น:"
             ],
             "bullets": [
@@ -69,6 +70,7 @@
           {
             "heading": "3. Paperwork and permits",
             "body": [
+              "Rooftop solar needs no factory licence, but MEA or PEA must approve the connection, and some sizes need an ERC licence. See [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview).",
               "Prepare the relevant documents, such as:"
             ],
             "bullets": [
@@ -1205,7 +1207,7 @@
           {
             "heading": "Step 6: Permits and utility connection",
             "body": [
-              "Prepare documents and engage the relevant authorities. See the overview in [Rooftop solar permits in Thailand](guides/rooftop-solar-permits-overview)."
+              "Prepare documents and engage the relevant authorities. See the overview in [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -1438,7 +1440,7 @@
               "Structure and footings cost more than mounting on a roof, so compare cost per unit of energy produced, not just price.",
               "The design must leave room for cars and trucks, with a clearance suited to actual use.",
               "Cable runs from the panels to the electrical room can be longer, so voltage drop and cabling cost need to be considered.",
-              "A construction or modification permit may be needed under the building-control rules. See the overview in [Rooftop solar permits in Thailand](guides/rooftop-solar-permits-overview)."
+              "A construction or modification permit may be needed under the building-control rules. See the overview in [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -5337,7 +5339,7 @@
           {
             "heading": "10. การขออนุญาตและความเสี่ยงล่าช้า",
             "body": [
-              "ใครยื่นขออนุญาต ใครรับความเสี่ยงหากอนุมัติล่าช้าหรือไม่ผ่าน ดู [ขั้นตอนจดแจ้งและขออนุญาต](guides/rooftop-solar-registration-and-permits-step-by-step)"
+              "ใครยื่นขออนุญาต ใครรับความเสี่ยงหากอนุมัติล่าช้าหรือไม่ผ่าน ดู [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview) และ [ขั้นตอนจดแจ้งและขออนุญาต](guides/rooftop-solar-registration-and-permits-step-by-step)"
             ]
           },
           {
@@ -5452,7 +5454,7 @@
           {
             "heading": "10. Permits and delay risk",
             "body": [
-              "Who files permits and who bears the risk if approval is late or refused. See [Registration and permits](guides/rooftop-solar-registration-and-permits-step-by-step)."
+              "Who files permits and who bears the risk if approval is late or refused. See [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview) and [registration and permits step by step](guides/rooftop-solar-registration-and-permits-step-by-step)."
             ]
           },
           {
@@ -7898,7 +7900,7 @@
             "bullets": [
               "ไฟที่ใช้ต่อปี = ค่าไฟต่อเดือน ÷ ค่าไฟเฉลี่ยต่อหน่วย × 12",
               "ค่าไฟเฉลี่ยเริ่มต้นก่อน VAT คือ 3.86 บาทต่อหน่วยสำหรับบิลปี 2569 (ค่าเฉลี่ยงวด ก.ย.-ธ.ค.) และ 4.73 บาทสำหรับบิลตั้งแต่ ม.ค. 2570 แก้เป็นตัวเลขของคุณได้",
-              "ถ้าใช้บิลปี 2569 เราบวกค่า Ft ที่เพิ่ม 0.8711 บาทต่อหน่วยตั้งแต่ ม.ค. 2570 ก่อนคิดเงินที่ประหยัดได้ ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)",
+              "ถ้าใช้บิลปี 2569 เราบวกค่า Ft ที่เพิ่ม 0.8711 บาทต่อหน่วยตั้งแต่ ม.ค. 2570 ก่อนคิดเงินที่ประหยัดได้ ตัวเลขนี้เป็นอัตราที่ประกาศเมื่อ 27 พ.ย. 2569 และ กกพ. กำลังคำนวณใหม่ ถ้าอัตราใหม่ต่ำลง เงินที่ประหยัดได้จะน้อยลงด้วย ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)",
               "สัดส่วนไฟที่ใช้ช่วงแดดออก: กลางวันเป็นหลัก 70% ตลอด 24 ชั่วโมง 40% กลางคืนเป็นหลัก 20%",
               "ออกแบบระบบให้ผลิตประมาณ 80% ของไฟที่ใช้ช่วงกลางวัน เพื่อให้ไฟเกือบทั้งหมดถูกใช้ในโรงงาน",
               "ไฟที่ผลิตได้ 1,250 หน่วยต่อ kWp ต่อปี คิดจากผลผลิตเฉลี่ยต่อวันช่วงล่าสุดของระบบที่ Power Express เดินเครื่องอยู่ แล้วคูณเป็นรายปี ค่าจริงต่างกันตามหน้างานและฤดูกาล",
@@ -7966,7 +7968,7 @@
             "bullets": [
               "Yearly use = monthly bill ÷ average price per unit × 12",
               "The starting price before VAT is THB 3.86 per unit for a 2026 bill (the September to December average) and THB 4.73 for bills from January 2027. Change it to match your bill",
-              "For a 2026 bill, we add the Ft increase of THB 0.8711 per unit from January 2027 before working out the saving. See the [latest factory tariff](guides/factory-electricity-tariff-thailand)",
+              "For a 2026 bill, we add the Ft increase of THB 0.8711 per unit from January 2027 before working out the saving. This is the rate announced on 27 November 2026, which the ERC is recalculating. If the new rate is lower, the saving will be lower too. See the [latest factory tariff](guides/factory-electricity-tariff-thailand)",
               "Share of power used while the sun is up: 70% for daytime sites, 40% for 24-hour sites, 20% for night-time sites",
               "The system is sized to about 80% of daytime use, so nearly all of its power is used on site",
               "Output of 1,250 kWh per kWp a year: the recent average daily output of the systems Power Express operates, multiplied to a full year. Actual output varies by site and season",
@@ -8028,7 +8030,7 @@
     "path": "guides/rooftop-solar-permits-overview",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "text": {
       "th": {
         "title": "กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน: ต้องขออะไรบ้าง",
@@ -8038,7 +8040,7 @@
           {
             "heading": "สรุปกฎที่ใช้กับโซลาร์รูฟท็อปโรงงาน",
             "body": [
-              "ตรวจสอบเมื่อ 22 ธันวาคม 2569"
+              "ตรวจสอบเมื่อ 24 ธันวาคม 2569"
             ],
             "table": {
               "head": [
@@ -8071,6 +8073,40 @@
                   "เชื่อมต่อระบบไฟฟ้า",
                   "ต้องได้รับความเห็นชอบก่อนเดินระบบขนานกับการไฟฟ้า",
                   "MEA หรือ PEA"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "ต้องขออะไรบ้าง แยกตามขนาดระบบ",
+            "body": [
+              "สำหรับโซลาร์บนหลังคาที่ใช้ไฟในโรงงานและเชื่อมต่อกับการไฟฟ้า ทุกขนาดไม่ต้องขอ รง.4 ขนาดในกฎเป็น kVA ซึ่งไม่เท่ากับ kWp ของแผง ให้ผู้ให้บริการยืนยันขนาดที่ใช้ยื่น"
+            ],
+            "table": {
+              "head": [
+                "ขนาดระบบ",
+                "ใบอนุญาตผลิตไฟฟ้า",
+                "พค.2",
+                "เชื่อมต่อ MEA หรือ PEA"
+              ],
+              "rows": [
+                [
+                  "ต่ำกว่า 200 kVA",
+                  "ยกเว้น",
+                  "ไม่ต้องมี",
+                  "ต้องขอ"
+                ],
+                [
+                  "200 ถึงต่ำกว่า 1,000 kVA",
+                  "ยกเว้น แต่ต้องแจ้ง",
+                  "ต้องมี",
+                  "ต้องขอ"
+                ],
+                [
+                  "1,000 kVA ขึ้นไป",
+                  "ต้องขอจาก กกพ.",
+                  "ให้ยืนยันกับ กกพ.",
+                  "ต้องขอ"
                 ]
               ]
             }
@@ -8128,7 +8164,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
             ]
           }
         ],
@@ -8160,7 +8196,7 @@
           {
             "heading": "Thailand’s rooftop solar rules at a glance",
             "body": [
-              "Checked on 22 December 2026."
+              "Checked on 24 December 2026."
             ],
             "table": {
               "head": [
@@ -8193,6 +8229,40 @@
                   "Grid connection",
                   "Approval needed before running in parallel with the grid",
                   "MEA or PEA"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "What you need, by system size",
+            "body": [
+              "This is for rooftop solar that powers your own factory and connects to the grid. No size needs a factory licence. The rules use kVA, which is not the same as the kWp of the panels, so ask your provider to confirm the figure used in the filing."
+            ],
+            "table": {
+              "head": [
+                "System size",
+                "Generation licence",
+                "Por.Kor.2",
+                "MEA or PEA connection"
+              ],
+              "rows": [
+                [
+                  "Below 200 kVA",
+                  "Exempt",
+                  "Not needed",
+                  "Approval needed"
+                ],
+                [
+                  "200 kVA to below 1,000 kVA",
+                  "Exempt, but must be notified",
+                  "Needed",
+                  "Approval needed"
+                ],
+                [
+                  "1,000 kVA and above",
+                  "ERC licence needed",
+                  "Confirm with the ERC",
+                  "Approval needed"
                 ]
               ]
             }
@@ -8250,7 +8320,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
+              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
             ]
           }
         ],
@@ -8281,7 +8351,7 @@
     "path": "guides/private-ppa-complete-guide",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "text": {
       "th": {
         "title": "Private PPA คืออะไร และเลือกผู้ให้บริการสำหรับโรงงานอย่างไร",
@@ -8374,6 +8444,44 @@
             "body": [
               "อัตราต่อหน่วยอาจคงที่ ปรับขึ้นตามที่ตกลง หรืออ้างอิงค่าไฟของการไฟฟ้า ปัจจัยหลักคือขนาดระบบ ลักษณะการใช้ไฟ สภาพหลังคา อายุสัญญา และเครดิตของผู้ซื้อ ดู [อัตราค่าไฟ PPA กำหนดอย่างไร](guides/how-solar-ppa-electricity-rate-is-set-thailand)",
               "เพราะแต่ละหน้างานต่างกัน เราจึงไม่ประกาศส่วนลดตายตัว คุณประมาณขนาดระบบได้เองด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator)"
+            ],
+            "table": {
+              "head": [
+                "รูปแบบราคา",
+                "ทำงานอย่างไร",
+                "สิ่งที่ต้องถาม"
+              ],
+              "rows": [
+                [
+                  "คงที่",
+                  "ราคาต่อหน่วยเท่าเดิมตลอดสัญญา",
+                  "ถ้าค่าไฟการไฟฟ้าลดลง ราคานี้ยังต่ำกว่าหรือไม่"
+                ],
+                [
+                  "ปรับขึ้นตามที่ตกลง",
+                  "ราคาเพิ่มเป็นขั้นตามปี",
+                  "ราคาปีท้าย ๆ ของสัญญาเป็นเท่าไร"
+                ],
+                [
+                  "ส่วนลดจากค่าไฟการไฟฟ้า",
+                  "ราคาขึ้นลงตามค่าไฟการไฟฟ้า",
+                  "อ้างอิงอัตราใด รวมค่า Ft หรือไม่ และปรับเมื่อใด"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "สัญญา Private PPA: ขั้นตอนตั้งแต่ส่งบิลจนเซ็น",
+            "body": [
+              "ดูขั้นตอนครบจนถึงวันเดินระบบที่ [ขั้นตอนโซลาร์รูฟท็อป PPA](guides/rooftop-solar-ppa-process-from-enquiry-to-operation)"
+            ],
+            "bullets": [
+              "1) ส่งบิลค่าไฟ ถ้ามีย้อนหลัง 12 เดือนจะประเมินได้แม่นขึ้น",
+              "2) รับรายงานประเมินและข้อเสนอ ซึ่งบอกขนาดระบบ ไฟที่คาดว่าจะผลิตได้ และเงื่อนไขสัญญา",
+              "3) ให้วิศวกรตรวจหลังคาและห้องไฟฟ้าก่อนตกลงราคาสุดท้าย",
+              "4) ขอตารางราคารายปีตลอดสัญญา แล้วเทียบกับค่าไฟการไฟฟ้า",
+              "5) ให้ฝ่ายกฎหมายและการเงินตรวจร่างสัญญา และขอหนังสือยินยอมจากเจ้าของอาคารหากเป็นโรงงานเช่า",
+              "6) ลงนามโดยผู้มีอำนาจ จากนั้นผู้ให้บริการเริ่มขออนุญาตและติดตั้ง"
             ]
           },
           {
@@ -8393,7 +8501,14 @@
           {
             "heading": "อายุสัญญาและเมื่อสัญญาสิ้นสุด",
             "body": [
-              "สัญญา PPA มักยาวหลายปีถึงมากกว่าสิบปี สัญญาควรระบุทางเลือกเมื่อครบกำหนด เช่น ต่อสัญญา ซื้อระบบ หรือให้ผู้ให้บริการรื้อถอน ดู [เมื่อครบสัญญา PPA](guides/solar-ppa-end-of-term-buyout-ownership)"
+              "สัญญา PPA มักยาวหลายปีถึงมากกว่าสิบปี สัญญาควรระบุทางเลือกเมื่อครบกำหนด เช่น ต่อสัญญา ซื้อระบบ หรือให้ผู้ให้บริการรื้อถอน ดู [เมื่อครบสัญญา PPA](guides/solar-ppa-end-of-term-buyout-ownership)",
+              "สัญญา PPA ของ Power Express กำหนดให้โอนกรรมสิทธิ์ระบบทั้งหมดให้โรงงานเมื่อครบสัญญา รายละเอียดเป็นไปตามสัญญาแต่ละฉบับ"
+            ]
+          },
+          {
+            "heading": "Private PPA ต้องขออนุญาตอะไรบ้าง",
+            "body": [
+              "โซลาร์บนหลังคาที่ใช้ไฟในโรงงานเองไม่ต้องขอ รง.4 แต่ต้องขอเชื่อมต่อกับ MEA หรือ PEA ก่อนเดินระบบ ส่วนใบอนุญาตจาก กกพ. ขึ้นกับขนาดระบบ โดยทั่วไปผู้ให้บริการเป็นผู้ยื่นเอกสาร ดูเกณฑ์ทุกขนาดที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -8418,7 +8533,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
             ]
           }
         ],
@@ -8434,6 +8549,14 @@
           {
             "q": "ใครจ่ายค่าบำรุงรักษา",
             "a": "เป็นไปตามสัญญา โดยปกติผู้ให้บริการดูแลและบำรุงรักษาระบบตลอดอายุสัญญา"
+          },
+          {
+            "q": "Private PPA กับ Solar PPA ต่างกันหรือไม่",
+            "a": "สำหรับโซลาร์บนหลังคาโรงงาน สองคำนี้มักหมายถึงสัญญาแบบเดียวกัน คำว่า Private บอกว่าเป็นสัญญาระหว่างเอกชน ส่วนคำว่า Solar บอกว่าไฟมาจากโซลาร์"
+          },
+          {
+            "q": "เมื่อครบสัญญา ใครเป็นเจ้าของระบบโซลาร์",
+            "a": "สัญญา PPA ของ Power Express กำหนดให้โอนกรรมสิทธิ์ระบบทั้งหมดให้โรงงานเมื่อครบสัญญา ผู้ให้บริการรายอื่นอาจกำหนดต่างกัน จึงควรตรวจสัญญา"
           },
           {
             "q": "จะรู้ได้อย่างไรว่าคุ้มหรือไม่",
@@ -8533,6 +8656,44 @@
             "body": [
               "The rate per unit may be fixed, rise by an agreed amount, or follow the utility tariff. The main factors are system size, load pattern, roof condition, contract length and the buyer’s credit. See [how a PPA rate is set](guides/how-solar-ppa-electricity-rate-is-set-thailand).",
               "Every site differs, so we do not publish a fixed discount. You can estimate a system size yourself with the [solar calculator](solar-savings-calculator)."
+            ],
+            "table": {
+              "head": [
+                "Type of rate",
+                "How it works",
+                "What to ask"
+              ],
+              "rows": [
+                [
+                  "Fixed",
+                  "The price per unit stays the same for the whole term",
+                  "Is it still lower if the utility tariff falls?"
+                ],
+                [
+                  "Agreed increases",
+                  "The price rises in steps over the years",
+                  "What is the price in the final years?"
+                ],
+                [
+                  "Discount to the utility tariff",
+                  "The price moves with the utility tariff",
+                  "Which tariff is used, does it include the Ft, and when does it change?"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "How to sign a private PPA, step by step",
+            "body": [
+              "For every stage up to the day the system starts, see [the solar PPA process](guides/rooftop-solar-ppa-process-from-enquiry-to-operation)."
+            ],
+            "bullets": [
+              "1) Send your electricity bill. Twelve months of bills give a more accurate estimate",
+              "2) Receive the assessment and offer, with the system size, expected output and contract terms",
+              "3) Have an engineer check the roof and electrical room before the final price is agreed",
+              "4) Ask for a year-by-year price table and compare it with the utility tariff",
+              "5) Have your legal and finance teams review the draft. If you lease the building, get the landlord’s written consent",
+              "6) An authorised signatory signs. The provider then starts on permits and installation"
             ]
           },
           {
@@ -8552,7 +8713,14 @@
           {
             "heading": "Contract term, and what happens at the end",
             "body": [
-              "PPAs usually run from several years to more than ten. The contract should state your options at the end, such as renewing, buying the system or having the provider remove it. See [the end of a PPA](guides/solar-ppa-end-of-term-buyout-ownership)."
+              "PPAs usually run from several years to more than ten. The contract should state your options at the end, such as renewing, buying the system or having the provider remove it. See [the end of a PPA](guides/solar-ppa-end-of-term-buyout-ownership).",
+              "The Power Express PPA transfers full ownership of the system to the factory at the end of the term. Details follow each contract."
+            ]
+          },
+          {
+            "heading": "Which permits does a private PPA need?",
+            "body": [
+              "Rooftop solar that powers your own factory needs no factory licence, but MEA or PEA must approve the grid connection before it runs. Whether you need an ERC licence depends on system size. The provider normally files the paperwork. For the rule at each size, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -8577,7 +8745,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
+              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
             ]
           }
         ],
@@ -8595,6 +8763,14 @@
             "a": "The contract decides. Normally the provider maintains the system for the whole term."
           },
           {
+            "q": "Is a private PPA the same as a solar PPA?",
+            "a": "For solar on a factory roof, the two names usually mean the same contract. “Private” says it is between private companies. “Solar” says where the power comes from."
+          },
+          {
+            "q": "Who owns the solar system when the PPA ends?",
+            "a": "The Power Express PPA transfers full ownership to the factory at the end of the term. Other providers may do this differently, so check the contract."
+          },
+          {
             "q": "How do I know if it is worth it?",
             "a": "It depends on your bills and your roof. Send us your bill and get a free assessment within 48 business hours."
           }
@@ -8608,7 +8784,7 @@
     "path": "guides/ppa-vs-buy-vs-lease",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "text": {
       "th": {
         "title": "เช่าโซลาร์ PPA หรือซื้อเอง: โรงงานควรเลือกแบบไหน",
@@ -8701,7 +8877,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
             ]
           }
         ],
@@ -8812,7 +8988,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
+              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
             ]
           }
         ],
@@ -8905,6 +9081,58 @@
             ]
           },
           {
+            "heading": "Solar PPA เทียบกับซื้อระบบเอง",
+            "body": [
+              "ดูการเปรียบเทียบที่รวมแบบเช่าด้วยที่ [เช่า PPA หรือซื้อเอง](guides/ppa-vs-buy-vs-lease)"
+            ],
+            "table": {
+              "head": [
+                "เรื่อง",
+                "Solar PPA",
+                "ซื้อเอง"
+              ],
+              "rows": [
+                [
+                  "เงินลงทุนก้อนแรก",
+                  "Power Express ลงทุน",
+                  "โรงงานจ่ายทั้งระบบ"
+                ],
+                [
+                  "ค่าใช้จ่ายรายเดือน",
+                  "ค่าไฟตามหน่วยที่ผลิตได้",
+                  "ค่าดูแลและซ่อมระบบ"
+                ],
+                [
+                  "ถ้าผลิตไฟได้น้อย",
+                  "จ่ายน้อยลง เว้นแต่สัญญามีขั้นต่ำ",
+                  "โรงงานรับผลทั้งหมด"
+                ],
+                [
+                  "การดูแลระบบ",
+                  "Power Express ดูแล",
+                  "โรงงานดูแลหรือจ้างผู้รับเหมา"
+                ],
+                [
+                  "เจ้าของระบบ",
+                  "โอนให้โรงงานเมื่อครบสัญญา",
+                  "โรงงานตั้งแต่วันแรก"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "ราคาไฟใน Solar PPA คิดอย่างไร",
+            "body": [
+              "ราคาต่อหน่วยขึ้นกับขนาดระบบ การใช้ไฟกลางวัน สภาพหลังคา และอายุสัญญา ขอตารางราคารายปีเพื่อเทียบกับค่าไฟการไฟฟ้าได้ก่อนตัดสินใจ อ่าน [อัตราค่าไฟ PPA กำหนดอย่างไร](guides/how-solar-ppa-electricity-rate-is-set-thailand) และ [Private PPA คืออะไร](guides/private-ppa-complete-guide)"
+            ]
+          },
+          {
+            "heading": "ใบอนุญาตที่ต้องใช้",
+            "body": [
+              "เราดำเนินการเรื่องใบอนุญาตและการเชื่อมต่อการไฟฟ้า โรงงานเตรียมข้อมูลและลงนามเอกสาร สิ่งที่ต้องขอขึ้นกับขนาดระบบ ดู [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
+            ]
+          },
+          {
             "heading": "ต้องใช้ระบบขนาดเท่าไร",
             "body": [
               "ตัวอย่าง: โรงงานที่จ่ายค่าไฟเดือนละ 500,000 บาท และใช้ไฟกลางวันเป็นหลัก อาจเหมาะกับระบบประมาณ 700 kWp ซึ่งใช้หลังคาประมาณ 4,200 ตารางเมตร ตัวเลขนี้เป็นการประมาณเบื้องต้น ลองใส่ค่าไฟของคุณใน [เครื่องคำนวณโซลาร์](solar-savings-calculator)"
@@ -8930,6 +9158,10 @@
           {
             "q": "ใครดูแลระบบหลังติดตั้ง",
             "a": "ผู้ให้บริการดูแลและบำรุงรักษาระบบตลอดอายุสัญญา ตามขอบเขตที่ระบุในสัญญา"
+          },
+          {
+            "q": "เมื่อครบสัญญา ระบบเป็นของใคร",
+            "a": "สัญญา PPA ของเรากำหนดให้โอนกรรมสิทธิ์ระบบทั้งหมดให้โรงงานเมื่อครบสัญญา รายละเอียดเป็นไปตามสัญญาแต่ละฉบับ"
           },
           {
             "q": "โรงงานขนาดเล็กทำ Solar PPA ได้หรือไม่",
@@ -9008,6 +9240,58 @@
             ]
           },
           {
+            "heading": "Solar PPA compared with buying the system",
+            "body": [
+              "For a comparison that includes leasing, see [solar lease vs PPA vs buying](guides/ppa-vs-buy-vs-lease)."
+            ],
+            "table": {
+              "head": [
+                "Subject",
+                "Solar PPA",
+                "Buying"
+              ],
+              "rows": [
+                [
+                  "Upfront cost",
+                  "Power Express pays",
+                  "The factory pays for the whole system"
+                ],
+                [
+                  "Regular cost",
+                  "The units the system produces",
+                  "Upkeep and repairs"
+                ],
+                [
+                  "If output is low",
+                  "You pay less, unless the contract has a minimum",
+                  "The factory carries it all"
+                ],
+                [
+                  "Maintenance",
+                  "Power Express",
+                  "The factory or its contractor"
+                ],
+                [
+                  "Ownership",
+                  "Transfers to the factory at the end of the term",
+                  "The factory from day one"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "How the solar PPA rate is set",
+            "body": [
+              "The price per unit depends on system size, daytime use, roof condition and contract length. You can ask for a year-by-year price table to compare with the utility tariff before you decide. Read [how a PPA rate is set](guides/how-solar-ppa-electricity-rate-is-set-thailand) and [how a private PPA works in Thailand](guides/private-ppa-complete-guide)."
+            ]
+          },
+          {
+            "heading": "Permits you need",
+            "body": [
+              "We handle the permits and the utility connection. You supply information and sign the documents. What is needed depends on system size. See [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
+            ]
+          },
+          {
             "heading": "What size of system do you need?",
             "body": [
               "As an example, a factory with a THB 500,000 monthly bill and mostly daytime use might suit about 700 kWp, which needs around 4,200 square metres of roof. This is a first estimate. Try your own bill in the [solar calculator](solar-savings-calculator)."
@@ -9035,6 +9319,10 @@
             "a": "The provider operates and maintains it for the contract term, within the scope set out in the contract."
           },
           {
+            "q": "Who owns the system when the contract ends?",
+            "a": "Our PPA transfers full ownership of the system to the factory at the end of the term. Details follow each contract."
+          },
+          {
             "q": "Can a small factory use a solar PPA?",
             "a": "Yes, if it uses enough power in the daytime and the roof is suitable. Our projects start at about 50 kW."
           },
@@ -9052,7 +9340,7 @@
     "path": "guides/factory-electricity-tariff-thailand",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "hero": {
       "project": 16,
       "index": 3,
@@ -9063,12 +9351,19 @@
     },
     "text": {
       "th": {
-        "title": "ค่าไฟโรงงาน ม.ค.-เม.ย. 2570: Ft ขึ้นเป็น 103.34 สตางค์",
-        "description": "ค่าไฟโรงงานงวด ม.ค.-เม.ย. 2570: ค่า Ft ขึ้นจาก 16.23 เป็น 103.34 สตางค์ต่อหน่วย ค่าไฟเฉลี่ย 4.73 บาท ดูผลต่อบิลและสิ่งที่โรงงานทำได้",
-        "intro": "ตั้งแต่มกราคม 2570 ค่า Ft ของโรงงานขนาดกลางและขนาดใหญ่ขึ้นจาก 16.23 เป็น 103.34 สตางค์ต่อหน่วย หรือเพิ่ม 0.87 บาททุกหน่วยที่ซื้อจากการไฟฟ้า ค่าไฟเฉลี่ยของกลุ่มนี้อยู่ที่ 4.73 บาทต่อหน่วยก่อน VAT โรงงานที่ใช้ไฟเดือนละ 100,000 หน่วยจะจ่ายเพิ่มประมาณ 87,000 บาทต่อเดือน",
+        "title": "ค่าไฟโรงงาน ม.ค.-เม.ย. 2570: กกพ. กำลังคำนวณ Ft ใหม่",
+        "description": "ค่าไฟโรงงานงวด ม.ค.-เม.ย. 2570 อยู่ระหว่างคำนวณใหม่ อัตราที่ประกาศไว้เดิมคือค่า Ft 103.34 สตางค์ ค่าไฟเฉลี่ย 4.73 บาทต่อหน่วย ดูผลต่อบิลโรงงาน",
+        "intro": "ค่าไฟโรงงานงวดมกราคมถึงเมษายน 2570 กำลังถูกคำนวณใหม่ เมื่อ 23 ธันวาคม 2569 กพช. ให้ กกพ. ทบทวนอัตราที่ประกาศไว้ ซึ่งขึ้นค่า Ft ของโรงงานขนาดกลางและใหญ่จาก 16.23 เป็น 103.34 สตางค์ต่อหน่วย และทำให้ค่าไฟเฉลี่ยอยู่ที่ 4.73 บาทต่อหน่วยก่อน VAT คาดว่าอัตราใหม่จะประกาศภายในครึ่งแรกของเดือนมกราคม 2570",
         "sections": [
           {
-            "heading": "ค่า Ft และค่าไฟเฉลี่ย ม.ค.-เม.ย. 2570",
+            "heading": "ล่าสุด: กพช. ให้คำนวณค่าไฟอุตสาหกรรมใหม่",
+            "body": [
+              "การประชุมเมื่อ 23 ธันวาคม 2569 มีมติให้ กกพ. คำนวณค่า Ft งวด ม.ค.-เม.ย. 2570 ใหม่ด้วยราคาพลังงานปัจจุบัน หลังภาคอุตสาหกรรมกังวลเรื่องต้นทุน [กรุงเทพธุรกิจ](https://www.bangkokbiznews.com/economics/1265965) รายงานว่าอัตรามีแนวโน้มลดลงจาก 4.73 บาทต่อหน่วย และ [ไทยโพสต์](https://www.thaipost.net/economy-news/1133971/) รายงานว่าจะชัดเจนก่อนออกบิลเดือนมกราคม",
+              "ณ วันที่ 24 ธันวาคม 2569 เรายังไม่พบตัวเลขใหม่จาก กกพ. ตัวเลขด้านล่างคืออัตราเดิมที่ประกาศเมื่อ 27 พฤศจิกายน ใช้เป็นกรณีสูงสำหรับวางงบไปก่อนได้"
+            ]
+          },
+          {
+            "heading": "ค่า Ft และค่าไฟเฉลี่ย ม.ค.-เม.ย. 2570 ตามประกาศเดิม",
             "body": [
               "กกพ. อนุมัติค่า Ft แบบสองอัตราเมื่อ 27 พฤศจิกายน 2569 ตาม [ข่าวของ กกพ.](https://www.erc.or.th/th/news-release/3532) และ [ประกาศของ MEA](https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570) ตัวเลขทั้งหมดยังไม่รวม VAT"
             ],
@@ -9191,7 +9486,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก",
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก",
               "ค่าไฟเฉลี่ยเป็นค่าเฉลี่ยของผู้ใช้ไฟทั้งกลุ่ม ค่าไฟจริงของโรงงานขึ้นกับประเภทผู้ใช้ไฟ แรงดัน และช่วงเวลาที่ใช้ไฟ"
             ]
           }
@@ -9199,26 +9494,33 @@
         "faq": [
           {
             "q": "ค่า Ft โรงงานงวด ม.ค.-เม.ย. 2570 เท่าไร",
-            "a": "103.34 สตางค์ต่อหน่วยก่อน VAT เพิ่มจาก 16.23 สตางค์ ใช้กับผู้ใช้ไฟทุกประเภทยกเว้นบ้าน กิจการขนาดเล็ก และสูบน้ำเพื่อการเกษตร"
+            "a": "อัตราที่ประกาศเมื่อ 27 พฤศจิกายน 2569 คือ 103.34 สตางค์ต่อหน่วยก่อน VAT เพิ่มจาก 16.23 สตางค์ แต่ กพช. ให้ กกพ. คำนวณใหม่เมื่อ 23 ธันวาคม 2569 คาดว่าจะประกาศภายในครึ่งแรกของเดือนมกราคม 2570"
           },
           {
             "q": "ค่าไฟโรงงานขึ้นกี่บาทต่อหน่วย",
-            "a": "ค่า Ft เพิ่ม 0.8711 บาทต่อหน่วยก่อน VAT โรงงานที่ใช้ไฟเดือนละ 100,000 หน่วยจ่ายเพิ่มประมาณ 87,000 บาทต่อเดือน"
+            "a": "ตามประกาศเดิม ค่า Ft เพิ่ม 0.8711 บาทต่อหน่วยก่อน VAT โรงงานที่ใช้ไฟเดือนละ 100,000 หน่วยจะจ่ายเพิ่มประมาณ 87,000 บาทต่อเดือน ตัวเลขนี้อาจเปลี่ยนเมื่อ กกพ. ประกาศอัตราใหม่"
           },
           {
             "q": "งวด พ.ค.-ส.ค. 2570 ค่าไฟจะเป็นเท่าไร",
-            "a": "ณ วันที่ 22 ธันวาคม 2569 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน"
+            "a": "ณ วันที่ 24 ธันวาคม 2569 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน"
           }
         ],
         "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
       },
       "en": {
-        "title": "Thailand Factory Electricity Tariff 2027: Ft Rises in January",
-        "description": "Thailand’s factory electricity cost for Jan-Apr 2027: the Ft charge rises from 16.23 to 103.34 satang a unit and the average is THB 4.73. See the effect on your bill.",
-        "intro": "From January 2027 the Ft charge for medium and large factories in Thailand rises from 16.23 to 103.34 satang per unit. That adds THB 0.87 to every unit bought from the grid. The average for this group is THB 4.73 per unit before VAT. A factory using 100,000 units a month will pay about THB 87,000 more each month.",
+        "title": "Thailand Factory Electricity Tariff 2027: Ft Under Review",
+        "description": "Thailand’s factory tariff for Jan-Apr 2027 is being recalculated. The rate first announced: Ft of 103.34 satang and an average of THB 4.73 a unit. See the effect.",
+        "intro": "Thailand’s factory electricity tariff for January to April 2027 is being recalculated. On 23 December 2026 the National Energy Policy Council told the regulator (ERC) to review the announced rate, which raised the Ft charge for medium and large factories from 16.23 to 103.34 satang per unit and put their average at THB 4.73 per unit before VAT. A new rate is expected in the first half of January 2027.",
         "sections": [
           {
-            "heading": "Ft and average tariff for January to April 2027",
+            "heading": "Latest: the industrial tariff is being recalculated",
+            "body": [
+              "At its meeting on 23 December 2026 the council told the ERC to recalculate the Ft for January to April 2027 using current energy prices, after industry raised concerns about cost. [Krungthep Turakij](https://www.bangkokbiznews.com/economics/1265965) reports that the rate is likely to come down from THB 4.73 per unit, and [Thai Post](https://www.thaipost.net/economy-news/1133971/) reports that it should be clear before January bills go out (both in Thai).",
+              "We had found no new figure from the ERC by 24 December 2026. The figures below are the rate announced on 27 November. You can use them as the high case in your budget for now."
+            ]
+          },
+          {
+            "heading": "Ft and average tariff for January to April 2027, as first announced",
             "body": [
               "The Energy Regulatory Commission (ERC) approved two Ft rates on 27 November 2026, according to the [ERC news release](https://www.erc.or.th/th/news-release/3532) and the [MEA notice](https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570) (both in Thai). All figures are before VAT."
             ],
@@ -9341,7 +9643,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill.",
+              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill.",
               "The average tariff covers a whole group of users. Your own cost depends on customer type, voltage and when you use power."
             ]
           }
@@ -9349,15 +9651,15 @@
         "faq": [
           {
             "q": "What is the Ft charge for factories in January to April 2027?",
-            "a": "103.34 satang per unit before VAT, up from 16.23. It applies to all customer types except homes, small businesses and farm water pumping."
+            "a": "The rate announced on 27 November 2026 is 103.34 satang per unit before VAT, up from 16.23. On 23 December 2026 the ERC was told to recalculate it, and a new rate is expected in the first half of January 2027."
           },
           {
             "q": "How much does electricity rise for Thai factories in 2027?",
-            "a": "The Ft adds THB 0.8711 per unit before VAT. A factory using 100,000 units a month pays about THB 87,000 more each month."
+            "a": "Under the rate first announced, the Ft adds THB 0.8711 per unit before VAT, or about THB 87,000 a month for a factory using 100,000 units. This may change when the ERC announces the new rate."
           },
           {
             "q": "What will the tariff be for May to August 2027?",
-            "a": "We had found no announcement by 22 December 2026. The ERC reviews the Ft every four months."
+            "a": "We had found no announcement by 24 December 2026. The ERC reviews the Ft every four months."
           }
         ],
         "cta": "Send your bill, get a free assessment"
@@ -9369,12 +9671,12 @@
     "path": "guides/ft-electricity-tariff-explained",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-22",
+    "updated": "2026-12-24",
     "text": {
       "th": {
         "title": "ค่า Ft คืออะไร และทำไมค่าไฟโรงงานจึงขึ้นในปี 2570",
-        "description": "ค่า Ft คือส่วนของค่าไฟที่ปรับตามต้นทุนเชื้อเพลิง ทบทวนทุก 4 เดือน งวด ม.ค.-เม.ย. 2570 โรงงานจ่าย 103.34 สตางค์ต่อหน่วย ดูวิธีคิดและผลต่อบิล",
-        "intro": "ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) คือส่วนของค่าไฟที่ขึ้นลงตามต้นทุนเชื้อเพลิงและค่าซื้อไฟ กกพ. ทบทวนทุกสี่เดือน งวดมกราคมถึงเมษายน 2570 โรงงานขนาดกลางและใหญ่จ่าย 103.34 สตางค์ต่อหน่วย ส่วนบ้านและกิจการขนาดเล็กจ่าย 16.23 สตางค์ต่อหน่วย (ก่อน VAT)",
+        "description": "ค่า Ft คือส่วนของค่าไฟที่ปรับตามต้นทุนเชื้อเพลิง ทบทวนทุก 4 เดือน งวด ม.ค.-เม.ย. 2570 ของโรงงานกำลังคำนวณใหม่ ดูวิธีคิดและผลต่อบิล",
+        "intro": "ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) คือส่วนของค่าไฟที่ขึ้นลงตามต้นทุนเชื้อเพลิงและค่าซื้อไฟ กกพ. ทบทวนทุกสี่เดือน งวดมกราคมถึงเมษายน 2570 ประกาศไว้ที่ 103.34 สตางค์ต่อหน่วยสำหรับโรงงานขนาดกลางและใหญ่ และ 16.23 สตางค์สำหรับบ้านและกิจการขนาดเล็ก (ก่อน VAT) แต่ กกพ. กำลังคำนวณใหม่",
         "sections": [
           {
             "heading": "ค่า Ft คืออะไร",
@@ -9410,7 +9712,7 @@
           {
             "heading": "วิธีคิดค่า Ft ในบิล",
             "body": [
-              "ค่า Ft = จำนวนหน่วยที่ใช้ × อัตรา Ft ตัวอย่าง: โรงงานใช้ไฟ 100,000 หน่วยต่อเดือน ค่า Ft งวด ม.ค.-เม.ย. 2570 คือ 100,000 × 1.0334 = 103,340 บาท จากเดิม 16,230 บาท เพิ่มขึ้น 87,110 บาทต่อเดือนก่อน VAT"
+              "ค่า Ft = จำนวนหน่วยที่ใช้ × อัตรา Ft ตัวอย่าง: โรงงานใช้ไฟ 100,000 หน่วยต่อเดือน ค่า Ft งวด ม.ค.-เม.ย. 2570 ตามอัตราที่ประกาศเดิมคือ 100,000 × 1.0334 = 103,340 บาท จากเดิม 16,230 บาท เพิ่มขึ้น 87,110 บาทต่อเดือนก่อน VAT"
             ]
           },
           {
@@ -9444,14 +9746,14 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 22 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก"
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก"
             ]
           }
         ],
         "faq": [
           {
             "q": "ค่า Ft งวด ม.ค.-เม.ย. 2570 เท่าไร",
-            "a": "โรงงานขนาดกลางและใหญ่ 103.34 สตางค์ต่อหน่วย บ้าน กิจการขนาดเล็ก และสูบน้ำเพื่อการเกษตร 16.23 สตางค์ต่อหน่วย ก่อน VAT"
+            "a": "อัตราที่ประกาศเมื่อ 27 พฤศจิกายน 2569 คือ 103.34 สตางค์ต่อหน่วยสำหรับโรงงานขนาดกลางและใหญ่ และ 16.23 สตางค์สำหรับบ้าน กิจการขนาดเล็ก และสูบน้ำเพื่อการเกษตร (ก่อน VAT) กกพ. กำลังคำนวณใหม่ตามมติ กพช. เมื่อ 23 ธันวาคม 2569"
           },
           {
             "q": "ค่า Ft ปรับบ่อยแค่ไหน",
@@ -9466,8 +9768,8 @@
       },
       "en": {
         "title": "What Is the Ft Charge, and Why Do Factory Power Bills Change?",
-        "description": "The Ft charge is the part of a Thai power bill that moves with fuel costs. For Jan-Apr 2027 factories pay 103.34 satang a unit. See how it works on your bill.",
-        "intro": "The Ft charge (automatic tariff adjustment) is the part of a Thai electricity bill that moves with fuel and power-purchase costs. The regulator reviews it every four months. For January to April 2027, medium and large factories pay 103.34 satang per unit, while homes and small businesses pay 16.23 satang (before VAT).",
+        "description": "The Ft charge is the part of a Thai power bill that moves with fuel costs. The factory rate for Jan-Apr 2027 is being recalculated. See how it works on your bill.",
+        "intro": "The Ft charge (automatic tariff adjustment) is the part of a Thai electricity bill that moves with fuel and power-purchase costs. The regulator reviews it every four months. For January to April 2027 it was set at 103.34 satang per unit for medium and large factories and 16.23 satang for homes and small businesses (before VAT), but the ERC is now recalculating it.",
         "sections": [
           {
             "heading": "What Ft is",
@@ -9503,7 +9805,7 @@
           {
             "heading": "How to work out the Ft on your bill",
             "body": [
-              "Ft charge = units used × Ft rate. For example, a factory using 100,000 units a month pays 100,000 × 1.0334 = THB 103,340 in Ft for January to April 2027. It paid THB 16,230 before, so the increase is THB 87,110 a month before VAT."
+              "Ft charge = units used × Ft rate. For example, at the rate first announced for January to April 2027, a factory using 100,000 units a month pays 100,000 × 1.0334 = THB 103,340 in Ft. It paid THB 16,230 before, so the increase is THB 87,110 a month before VAT."
             ]
           },
           {
@@ -9537,14 +9839,14 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 22 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill."
+              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill."
             ]
           }
         ],
         "faq": [
           {
             "q": "What is the Ft rate for January to April 2027?",
-            "a": "Medium and large factories pay 103.34 satang per unit. Homes, small businesses and farm water pumping pay 16.23 satang. Both are before VAT."
+            "a": "The rates announced on 27 November 2026 are 103.34 satang per unit for medium and large factories, and 16.23 satang for homes, small businesses and farm water pumping (before VAT). The ERC is recalculating them after a council decision on 23 December 2026."
           },
           {
             "q": "How often does Ft change?",
@@ -10846,7 +11148,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -10875,7 +11178,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -10915,7 +11219,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -10944,7 +11249,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -10984,7 +11290,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11013,7 +11320,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11053,7 +11361,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11082,7 +11391,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11122,7 +11432,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11151,7 +11462,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11191,7 +11503,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11220,7 +11533,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11260,7 +11574,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11289,7 +11604,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11330,7 +11646,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11359,7 +11676,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11399,7 +11717,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11428,7 +11747,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11468,7 +11788,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11497,7 +11818,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11537,7 +11859,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11566,7 +11889,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11606,7 +11930,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11635,7 +11960,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11675,7 +12001,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11704,7 +12031,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11744,7 +12072,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11773,7 +12102,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {
@@ -11814,7 +12144,8 @@
           {
             "heading": "ขั้นตอนการเชื่อมต่อและอนุญาต",
             "body": [
-              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา"
+              "การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา",
+              "ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)"
             ]
           },
           {
@@ -11843,7 +12174,8 @@
           {
             "heading": "Grid connection and permits",
             "body": [
-              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract."
+              "Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.",
+              "For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview)."
             ]
           },
           {

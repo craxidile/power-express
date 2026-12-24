@@ -143,7 +143,7 @@ const areaPage = ([slug, thN, enN, kind, match]) => {
         description: `บริการโซลาร์รูฟท็อป PPA สำหรับโรงงานและธุรกิจใน${isEstate ? '' : 'จังหวัด'}${thN} พร้อมตัวอย่างโครงการที่ติดตั้งแล้วและวิธีขอรับรายงานประเมินฟรี`,
         intro: `Power Express ให้บริการโซลาร์รูฟท็อปแบบ PPA สำหรับโรงงานและธุรกิจใน${isEstate ? '' : 'จังหวัด'}${thN} ผู้ให้บริการลงทุนติดตั้งและดูแลระบบ ลูกค้าจ่ายเฉพาะค่าไฟที่ใช้จริงตามสัญญา`,
         sections: [
-          { heading: 'ขั้นตอนการเชื่อมต่อและอนุญาต', body: ['การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา'] },
+          { heading: 'ขั้นตอนการเชื่อมต่อและอนุญาต', body: ['การติดตั้งต้องประสานกับการไฟฟ้าในพื้นที่ (กฟน. หรือ กฟภ. ตามที่ตั้งของโรงงาน) และหน่วยงานที่เกี่ยวข้อง ทีมงานดูแลขั้นตอนเหล่านี้ให้ตามขอบเขตที่ตกลงในสัญญา', 'ดูว่าระบบแต่ละขนาดต้องขออะไรที่ [กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน](guides/rooftop-solar-permits-overview)'] },
           { heading: 'สิ่งที่ต้องเตรียมเพื่อประเมิน', body: [], bullets: ['บิลค่าไฟย้อนหลังอย่างน้อย 12 เดือน', 'ข้อมูลพื้นที่และโครงสร้างหลังคา', 'เอกสารกรรมสิทธิ์อาคารหรือสัญญาเช่า'] },
         ],
         faq: [
@@ -156,7 +156,7 @@ const areaPage = ([slug, thN, enN, kind, match]) => {
         description: `Rooftop solar PPA for factories and businesses in ${enN}, with examples of installed projects and how to get a free assessment.`,
         intro: `Power Express provides rooftop solar PPA for factories and businesses in ${enN}. We fund, install and maintain the system and you pay only for the electricity it produces under the contract.`,
         sections: [
-          { heading: 'Grid connection and permits', body: ['Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.'] },
+          { heading: 'Grid connection and permits', body: ['Installation is coordinated with the local utility (MEA or PEA, depending on the site) and the relevant authorities. Our team handles these steps within the scope agreed in the contract.', 'For what each system size needs, see [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview).'] },
           { heading: 'What to prepare for an assessment', body: [], bullets: ['at least 12 months of electricity bills', 'roof area and structure details', 'proof of building ownership or the lease'] },
         ],
         faq: [
