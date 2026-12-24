@@ -414,7 +414,7 @@ const filmLd = (l) => ({
   name: homeExtra[l].film.name,
   description: homeExtra[l].film.lead,
   thumbnailUrl: [`${siteUrl}/img/film/roof-poster-v1.jpg`],
-  contentUrl: `${siteUrl}/img/film/roof-film-v1.mp4`,
+  contentUrl: `${siteUrl}/img/film/roof-film-v2.mp4`,
   uploadDate: '2026-12-24T12:00:00+07:00',
   duration: 'PT30S',
   inLanguage: 'th',
@@ -423,7 +423,7 @@ const filmLd = (l) => ({
 const homeExtraHtml = (l) => {
   const x = homeExtra[l];
   return (
-    `<section><h2>${esc(x.film.title)}</h2><p>${esc(x.film.lead)}</p><p>${esc(x.film.note)}</p><p><a href="${siteUrl}/img/film/roof-film-v1.mp4">${esc(x.film.name)}</a></p></section>` +
+    `<section><h2>${esc(x.film.title)}</h2><p>${esc(x.film.lead)}</p><p>${esc(x.film.note)}</p><p><a href="${siteUrl}/img/film/roof-film-v2.mp4">${esc(x.film.name)}</a></p></section>` +
     `<section><h2>${esc(x.howTitle)}</h2><p>${esc(x.howLead)}</p><ol>${x.steps.map(([t, b]) => `<li><strong>${esc(t)}</strong>: ${esc(b)}</li>`).join('')}</ol></section>` +
     `<section><h2>${esc(x.compareTitle)}</h2><table><thead><tr>${x.compareHead.map((h) => `<th scope="col">${esc(h)}</th>`).join('')}</tr></thead><tbody>${x.compare
       .map(([a, b, c]) => `<tr><th scope="row">${esc(a)}</th><td>${esc(b)}</td><td>${esc(c)}</td></tr>`)

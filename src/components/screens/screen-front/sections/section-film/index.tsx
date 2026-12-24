@@ -65,7 +65,7 @@ const SectionFilm = () => {
     if (!v) return;
     const phone = media(PHONE);
     if (!v.getAttribute('src'))
-      v.src = `${DIR}/roof-film${phone ? '-phone' : ''}-v1.mp4`;
+      v.src = `${DIR}/roof-film${phone ? '-phone' : ''}-v2.mp4`;
     v.currentTime = 0;
     v.play().catch(() => undefined);
     v.focus({ preventScroll: true });
