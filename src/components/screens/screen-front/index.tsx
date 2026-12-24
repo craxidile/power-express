@@ -5,6 +5,7 @@ import { useVmScreenFront } from '../../../stores/vm-screen-front';
 import SectionSlogan from './sections/section-slogan';
 import SectionBenefits from './sections/section-benefits';
 import SectionBusiness from './sections/section-business';
+import SectionFilm from './sections/section-film';
 import SectionHow from './sections/section-how';
 import SectionIndustries from './sections/section-industries';
 import SectionFaq from './sections/section-faq';
@@ -57,6 +58,7 @@ const ScreenFront = (): ReactElement => {
       {loading || (
         <>
           <SectionBenefits />
+          <SectionFilm />
           <SectionHow />
           <SectionProjects />
           <SectionPartners partners={partners} />

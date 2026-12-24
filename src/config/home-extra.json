@@ -1,6 +1,19 @@
 {
   "_note": "Home page explainer, comparison table and FAQ. Shared by the React home page and scripts/prerender.js (which also builds the FAQPage data from it). State only facts already published elsewhere on the site. FAQ items: [question, answer, link path, link label].",
   "th": {
+    "film": {
+      "title": "หลังคาโรงงานของคุณ ว่างงานมากี่ปีแล้ว?",
+      "lead": "หนังโฆษณา 30 วินาทีของ Power Express เล่าเรื่องหลังคาโรงงานที่ว่างงานมานาน จนได้งานใหม่เป็นผู้ผลิตไฟฟ้าจากแสงอาทิตย์ เราลงทุนและดูแลระบบให้ คุณจ่ายค่าไฟในราคาที่ถูกลง*",
+      "note": "*ขึ้นอยู่กับสภาพหน้างานและข้อตกลงที่ทำร่วมกับลูกค้า",
+      "play": "ชมใน 30 วินาที",
+      "playLabel": "เล่นวิดีโอ รับสมัครหลังคาโรงงาน 30 วินาที มีเสียง",
+      "pause": "หยุดภาพเคลื่อนไหว",
+      "resume": "เล่นภาพเคลื่อนไหว",
+      "replay": "ดูอีกครั้ง",
+      "cta": "ประเมินหลังคาฟรี",
+      "alt": "บัตรพนักงานของหลังคาโรงงาน ตำแหน่งผู้ผลิตไฟฟ้าจากแสงอาทิตย์ ประทับตราเข้างานแล้ว",
+      "name": "รับสมัครหลังคาโรงงาน: หนังโฆษณา Power Express 30 วินาที"
+    },
     "heroSecondary": "ดูผลงานจริง",
     "howTitle": "โซลาร์รูฟท็อป PPA ทำงานอย่างไร",
     "howLead": "PPA (Power Purchase Agreement) คือสัญญาซื้อขายไฟฟ้า เราลงทุนติดตั้งระบบโซลาร์บนหลังคาของคุณ คุณจ่ายเฉพาะค่าไฟโซลาร์ตามอัตราในสัญญา และได้เป็นเจ้าของระบบเมื่อครบสัญญา",
@@ -48,6 +61,19 @@
     "footerReg": "เลขทะเบียนนิติบุคคล"
   },
   "en": {
+    "film": {
+      "title": "How long has your factory roof been out of work?",
+      "lead": "Our 30-second film about a factory roof that finally gets a job: producing electricity from sunlight. We invest in the system and look after it. You pay less for electricity.* Thai audio with English subtitles.",
+      "note": "*Subject to site conditions and the agreement with each customer.",
+      "play": "Watch in 30 seconds",
+      "playLabel": "Play the 30-second film, Now hiring: factory roofs, with sound",
+      "pause": "Pause the moving preview",
+      "resume": "Play the moving preview",
+      "replay": "Watch again",
+      "cta": "Get a free roof assessment",
+      "alt": "A staff card for a factory roof, position: solar power producer, stamped as hired",
+      "name": "Now hiring: factory roofs. A 30-second film by Power Express"
+    },
     "heroSecondary": "See real projects",
     "howTitle": "How a rooftop solar PPA works",
     "howLead": "A PPA (power purchase agreement) is a contract to buy electricity. We fund and install the solar system on your roof, you pay only for the solar electricity at the contract rate, and you own the system at the end of the term.",
