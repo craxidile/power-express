@@ -113,7 +113,7 @@ module.exports = [
               'Structure and footings cost more than mounting on a roof, so compare cost per unit of energy produced, not just price.',
               'The design must leave room for cars and trucks, with a clearance suited to actual use.',
               'Cable runs from the panels to the electrical room can be longer, so voltage drop and cabling cost need to be considered.',
-              'A construction or modification permit may be needed under the building-control rules. See the overview in [Rooftop solar permits in Thailand](guides/rooftop-solar-permits-overview).',
+              'A construction or modification permit may be needed under the building-control rules. See the overview in [rooftop solar regulations in Thailand](guides/rooftop-solar-permits-overview).',
             ],
           },
           {

@@ -23,7 +23,7 @@ module.exports = [
             bullets: [
               'ไฟที่ใช้ต่อปี = ค่าไฟต่อเดือน ÷ ค่าไฟเฉลี่ยต่อหน่วย × 12',
               'ค่าไฟเฉลี่ยเริ่มต้นก่อน VAT คือ 3.86 บาทต่อหน่วยสำหรับบิลปี 2569 (ค่าเฉลี่ยงวด ก.ย.-ธ.ค.) และ 4.73 บาทสำหรับบิลตั้งแต่ ม.ค. 2570 แก้เป็นตัวเลขของคุณได้',
-              'ถ้าใช้บิลปี 2569 เราบวกค่า Ft ที่เพิ่ม 0.8711 บาทต่อหน่วยตั้งแต่ ม.ค. 2570 ก่อนคิดเงินที่ประหยัดได้ ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)',
+              'ถ้าใช้บิลปี 2569 เราบวกค่า Ft ที่เพิ่ม 0.8711 บาทต่อหน่วยตั้งแต่ ม.ค. 2570 ก่อนคิดเงินที่ประหยัดได้ ตัวเลขนี้เป็นอัตราที่ประกาศเมื่อ 27 พ.ย. 2569 และ กกพ. กำลังคำนวณใหม่ ถ้าอัตราใหม่ต่ำลง เงินที่ประหยัดได้จะน้อยลงด้วย ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)',
               'สัดส่วนไฟที่ใช้ช่วงแดดออก: กลางวันเป็นหลัก 70% ตลอด 24 ชั่วโมง 40% กลางคืนเป็นหลัก 20%',
               'ออกแบบระบบให้ผลิตประมาณ 80% ของไฟที่ใช้ช่วงกลางวัน เพื่อให้ไฟเกือบทั้งหมดถูกใช้ในโรงงาน',
               'ไฟที่ผลิตได้ 1,250 หน่วยต่อ kWp ต่อปี คิดจากผลผลิตเฉลี่ยต่อวันช่วงล่าสุดของระบบที่ Power Express เดินเครื่องอยู่ แล้วคูณเป็นรายปี ค่าจริงต่างกันตามหน้างานและฤดูกาล',
@@ -74,7 +74,7 @@ module.exports = [
             bullets: [
               'Yearly use = monthly bill ÷ average price per unit × 12',
               'The starting price before VAT is THB 3.86 per unit for a 2026 bill (the September to December average) and THB 4.73 for bills from January 2027. Change it to match your bill',
-              'For a 2026 bill, we add the Ft increase of THB 0.8711 per unit from January 2027 before working out the saving. See the [latest factory tariff](guides/factory-electricity-tariff-thailand)',
+              'For a 2026 bill, we add the Ft increase of THB 0.8711 per unit from January 2027 before working out the saving. This is the rate announced on 27 November 2026, which the ERC is recalculating. If the new rate is lower, the saving will be lower too. See the [latest factory tariff](guides/factory-electricity-tariff-thailand)',
               'Share of power used while the sun is up: 70% for daytime sites, 40% for 24-hour sites, 20% for night-time sites',
               'The system is sized to about 80% of daytime use, so nearly all of its power is used on site',
               'Output of 1,250 kWh per kWp a year: the recent average daily output of the systems Power Express operates, multiplied to a full year. Actual output varies by site and season',

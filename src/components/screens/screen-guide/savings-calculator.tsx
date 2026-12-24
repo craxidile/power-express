@@ -15,7 +15,7 @@ const text = {
     tariffHint: 'ค่าเฉลี่ยของงวดที่เลือก แก้เป็นตัวเลขในบิลของคุณได้',
     period: 'บิลที่ใช้คำนวณ',
     periods: { '2026': 'บิลปี 2569', '2027': 'บิลตั้งแต่ ม.ค. 2570' },
-    rise: 'ตั้งแต่ ม.ค. 2570 ค่า Ft ทำให้บิลเพิ่มประมาณ',
+    rise: 'ตามอัตรา ม.ค. 2570 ที่ประกาศเดิม (กำลังทบทวน) ค่า Ft ทำให้บิลเพิ่มประมาณ',
     riseUnit: 'บาทต่อเดือน',
     riseNote:
       'ถ้าใช้ไฟเท่าเดิม ก่อน VAT สำหรับกิจการขนาดกลางและใหญ่ ไม่รวมกิจการขนาดเล็ก (ประเภทที่ 2)',
@@ -53,7 +53,7 @@ const text = {
       'Average for the period you chose. Replace it with the figure on your bill.',
     period: 'Which bill are you using?',
     periods: { '2026': 'A 2026 bill', '2027': 'January 2027 or later' },
-    rise: 'From January 2027 the Ft charge adds about',
+    rise: 'At the January 2027 rate first announced (now under review), the Ft charge adds about',
     riseUnit: 'THB a month',
     riseNote:
       'At the same power use, before VAT, for medium and large businesses. Small businesses (type 2) are not affected.',
