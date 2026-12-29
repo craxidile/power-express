@@ -1,8 +1,8 @@
 {
-  "_note": "Bundled fallback for the Impact counter. The site reads https://dashboard.powerexpress1980.com/public/impact.json at run time (written nightly by solar-dashboard tools/build_impact.py) and only falls back to these figures if that file cannot be reached. Totals only: no site names or per-site numbers.",
-  "asof": "2026-12-19",
-  "kwh": 16857637,
-  "dailyKwh": 28136,
+  "_note": "Bundled fallback for the Impact counter. The site reads https://dashboard.powerexpress1980.com/public/impact.json at run time (written nightly by solar-dashboard tools/build_impact.py) and only falls back to these figures if that file cannot be reached. Totals only: no site names or per-site numbers. The feed counts only sites past their COD date; see src/utils/portfolio.ts.",
+  "asof": "2026-12-29",
+  "kwh": 17153306,
+  "dailyKwh": 28044,
   "years": [
     [
       2023,
@@ -21,7 +21,7 @@
     ],
     [
       2026,
-      8917369,
+      9213038,
       true
     ]
   ],
@@ -31,7 +31,7 @@
     "tCo2PerCarYear": 2.4,
     "source": "EGAT 2023"
   },
-  "sites": 23,
-  "kWp": 8834.3,
-  "updated": "2026-12-19T13:33:47Z"
+  "sites": 22,
+  "kWp": 8219.6,
+  "updated": "2026-12-29T13:34:41Z"
 }

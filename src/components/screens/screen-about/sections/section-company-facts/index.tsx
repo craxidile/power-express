@@ -40,7 +40,7 @@ const T = {
 const SectionCompanyFacts = () => {
   const { locale = 'th' } = useVmScreen();
   const t = T[locale];
-  const port = portfolioFromImpact(impact.sites, impact.kWp);
+  const port = portfolioFromImpact(impact.sites, impact.kWp, impact.updated);
   const mw = (port.installedKWp / 1000).toFixed(1);
   const rows: [string, React.ReactNode][] = [
     [t.legal, facts.legalName[locale]],

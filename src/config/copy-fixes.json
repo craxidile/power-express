@@ -75,6 +75,12 @@
     }
   },
   "localizations": {
+    "general.total-capacities": {"th": "กำลังการผลิตที่เปิดดำเนินการ (เมกะวัตต์)", "en": "MWp in Operation"},
+    "project-list.no-of-sites": {"th": "โครงการที่เปิดดำเนินการ", "en": "Sites in Operation"},
+    "project-list.total-capacities": {"th": "กำลังการผลิตที่เปิดดำเนินการ", "en": "Capacity in Operation"},
+    "about.qty-output": {"th": "9,000+", "en": "9,000+"},
+    "about.title-output": {"th": "ผลิตไฟฟ้าได้กว่า 9,000 เมกะวัตต์ชั่วโมงในปี 2569", "en": "MWh generated in 2026"},
+    "about.excerpt-output": {"th": "ปริมาณไฟฟ้าสะอาดที่วัดได้จากระบบของเรา", "en": "Clean electricity metered across our systems"},
     "about.caption-established": {
       "th": "ก่อตั้ง"
     },

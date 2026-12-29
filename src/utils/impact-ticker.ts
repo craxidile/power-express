@@ -76,6 +76,7 @@ const animating = () =>
 
 export const snapshot = (now = Date.now()): ImpactSnapshot => {
   const c = liveKwh(data, now);
+  const port = portfolioFromImpact(data.sites, data.kWp, data.updated || data.asof);
   const eHero = ease('hero');
   const eStats = ease('stats');
   const eEq = ease('eq');
@@ -96,10 +97,10 @@ export const snapshot = (now = Date.now()): ImpactSnapshot => {
     cars: rising('cars', Math.floor(carEquivalent(data, c.kwh) * eEq)),
     treesNow: treeEquivalent(data, c.kwh),
     carsNow: carEquivalent(data, c.kwh),
-    sites: Math.round(portfolioFromImpact(data.sites, data.kWp).operatingSites * eStats),
-    mw: Math.round((portfolioFromImpact(data.sites, data.kWp).operatingKWp / 10) * eStats) / 100,
-    installedSites: data.sites,
-    installedMw: Math.round(data.kWp / 10) / 100,
+    sites: Math.round(port.operatingSites * eStats),
+    mw: Math.round((port.operatingKWp / 10) * eStats) / 100,
+    installedSites: port.installedSites,
+    installedMw: Math.round(port.installedKWp / 10) / 100,
     ytd: rising(
       'ytd',
       Math.floor((ytdBase + Math.max(0, c.kwh - data.kwh)) * eYr)
