@@ -52,6 +52,10 @@ const ActivityBoxDetails = (
     [mode]
   );
 
+  // The CMS orange is too faint as small text on the pale background.
+  const readable = (color: string) =>
+    color?.toLowerCase() === '#ff6b35' ? '#C2410C' : color;
+
   const dateAndType = useMemo(() => {
     return (
       <div className="mt-5 gap-x-3 flex flex-row justify-start items-center text-xs lg:text-base uppercase">
@@ -61,7 +65,7 @@ const ActivityBoxDetails = (
         {type && (
           <>
             <div className="self-stretch w-px bg-sep-gray" />
-            <span className="block" style={{ color: type.color }}>
+            <span className="block" style={{ color: readable(type.color) }}>
               {localizedType}
             </span>
           </>

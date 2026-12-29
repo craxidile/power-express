@@ -778,6 +778,16 @@ let bootShared = {};
 let bootHome = {};
 const bootScript = (isHome) =>
   `<script>window.__PE_API__=${JSON.stringify(isHome ? { ...bootShared, ...bootHome } : bootShared).replace(/</g, '\\u003c')}</script>`;
+// The assessment page's opening paragraph, read from the app's own wording (src/config/lead-text.ts)
+// and styled to the same size. If the app drew a larger paragraph than this one, the browser would
+// count the page's main content as appearing only when the scripts have run.
+const assessmentLead = (() => {
+  const ts = require('typescript');
+  const source = fs.readFileSync(path.join(__dirname, '../src/config/lead-text.ts'), 'utf8');
+  const mod = { exports: {} };
+  new Function('module', 'exports', 'require', ts.transpileModule(source, { compilerOptions: { module: ts.ModuleKind.CommonJS } }).outputText)(mod, mod.exports, require);
+  return { th: mod.exports.leadText.th.intro, en: mod.exports.leadText.en.intro };
+})();
 // Inline critical CSS: the prerendered text of inner pages is shown styled (logo bar, readable column,
 // headings, lists) from the first paint, so a direct visit never shows a raw browser-default page
 // while the app loads, and the text can still be the first thing painted (fast LCP).
@@ -786,7 +796,7 @@ const criticalCss =
   '.pe-pre-bar{display:flex;align-items:center;height:72px;padding:0 24px;background:#0f1a12}.pe-pre-bar img{height:44px;width:auto}' +
   'main.pe-pre{max-width:960px;margin:0 auto;padding:40px 24px 80px;line-height:1.7;font-size:17px;overflow-wrap:anywhere}' +
   'main.pe-pre h1{font-size:34px;line-height:1.25;font-weight:600;margin:0 0 20px;color:#111}main.pe-pre h2{font-size:25px;line-height:1.3;font-weight:600;margin:40px 0 12px;color:#111}' +
-  'main.pe-pre h3{font-size:19px;line-height:1.35;font-weight:600;margin:24px 0 8px;color:#111}main.pe-pre p{margin:0 0 14px}main.pe-pre ul,main.pe-pre ol{margin:0 0 16px;padding-left:24px}main.pe-pre li{margin:4px 0}' +
+  'main.pe-pre h3{font-size:19px;line-height:1.35;font-weight:600;margin:24px 0 8px;color:#111}main.pe-pre p{margin:0 0 14px}main.pe-pre p.pe-lead{font-size:18px;line-height:28px}main.pe-pre ul,main.pe-pre ol{margin:0 0 16px;padding-left:24px}main.pe-pre li{margin:4px 0}' +
   'main.pe-pre a{color:#c2410c}main.pe-pre img{max-width:100%;height:auto}main.pe-pre table{border-collapse:collapse;max-width:100%}main.pe-pre td,main.pe-pre th{border:1px solid #e5e7eb;padding:6px 10px;text-align:left}' +
   '.pe-pre-foot{background:#192114;color:#d1d5db;padding:40px 24px;font-size:14px;line-height:1.8}.pe-pre-foot footer{max-width:960px;margin:0 auto}.pe-pre-foot h2{font-size:14px;color:#fff;margin:16px 0 4px}.pe-pre-foot ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:0 18px}.pe-pre-foot a{color:#d1d5db}.pe-pre-foot address{font-style:normal;margin-top:20px}' +
   '@media (max-width:640px){main.pe-pre{padding-top:28px;font-size:16px}main.pe-pre h1{font-size:28px}main.pe-pre h2{font-size:22px}}</style>';
@@ -988,7 +998,7 @@ const writePage = (rel, html) => {
       title: t.assessmentTitle,
       description: t.assessmentIntro,
       extraLd: [bc({ name: t.assessment, url: url(l, 'free-assessment') }), rateFaqLd(l)],
-      bodyHtml: `<h1>${esc(t.assessmentTitle)}</h1><p>${esc(t.assessmentIntro)}</p><p>${esc(t.tel)}: 082-096-6595</p>${rateBoxHtml(l)}${assessmentExtra(l)}`,
+      bodyHtml: `<h1>${esc(t.assessmentTitle)}</h1><p class="pe-lead">${esc(assessmentLead[l])}</p><p>${esc(t.tel)}: 082-096-6595</p>${rateBoxHtml(l)}${assessmentExtra(l)}`,
     });
 
     for (const g of guides) {
