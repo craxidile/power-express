@@ -203,8 +203,8 @@ const SectionDetails = () => {
     const kw = Math.round(Number(capacity || 0) * 100) / 100;
     const glance = kw
       ? locale === 'th'
-        ? `ระบบโซลาร์ขนาด ${kw} kW ของ ${localizedTitle}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${completion} เป็นหนึ่งใน ${portfolioFromImpact(impact.sites, impact.kWp).installedSites} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ`
-        : `This ${kw} kW system for ${localizedTitle}${prov ? ` in ${prov}` : ''} was completed in ${completion}. It is one of ${portfolioFromImpact(impact.sites, impact.kWp).installedSites} projects that Power Express designed, installed and maintains.`
+        ? `ระบบโซลาร์ขนาด ${kw} kW ของ ${localizedTitle}${prov ? ` ที่${prov}` : ''} แล้วเสร็จในปี ${completion} เป็นหนึ่งใน ${portfolioFromImpact(impact.sites, impact.kWp, impact.updated).installedSites} โครงการที่ Power Express ออกแบบ ติดตั้ง และดูแลระบบ`
+        : `This ${kw} kW system for ${localizedTitle}${prov ? ` in ${prov}` : ''} was completed in ${completion}. It is one of ${portfolioFromImpact(impact.sites, impact.kWp, impact.updated).installedSites} projects that Power Express designed, installed and maintains.`
       : '';
     const links: [string, string][] = [];
     if (caseStudy) links.push([x.caseStudy, caseStudy]);

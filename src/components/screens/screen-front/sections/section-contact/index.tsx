@@ -44,7 +44,7 @@ const SectionContact = () => {
     [locale, mapsContact]
   );
 
-  const port = portfolioFromImpact(impact.sites, impact.kWp);
+  const port = portfolioFromImpact(impact.sites, impact.kWp, impact.updated);
   const facts =
     locale === 'th'
       ? [

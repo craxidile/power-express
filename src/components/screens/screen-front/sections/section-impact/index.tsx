@@ -3,6 +3,7 @@ import { useEffect } from 'react';
 import { l } from '../../../../../utils/localization-utils';
 import { m } from '../../../../../utils/media-utils';
 import { loadImpact, useImpact, useTicker } from '../../../../../utils/impact-ticker';
+import { portfolioFromImpact } from '../../../../../utils/portfolio';
 import { useVmScreen } from '../../../../../stores/vm-screen';
 import {
   fmtInt,
@@ -60,6 +61,7 @@ const SectionImpact = () => {
   const liveTenthMillions = useTicker((s) => Math.round(s.liveKwh / 1e5));
   const c = impactCopy(locale);
   const data = useImpact();
+  const port = portfolioFromImpact(data.sites, data.kWp, data.updated || data.asof);
   const { ref, revealed } = useReveal<HTMLDivElement>('stats', 0.3);
   const provinceIds = useProvinceIds();
   const mapLabel = c.mapAlt(provinceNames(provinceIds, locale).join(', '));
@@ -89,8 +91,8 @@ const SectionImpact = () => {
               <p className="text-lg text-gray-excerpt">{c.excerpt}</p>
               <p className="text-base text-gray-excerpt">
                 {c.installed(
-                  Math.round(data.sites),
-                  (data.kWp / 1000).toFixed(2)
+                  port.installedSites,
+                  (port.installedKWp / 1000).toFixed(2)
                 )}
               </p>
               <div className="pe-stats" ref={ref} data-revealed={revealed}>
@@ -151,7 +153,7 @@ const SectionImpact = () => {
             )}
             <figcaption className="pe-mapcap">
               <span className="pe-mapdot" aria-hidden="true" />
-              {c.mapCaption(data.sites, provinceIds.length)}
+              {c.mapCaption(port.installedSites, provinceIds.length)}
             </figcaption>
           </figure>
         </div>

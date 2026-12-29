@@ -12,8 +12,11 @@ export interface InstalledEntry {
 
 export const installedEntries: InstalledEntry[] = status.installed;
 
-export const isOperating = (id: number | string) =>
-  !installedEntries.some((e) => String(e.id) === String(id));
+// The current month (YYYY-MM) in Bangkok. A listed project counts as operating from its COD month.
+const monthNow = () => new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7);
+
+export const isOperating = (id: number | string, month = monthNow()) =>
+  !installedEntries.some((e) => String(e.id) === String(id) && e.cod > month);
 
 export interface Portfolio {
   operatingSites: number;
@@ -50,14 +53,23 @@ export const portfolioFromProjects = (
   return { operatingSites, operatingKWp, installedSites, installedKWp };
 };
 
-// From the dashboard feed, which counts every installed site (impact.json: sites, kWp).
-export const portfolioFromImpact = (sites: number, kWp: number): Portfolio => {
-  const pendingKWp = installedEntries.reduce((n, e) => n + e.kWp, 0);
+// From the dashboard feed (impact.json: sites, kWp), which counts only sites past their COD date
+// on the day it was built (`feedDate`). Listed projects the feed does not hold yet are added to the
+// installed totals, and to the operating totals too once their COD month has arrived.
+export const portfolioFromImpact = (
+  sites: number,
+  kWp: number,
+  feedDate: string,
+  month = monthNow()
+): Portfolio => {
+  const missing = installedEntries.filter((e) => e.cod > feedDate.slice(0, 7));
+  const started = missing.filter((e) => e.cod <= month);
+  const sum = (list: InstalledEntry[]) => list.reduce((n, e) => n + e.kWp, 0);
   return {
-    operatingSites: sites - installedEntries.length,
-    operatingKWp: kWp - pendingKWp,
-    installedSites: sites,
-    installedKWp: kWp,
+    operatingSites: sites + started.length,
+    operatingKWp: kWp + sum(started),
+    installedSites: sites + missing.length,
+    installedKWp: kWp + sum(missing),
   };
 };
 

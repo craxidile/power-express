@@ -126,7 +126,7 @@ const LINKEDIN = 'https://www.linkedin.com/in/panuwat-thongrompo-18760b15/';
 
 const impactFacts = (projects: Project[], locale: 'th' | 'en') => {
   // Same source as the prerendered page and the home page: installed vs in operation.
-  const pf = portfolioFromImpact(impact.sites, impact.kWp);
+  const pf = portfolioFromImpact(impact.sites, impact.kWp, impact.updated);
   const kw = pf.installedKWp;
   const years = projects.map((p) => Number(p.completion)).filter(Boolean);
   const th = locale === 'th';
@@ -679,7 +679,7 @@ const ScreenGuide = () => {
                   </a>
                   <p className="text-base text-gray-content">
                     {l.authorBio(
-                      portfolioFromImpact(impact.sites, impact.kWp)
+                      portfolioFromImpact(impact.sites, impact.kWp, impact.updated)
                         .installedSites,
                       Math.round(impact.kWp).toLocaleString('en-US')
                     )}

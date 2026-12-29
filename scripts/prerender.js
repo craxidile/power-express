@@ -43,13 +43,19 @@ const authorLinkedIn = 'https://www.linkedin.com/in/panuwat-thongrompo-18760b15/
 const impact = require('../src/config/impact.json');
 const companyFacts = require('../src/config/company-facts.json');
 const projectStatus = require('../src/config/project-status.json');
-// Installed vs in operation (mirrors src/utils/portfolio.ts). impact.json counts every installed site.
-const pendingList = projectStatus.installed || [];
+// Installed vs in operation (mirrors src/utils/portfolio.ts). impact.json counts only sites past COD.
+const monthNow = new Date(Date.now() + 7 * 3600e3).toISOString().slice(0, 7);
+const feedMonth = (impact.updated || impact.asof).slice(0, 7);
+const listed = projectStatus.installed || [];
+const pendingList = listed.filter((e) => e.cod > monthNow);
+const missing = listed.filter((e) => e.cod > feedMonth);
+const started = missing.filter((e) => e.cod <= monthNow);
+const sumKWp = (list) => list.reduce((n, e) => n + e.kWp, 0);
 const portfolio = {
-  installedSites: impact.sites,
-  installedKWp: impact.kWp,
-  operatingSites: impact.sites - pendingList.length,
-  operatingKWp: impact.kWp - pendingList.reduce((n, e) => n + e.kWp, 0),
+  installedSites: impact.sites + missing.length,
+  installedKWp: impact.kWp + sumKWp(missing),
+  operatingSites: impact.sites + started.length,
+  operatingKWp: impact.kWp + sumKWp(started),
 };
 const isOperatingId = (id) => !pendingList.some((e) => String(e.id) === String(id));
 const codText = (cod, l) => {
