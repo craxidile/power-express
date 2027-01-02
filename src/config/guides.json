@@ -1100,7 +1100,7 @@
           {
             "heading": "ขั้นที่ 3: เลือกรูปแบบการลงทุน",
             "body": [
-              "เลือกระหว่าง PPA ซื้อระบบเอง หรือเช่า ดู [PPA vs ซื้อเอง vs เช่า](guides/ppa-vs-buy-vs-lease) และคู่มือ [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)"
+              "เลือกระหว่าง [Solar PPA สำหรับโรงงาน](solar-ppa) ซื้อระบบเอง หรือเช่า ดู [PPA vs ซื้อเอง vs เช่า](guides/ppa-vs-buy-vs-lease) และคู่มือ [Private PPA ฉบับสมบูรณ์](guides/private-ppa-complete-guide)"
             ]
           },
           {
@@ -1189,7 +1189,7 @@
           {
             "heading": "Step 3: Choose the investment model",
             "body": [
-              "Choose between a PPA, buying or leasing. See [PPA vs buy vs lease](guides/ppa-vs-buy-vs-lease) and the [complete private PPA guide](guides/private-ppa-complete-guide)."
+              "Choose between a [solar PPA for factories](solar-ppa), buying or leasing. See [PPA vs buy vs lease](guides/ppa-vs-buy-vs-lease) and the [complete private PPA guide](guides/private-ppa-complete-guide)."
             ]
           },
           {
@@ -5260,6 +5260,7 @@
     "path": "guides/solar-ppa-contract-checklist-factories",
     "kind": "guide",
     "published": "2026-11-01",
+    "updated": "2027-01-02",
     "hero": {
       "project": 5,
       "index": "banner",
@@ -5270,10 +5271,16 @@
     },
     "text": {
       "th": {
-        "title": "เช็กลิสต์สัญญา Solar PPA สำหรับโรงงาน: 12 ข้อที่ต้องอ่านก่อนเซ็น",
+        "title": "Solar PPA สำหรับโรงงาน: เช็กลิสต์สัญญา 12 ข้อก่อนเซ็น",
         "description": "สิบสองข้อสำคัญของสัญญา Solar PPA ที่ฝ่ายกฎหมายและการเงินของโรงงานควรตรวจ ได้แก่ ราคาและการปรับราคา อายุสัญญา การรับประกันผลผลิต ประกันภัย การยกเลิก และการโอนกรรมสิทธิ์",
         "intro": "สัญญา PPA ผูกพันโรงงานหลายปี จึงควรอ่านให้ครบก่อนเซ็น เช็กลิสต์นี้สรุปสิบสองหัวข้อที่ฝ่ายกฎหมายและการเงินควรตรวจ เขียนจากมุมของผู้ใช้ไฟ เพื่อให้คุณเปรียบเทียบข้อเสนอของผู้ให้บริการทุกรายได้อย่างเป็นธรรม",
         "sections": [
+          {
+            "heading": "Solar PPA สำหรับโรงงานคืออะไร",
+            "body": [
+              "Solar PPA คือสัญญาที่ผู้ให้บริการลงทุน ติดตั้ง และดูแลโซลาร์บนหลังคาโรงงาน โรงงานจ่ายเฉพาะค่าไฟที่ผลิตได้ตามอัตราในสัญญา ดูวิธีทำงาน ตัวอย่างโครงการ และขนาดที่เหมาะได้ที่ [Solar PPA สำหรับโรงงาน](solar-ppa) ส่วนหน้านี้สรุปสิ่งที่ต้องตรวจในสัญญา"
+            ]
+          },
           {
             "heading": "1. ราคาต่อหน่วยและกลไกปรับราคา",
             "body": [
@@ -5389,6 +5396,12 @@
         "description": "Twelve key items in a solar PPA that a factory’s legal and finance teams should check: price and escalation, term, output guarantee, insurance, termination and transfer of ownership.",
         "intro": "A PPA binds a factory for many years, so read it fully before signing. This checklist summarises twelve items your legal and finance teams should check, written from the power user’s side, so you can compare every provider’s offer fairly.",
         "sections": [
+          {
+            "heading": "What a solar PPA for factories is",
+            "body": [
+              "In a solar PPA the provider funds, installs and maintains solar on the factory roof, and the factory pays only for the power it produces at the contract rate. See how it works, real projects and typical sizes in [solar PPA for factories](solar-ppa). This page covers what to check in the contract."
+            ]
+          },
           {
             "heading": "1. Price per unit and escalation",
             "body": [
@@ -7741,7 +7754,7 @@
           {
             "heading": "โรงงานขนาดเล็กและกลางทำ PPA ได้หรือไม่",
             "body": [
-              "ได้ ถ้าโรงงานมีหลังคาที่แข็งแรงพอ ใช้ไฟช่วงกลางวันอย่างสม่ำเสมอ และมีสิทธิ์ใช้หลังคาตลอดอายุสัญญา สิ่งที่ต่างจากโครงการใหญ่คือผู้ให้บริการแต่ละรายมีขนาดโครงการขั้นต่ำและวิธีประเมินความเสี่ยงไม่เหมือนกัน จึงควรขอข้อเสนอจากผู้ให้บริการที่ทำระบบขนาดใกล้เคียงกับของท่านมาแล้วจริง"
+              "ได้ ถ้าโรงงานมีหลังคาที่แข็งแรงพอ ใช้ไฟช่วงกลางวันอย่างสม่ำเสมอ และมีสิทธิ์ใช้หลังคาตลอดอายุสัญญา ดูภาพรวมที่ [Solar PPA สำหรับโรงงาน](solar-ppa) สิ่งที่ต่างจากโครงการใหญ่คือผู้ให้บริการแต่ละรายมีขนาดโครงการขั้นต่ำและวิธีประเมินความเสี่ยงไม่เหมือนกัน จึงควรขอข้อเสนอจากผู้ให้บริการที่ทำระบบขนาดใกล้เคียงกับของท่านมาแล้วจริง"
             ]
           },
           {
@@ -7810,7 +7823,7 @@
           {
             "heading": "Can a small or mid-size factory use a PPA?",
             "body": [
-              "Yes, if the roof is sound, the plant uses power steadily during the day, and you have the right to use the roof for the whole term. What differs from large projects is that providers set different minimum project sizes and assess risk differently, so ask for proposals from providers that have built systems close to your size."
+              "Yes, if the roof is sound, the plant uses power steadily during the day, and you have the right to use the roof for the whole term. What differs from large projects is that providers set different minimum project sizes and assess risk differently, so ask for proposals from providers that have built systems close to your size. For the overview, see [solar PPA for factories](solar-ppa)."
             ]
           },
           {
@@ -8030,17 +8043,17 @@
     "path": "guides/rooftop-solar-permits-overview",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-24",
+    "updated": "2027-01-02",
     "text": {
       "th": {
-        "title": "กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน: ต้องขออะไรบ้าง",
+        "title": "กฎหมายโซลาร์รูฟท็อปโรงงาน 2570: ใบอนุญาตที่ต้องขอ",
         "description": "โซลาร์รูฟท็อปโรงงานไม่ต้องขอ รง.4 และไม่ต้องขออนุญาตดัดแปลงอาคารถ้าน้ำหนักไม่เกิน 20 กก./ตร.ม. แต่ยังต้องขอเชื่อมต่อกับ MEA หรือ PEA",
         "intro": "โซลาร์รูฟท็อปโรงงานในไทยไม่ต้องมีใบอนุญาตโรงงาน (รง.4) และไม่ต้องขออนุญาตดัดแปลงอาคาร หากน้ำหนักติดตั้งรวมไม่เกิน 20 กิโลกรัมต่อตารางเมตร ระบบที่ต่ำกว่า 1,000 kVA ได้รับยกเว้นใบอนุญาตผลิตไฟฟ้า สิ่งที่ยังต้องทำคือขอเชื่อมต่อกับการไฟฟ้า (MEA หรือ PEA) และระบบตั้งแต่ 200 kVA แต่ต่ำกว่า 1,000 kVA ต้องมีใบอนุญาตผลิตพลังงานควบคุม (พค.2)",
         "sections": [
           {
             "heading": "สรุปกฎที่ใช้กับโซลาร์รูฟท็อปโรงงาน",
             "body": [
-              "ตรวจสอบเมื่อ 24 ธันวาคม 2569"
+              "ตรวจสอบเมื่อ 2 มกราคม 2570"
             ],
             "table": {
               "head": [
@@ -8164,7 +8177,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 2 มกราคม 2570 กฎระเบียบเปลี่ยนได้ ควรยืนยันกับหน่วยงานที่เกี่ยวข้องและที่ปรึกษาก่อนตัดสินใจ"
             ]
           }
         ],
@@ -8189,14 +8202,14 @@
         "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
       },
       "en": {
-        "title": "Rooftop Solar Regulations in Thailand: Factory Permit Guide",
+        "title": "Rooftop Solar Regulations in Thailand 2027: Factory Guide",
         "description": "Thailand’s rooftop solar rules for factories: no factory licence, no building permit up to 20 kg per sq m, and which systems still need ERC, MEA or PEA approval.",
-        "intro": "Factory rooftop solar in Thailand no longer needs a factory licence, and it needs no building modification permit if the installation weighs 20 kg per square metre or less. Systems below 1,000 kVA are exempt from the electricity generation licence. You still need approval from the utility (MEA or PEA) to connect, and systems from 200 kVA to below 1,000 kVA need a controlled energy production licence.",
+        "intro": "Rooftop solar regulations in Thailand have eased since 2024. Factory rooftop solar no longer needs a factory licence, and it needs no building modification permit if the installation weighs 20 kg per square metre or less. Systems below 1,000 kVA are exempt from the electricity generation licence. You still need approval from the utility (MEA or PEA) to connect, and systems from 200 kVA to below 1,000 kVA need a controlled energy production licence.",
         "sections": [
           {
             "heading": "Thailand’s rooftop solar rules at a glance",
             "body": [
-              "Checked on 24 December 2026."
+              "Checked on 2 January 2027."
             ],
             "table": {
               "head": [
@@ -8320,7 +8333,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. Rules change, so confirm with the relevant authorities and an adviser before you decide."
+              "This is general information, not legal, accounting or tax advice. Last checked on 2 January 2027. Rules change, so confirm with the relevant authorities and an adviser before you decide."
             ]
           }
         ],
@@ -8336,6 +8349,14 @@
           {
             "q": "What size of system needs an ERC licence?",
             "a": "Systems below 1,000 kVA are exempt from the electricity generation licence. Systems from 200 kVA to below 1,000 kVA still need a controlled energy production licence (Por.Kor.2)."
+          },
+          {
+            "q": "Does factory solar need approval from MEA or PEA?",
+            "a": "Yes. The utility must inspect and approve a system before it runs in parallel with the grid. Bangkok, Nonthaburi and Samut Prakan come under the MEA, and other provinces under the PEA."
+          },
+          {
+            "q": "Does the building permit exemption cover ground-mounted or carport solar?",
+            "a": "No. It covers panels on building roofs. Check new structures such as a solar carport with the local authority."
           },
           {
             "q": "How long does it take?",
@@ -9340,7 +9361,7 @@
     "path": "guides/factory-electricity-tariff-thailand",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-24",
+    "updated": "2027-01-02",
     "hero": {
       "project": 16,
       "index": 3,
@@ -9359,7 +9380,8 @@
             "heading": "ล่าสุด: กพช. ให้คำนวณค่าไฟอุตสาหกรรมใหม่",
             "body": [
               "การประชุมเมื่อ 23 ธันวาคม 2569 มีมติให้ กกพ. คำนวณค่า Ft งวด ม.ค.-เม.ย. 2570 ใหม่ด้วยราคาพลังงานปัจจุบัน หลังภาคอุตสาหกรรมกังวลเรื่องต้นทุน [กรุงเทพธุรกิจ](https://www.bangkokbiznews.com/economics/1265965) รายงานว่าอัตรามีแนวโน้มลดลงจาก 4.73 บาทต่อหน่วย และ [ไทยโพสต์](https://www.thaipost.net/economy-news/1133971/) รายงานว่าจะชัดเจนก่อนออกบิลเดือนมกราคม",
-              "ณ วันที่ 24 ธันวาคม 2569 เรายังไม่พบตัวเลขใหม่จาก กกพ. ตัวเลขด้านล่างคืออัตราเดิมที่ประกาศเมื่อ 27 พฤศจิกายน ใช้เป็นกรณีสูงสำหรับวางงบไปก่อนได้"
+              "ณ วันที่ 2 มกราคม 2570 เรายังไม่พบตัวเลขใหม่จาก กกพ. ตัวเลขด้านล่างคืออัตราเดิมที่ประกาศเมื่อ 27 พฤศจิกายน ใช้เป็นกรณีสูงสำหรับวางงบไปก่อนได้",
+              "ไม่ต้องรออัตราใหม่ก็รู้ได้ว่าโซลาร์ช่วยโรงงานคุณได้แค่ไหน [ส่งบิลค่าไฟ 1 ใบ รับรายงานประเมินฟรี](free-assessment)"
             ]
           },
           {
@@ -9440,7 +9462,7 @@
             "body": [
               "ไฟโซลาร์ทุกหน่วยที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายทั้งค่าพลังงานและค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ไฟโซลาร์แต่ละหน่วยจึงมีค่ามากขึ้น",
               "โซลาร์ไม่ได้ลดทั้งบิล ค่าความต้องการพลังไฟฟ้าและไฟที่ใช้ตอนกลางคืนยังต้องจ่ายตามเดิม ดู [วิธีอ่านบิลโรงงาน](guides/how-to-read-your-factory-electricity-bill-for-solar)",
-              "ใน [Private PPA](guides/private-ppa-complete-guide) ผู้ให้บริการลงทุนให้ และคุณจ่ายตามอัตราในสัญญา ถ้าสัญญาอ้างอิงค่าไฟของการไฟฟ้า ให้ตรวจว่าอัตราจะปรับตามค่า Ft อย่างไร"
+              "ใน [Private PPA](guides/private-ppa-complete-guide) ผู้ให้บริการลงทุนให้ และคุณจ่ายตามอัตราในสัญญา ถ้าสัญญาอ้างอิงค่าไฟของการไฟฟ้า ให้ตรวจว่าอัตราจะปรับตามค่า Ft อย่างไร ดู [ถ้าค่าไฟลดลง PPA ยังคุ้มไหม](guides/solar-ppa-if-electricity-tariff-falls)"
             ]
           },
           {
@@ -9478,7 +9500,7 @@
                 ],
                 [
                   "ม.ค.-เม.ย. 2570",
-                  "4.73 สำหรับโรงงานและกิจการขนาดกลางขึ้นไป"
+                  "4.73 สำหรับโรงงานและกิจการขนาดกลางขึ้นไป (ประกาศเดิม กำลังคำนวณใหม่)"
                 ]
               ]
             }
@@ -9486,7 +9508,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก",
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 2 มกราคม 2570 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก",
               "ค่าไฟเฉลี่ยเป็นค่าเฉลี่ยของผู้ใช้ไฟทั้งกลุ่ม ค่าไฟจริงของโรงงานขึ้นกับประเภทผู้ใช้ไฟ แรงดัน และช่วงเวลาที่ใช้ไฟ"
             ]
           }
@@ -9502,7 +9524,7 @@
           },
           {
             "q": "งวด พ.ค.-ส.ค. 2570 ค่าไฟจะเป็นเท่าไร",
-            "a": "ณ วันที่ 24 ธันวาคม 2569 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน"
+            "a": "ณ วันที่ 2 มกราคม 2570 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน"
           }
         ],
         "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
@@ -9516,7 +9538,8 @@
             "heading": "Latest: the industrial tariff is being recalculated",
             "body": [
               "At its meeting on 23 December 2026 the council told the ERC to recalculate the Ft for January to April 2027 using current energy prices, after industry raised concerns about cost. [Krungthep Turakij](https://www.bangkokbiznews.com/economics/1265965) reports that the rate is likely to come down from THB 4.73 per unit, and [Thai Post](https://www.thaipost.net/economy-news/1133971/) reports that it should be clear before January bills go out (both in Thai).",
-              "We had found no new figure from the ERC by 24 December 2026. The figures below are the rate announced on 27 November. You can use them as the high case in your budget for now."
+              "We had found no new figure from the ERC by 2 January 2027. The figures below are the rate announced on 27 November. You can use them as the high case in your budget for now.",
+              "You do not need to wait for the new rate to see what solar could do for your factory. [Send one bill for a free assessment](free-assessment)."
             ]
           },
           {
@@ -9597,7 +9620,7 @@
             "body": [
               "Every unit of solar power used in the factory is a unit you do not buy from the grid, so you avoid both its energy charge and its Ft. When the Ft rises, each unit of solar is worth more.",
               "Solar does not cut the whole bill. Demand charges and night-time power still have to be paid. See [how to read a factory bill](guides/how-to-read-your-factory-electricity-bill-for-solar).",
-              "In a [private PPA](guides/private-ppa-complete-guide) the provider funds the system and you pay the contract rate. If the contract follows the utility tariff, check how the rate moves with the Ft."
+              "In a [private PPA](guides/private-ppa-complete-guide) the provider funds the system and you pay the contract rate. If the contract follows the utility tariff, check how the rate moves with the Ft. See [is a PPA still worth it if prices fall?](guides/solar-ppa-if-electricity-tariff-falls)"
             ]
           },
           {
@@ -9635,7 +9658,7 @@
                 ],
                 [
                   "Jan-Apr 2027",
-                  "4.73 for factories and medium or large businesses"
+                  "4.73 for factories and medium or large businesses (first announced, under review)"
                 ]
               ]
             }
@@ -9643,7 +9666,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill.",
+              "This is general information, not legal, accounting or tax advice. Last checked on 2 January 2027. This page is not an official notice, so rely on the ERC announcement and your own bill.",
               "The average tariff covers a whole group of users. Your own cost depends on customer type, voltage and when you use power."
             ]
           }
@@ -9659,7 +9682,7 @@
           },
           {
             "q": "What will the tariff be for May to August 2027?",
-            "a": "We had found no announcement by 24 December 2026. The ERC reviews the Ft every four months."
+            "a": "We had found no announcement by 2 January 2027. The ERC reviews the Ft every four months."
           }
         ],
         "cta": "Send your bill, get a free assessment"
@@ -9671,11 +9694,11 @@
     "path": "guides/ft-electricity-tariff-explained",
     "kind": "guide",
     "published": "2026-11-01",
-    "updated": "2026-12-24",
+    "updated": "2027-01-02",
     "text": {
       "th": {
-        "title": "ค่า Ft คืออะไร และทำไมค่าไฟโรงงานจึงขึ้นในปี 2570",
-        "description": "ค่า Ft คือส่วนของค่าไฟที่ปรับตามต้นทุนเชื้อเพลิง ทบทวนทุก 4 เดือน งวด ม.ค.-เม.ย. 2570 ของโรงงานกำลังคำนวณใหม่ ดูวิธีคิดและผลต่อบิล",
+        "title": "ค่า Ft มกราคม 2570 ของโรงงาน และค่า Ft คืออะไร",
+        "description": "ค่า Ft มกราคม 2570 ของโรงงานกำลังคำนวณใหม่ ประกาศเดิมคือ 103.34 สตางค์ต่อหน่วย ดูอัตราล่าสุด วิธีคิดค่า Ft ในบิล และผลต่อโรงงาน",
         "intro": "ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) คือส่วนของค่าไฟที่ขึ้นลงตามต้นทุนเชื้อเพลิงและค่าซื้อไฟ กกพ. ทบทวนทุกสี่เดือน งวดมกราคมถึงเมษายน 2570 ประกาศไว้ที่ 103.34 สตางค์ต่อหน่วยสำหรับโรงงานขนาดกลางและใหญ่ และ 16.23 สตางค์สำหรับบ้านและกิจการขนาดเล็ก (ก่อน VAT) แต่ กกพ. กำลังคำนวณใหม่",
         "sections": [
           {
@@ -9702,7 +9725,7 @@
                   "16.23 สตางค์"
                 ],
                 [
-                  "ม.ค.-เม.ย. 2570",
+                  "ม.ค.-เม.ย. 2570 (ประกาศเดิม กำลังคำนวณใหม่)",
                   "103.34 สตางค์",
                   "16.23 สตางค์"
                 ]
@@ -9730,7 +9753,7 @@
           {
             "heading": "ค่า Ft มีผลต่อโซลาร์อย่างไร",
             "body": [
-              "ไฟโซลาร์ที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ผลประหยัดจากโซลาร์ก็มากขึ้น และเมื่อค่า Ft ลง ผลประหยัดก็ลดลง",
+              "ไฟโซลาร์ที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ผลประหยัดจากโซลาร์ก็มากขึ้น และเมื่อค่า Ft ลง ผลประหยัดก็ลดลง ดู [ถ้าค่าไฟลดลง PPA ยังคุ้มไหม](guides/solar-ppa-if-electricity-tariff-falls)",
               "ใน PPA อัตราค่าไฟจากโซลาร์เป็นไปตามสัญญา ส่วนไฟที่ยังซื้อจากการไฟฟ้ายังขึ้นลงตามค่า Ft ลองประมาณด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator)"
             ]
           },
@@ -9738,6 +9761,7 @@
             "heading": "โรงงานควรทำอะไร",
             "body": [],
             "bullets": [
+              "[ส่งบิลค่าไฟ 1 ใบ รับรายงานประเมินโซลาร์ฟรี](free-assessment)",
               "เก็บบิลย้อนหลังอย่างน้อย 12 เดือนเพื่อดูแนวโน้ม",
               "ประเมินผลโซลาร์ด้วยหลายสมมติฐานของค่าไฟ ไม่ใช่ค่าเดียว",
               "ติดตามประกาศ กกพ. เมื่อมีการปรับอัตรา"
@@ -9746,7 +9770,7 @@
           {
             "heading": "ข้อสงวน",
             "body": [
-              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก"
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 2 มกราคม 2570 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก"
             ]
           }
         ],
@@ -9795,7 +9819,7 @@
                   "16.23 satang"
                 ],
                 [
-                  "Jan-Apr 2027",
+                  "Jan-Apr 2027 (first announced, under review)",
                   "103.34 satang",
                   "16.23 satang"
                 ]
@@ -9823,7 +9847,7 @@
           {
             "heading": "How Ft affects solar",
             "body": [
-              "Solar power used in the factory is power you do not buy from the grid, so you pay no Ft on it. When the Ft rises, solar saves more. When it falls, solar saves less.",
+              "Solar power used in the factory is power you do not buy from the grid, so you pay no Ft on it. When the Ft rises, solar saves more. When it falls, solar saves less. See [what happens to a PPA if prices fall](guides/solar-ppa-if-electricity-tariff-falls).",
               "Under a PPA the solar rate is set by the contract, while the grid power you still buy keeps moving with the Ft. Try the [solar calculator](solar-savings-calculator)."
             ]
           },
@@ -9831,6 +9855,7 @@
             "heading": "What a factory should do",
             "body": [],
             "bullets": [
+              "[send one bill for a free solar assessment](free-assessment)",
               "keep at least 12 months of bills to see the trend",
               "test the solar case under several tariff assumptions, not one",
               "follow ERC announcements when rates change"
@@ -9839,7 +9864,7 @@
           {
             "heading": "Disclaimer",
             "body": [
-              "This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill."
+              "This is general information, not legal, accounting or tax advice. Last checked on 2 January 2027. This page is not an official notice, so rely on the ERC announcement and your own bill."
             ]
           }
         ],
@@ -10567,6 +10592,210 @@
           {
             "q": "Will machines trip on a cloudy day?",
             "a": "Not normally. The factory stays connected to the utility, which supplies the difference automatically."
+          }
+        ],
+        "cta": "Send your bill, get a free assessment"
+      }
+    }
+  },
+  {
+    "slug": "guide-solar-ppa-tariff-falls",
+    "path": "guides/solar-ppa-if-electricity-tariff-falls",
+    "kind": "guide",
+    "published": "2027-01-02",
+    "hero": {
+      "project": 5,
+      "index": 0,
+      "alt": {
+        "th": "แผงโซลาร์เรียงยาวบนหลังคาโรงงานบรรจุภัณฑ์ จังหวัดสมุทรปราการ",
+        "en": "Solar panels along the roof of a packaging plant in Samut Prakan"
+      }
+    },
+    "text": {
+      "th": {
+        "title": "ถ้าค่าไฟลดลง สัญญา Solar PPA ยังคุ้มไหม",
+        "description": "ค่าไฟการไฟฟ้าลดลงแล้ว Solar PPA ยังคุ้มหรือไม่ ขึ้นกับวิธีคิดราคาในสัญญา ดูตัวอย่างเทียบแบบส่วนลดกับแบบราคาคงที่ และคำถามที่ควรถามก่อนเซ็น",
+        "intro": "ขึ้นกับวิธีคิดราคาในสัญญา ถ้าเป็นส่วนลดจากค่าไฟการไฟฟ้า ค่าไฟโซลาร์จะลดลงตามและยังถูกกว่า หากสัญญาไม่มีราคาขั้นต่ำ ถ้าเป็นราคาคงที่ ส่วนต่างจะแคบลงเมื่อค่าไฟลด และอาจติดลบได้ถ้าค่าไฟลดลงมาก จึงควรทดสอบทั้งกรณีค่าไฟขึ้นและลงก่อนเซ็น",
+        "sections": [
+          {
+            "heading": "ตัวอย่าง: ค่าไฟลดลง ผลประหยัดเปลี่ยนเท่าไร",
+            "body": [
+              "ตัวเลขนี้สมมติขึ้นเพื่อแสดงวิธีคิด ไม่ใช่อัตราของ Power Express และใช้ราคาไฟที่โซลาร์ทดแทนจริง ไม่ใช่ค่าไฟเฉลี่ยทั้งบิล"
+            ],
+            "table": {
+              "head": [
+                "ค่าไฟการไฟฟ้า (บาทต่อหน่วย)",
+                "สัญญาส่วนลด 15%: ประหยัดต่อหน่วย",
+                "สัญญาราคาคงที่ 3.50 บาท: ประหยัดต่อหน่วย"
+              ],
+              "rows": [
+                [
+                  "4.50",
+                  "0.68 บาท",
+                  "1.00 บาท"
+                ],
+                [
+                  "4.00",
+                  "0.60 บาท",
+                  "0.50 บาท"
+                ],
+                [
+                  "3.40",
+                  "0.51 บาท",
+                  "จ่ายแพงกว่า 0.10 บาท"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "แบบส่วนลดจากค่าไฟการไฟฟ้า",
+            "body": [
+              "ค่าไฟโซลาร์ขึ้นลงตามค่าไฟการไฟฟ้า โรงงานจึงได้ส่วนลดเสมอ ข้อแลกเปลี่ยนคือเมื่อค่าไฟขึ้น ค่าไฟโซลาร์ก็ขึ้นด้วย ควรถามว่าสัญญามีราคาขั้นต่ำหรือไม่ เพราะราคาขั้นต่ำทำให้ส่วนลดหยุดลดตามเมื่อค่าไฟต่ำกว่าจุดนั้น"
+            ]
+          },
+          {
+            "heading": "แบบราคาคงที่หรือปรับขึ้นตามตาราง",
+            "body": [
+              "วางงบง่ายและได้ประโยชน์มากเมื่อค่าไฟขึ้น แต่โรงงานรับความเสี่ยงเมื่อค่าไฟลง ถ้าราคาปรับขึ้นทุกปี ให้ขอตารางราคาครบทุกปีแล้วเทียบกับค่าไฟหลายกรณี ดู [อัตราค่าไฟใน PPA คิดอย่างไร](guides/how-solar-ppa-electricity-rate-is-set-thailand)"
+            ]
+          },
+          {
+            "heading": "ค่าไฟงวดเดียวไม่ควรเป็นตัวตัดสิน",
+            "body": [
+              "กกพ. ทบทวนค่า Ft ทุกสี่เดือน แต่สัญญา PPA ยาวหลายปี ค่าไฟงวดเดียวจึงบอกไม่ได้ว่าสัญญาคุ้มหรือไม่ ขณะนี้ค่าไฟโรงงานงวด ม.ค.-เม.ย. 2570 กำลังคำนวณใหม่ ดู [ค่าไฟโรงงานงวดล่าสุด](guides/factory-electricity-tariff-thailand)",
+              "การรอก็มีต้นทุน เพราะระหว่างรอ โรงงานยังซื้อไฟทุกหน่วยจากการไฟฟ้าตามเดิม"
+            ]
+          },
+          {
+            "heading": "คำถามที่ควรถามผู้ให้บริการก่อนเซ็น",
+            "body": [],
+            "bullets": [
+              "ราคาอ้างอิงค่าไฟส่วนใด รวมค่า Ft หรือไม่",
+              "มีราคาขั้นต่ำหรือเพดานราคาหรือไม่",
+              "ถ้าค่าไฟการไฟฟ้าต่ำกว่าราคาในสัญญา ทำอย่างไร เจรจาใหม่ได้หรือไม่",
+              "ต้องซื้อไฟขั้นต่ำเท่าไร",
+              "ขอตารางผลประหยัดสามกรณี: ค่าไฟขึ้น คงที่ และลดลง"
+            ]
+          },
+          {
+            "heading": "เริ่มจากบิลของโรงงานคุณ",
+            "body": [
+              "ส่งบิลค่าไฟ 1 ใบเพื่อ [ขอรายงานประเมินฟรี](free-assessment) ภายใน 48 ชั่วโมงทำการ หรืออ่านภาพรวมที่ [Solar PPA สำหรับโรงงาน](solar-ppa)"
+            ]
+          },
+          {
+            "heading": "ข้อสงวน",
+            "body": [
+              "เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือการเงิน เขียนเมื่อ 2 มกราคม 2570 เงื่อนไขจริงเป็นไปตามสัญญาแต่ละฉบับ"
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "ค่าไฟลดลงแล้วยกเลิก PPA ได้ไหม",
+            "a": "ขึ้นกับสัญญา สัญญา PPA มักมีเงื่อนไขและค่าใช้จ่ายเมื่อยกเลิกก่อนกำหนด ควรตรวจข้อนี้ก่อนเซ็น"
+          },
+          {
+            "q": "สัญญาแบบไหนเสี่ยงน้อยกว่าเมื่อค่าไฟลด",
+            "a": "แบบส่วนลดจากค่าไฟการไฟฟ้า เพราะราคาลดลงตาม แต่ต้องตรวจว่ามีราคาขั้นต่ำหรือไม่"
+          },
+          {
+            "q": "ควรรอให้ค่าไฟนิ่งก่อนทำ PPA ไหม",
+            "a": "ค่า Ft ทบทวนทุกสี่เดือน จึงไม่มีช่วงที่นิ่งถาวร วิธีที่ดีกว่าคือทดสอบสัญญาด้วยค่าไฟหลายกรณี"
+          }
+        ],
+        "cta": "ส่งบิลค่าไฟ รับรายงานประเมินฟรี"
+      },
+      "en": {
+        "title": "Is a Solar PPA Still Worth It If Electricity Prices Fall?",
+        "description": "If the Thai grid tariff falls, does a solar PPA still save money? It depends on how the contract sets the price. See a worked example and what to ask first.",
+        "intro": "It depends on how the contract sets the price. If the rate is a discount from the utility tariff, the solar price falls with it and stays cheaper, unless the contract has a floor price. If the rate is fixed, the gap narrows when the tariff falls and can turn negative if it falls far enough. Test the contract with higher and lower tariffs before you sign.",
+        "sections": [
+          {
+            "heading": "Example: how savings change when the tariff falls",
+            "body": [
+              "These are made-up numbers to show the arithmetic, not Power Express rates. They use the price of the grid power that solar replaces, not the average for the whole bill."
+            ],
+            "table": {
+              "head": [
+                "Grid price (THB per unit)",
+                "15% discount contract: saving per unit",
+                "Fixed THB 3.50 contract: saving per unit"
+              ],
+              "rows": [
+                [
+                  "4.50",
+                  "THB 0.68",
+                  "THB 1.00"
+                ],
+                [
+                  "4.00",
+                  "THB 0.60",
+                  "THB 0.50"
+                ],
+                [
+                  "3.40",
+                  "THB 0.51",
+                  "pays THB 0.10 more"
+                ]
+              ]
+            }
+          },
+          {
+            "heading": "A discount from the utility tariff",
+            "body": [
+              "The solar price moves with the grid price, so the factory always gets the discount. The trade-off is that the solar price also rises when the tariff rises. Ask whether the contract has a floor price, because below that point the solar price stops falling."
+            ]
+          },
+          {
+            "heading": "A fixed or scheduled rate",
+            "body": [
+              "This is easy to budget and saves more when the tariff rises, but the factory carries the risk when it falls. If the rate rises each year, ask for the full price table and compare it with several tariff cases. See [how a PPA rate is set](guides/how-solar-ppa-electricity-rate-is-set-thailand)."
+            ]
+          },
+          {
+            "heading": "One tariff period should not decide it",
+            "body": [
+              "The ERC reviews the Ft every four months, while a PPA runs for years, so one period cannot tell you whether a contract is worthwhile. The factory tariff for January to April 2027 is being recalculated now. See the [latest factory tariff](guides/factory-electricity-tariff-thailand).",
+              "Waiting has a cost too, because the factory keeps buying every unit from the grid in the meantime."
+            ]
+          },
+          {
+            "heading": "What to ask the provider before you sign",
+            "body": [],
+            "bullets": [
+              "Which part of the tariff is the price linked to, and does it include the Ft?",
+              "Is there a floor or a cap on the price?",
+              "What happens if the grid price falls below the contract price? Can it be renegotiated?",
+              "How much power must we buy as a minimum?",
+              "Can you show savings in three cases: tariff up, flat and down?"
+            ]
+          },
+          {
+            "heading": "Start with your own bill",
+            "body": [
+              "Send one electricity bill to [request a free assessment](free-assessment) within 48 business hours, or read the overview of [solar PPA for factories](solar-ppa)."
+            ]
+          },
+          {
+            "heading": "Disclaimer",
+            "body": [
+              "This is general information, not legal, accounting or financial advice. Written on 2 January 2027. The actual terms depend on each contract."
+            ]
+          }
+        ],
+        "faq": [
+          {
+            "q": "Can I cancel a PPA if electricity prices fall?",
+            "a": "It depends on the contract. PPAs usually set conditions and costs for ending early, so check this clause before you sign."
+          },
+          {
+            "q": "Which type of PPA carries less risk if the tariff falls?",
+            "a": "A discount from the utility tariff, because the solar price falls with it. Check whether there is a floor price."
+          },
+          {
+            "q": "Should I wait for tariffs to settle before signing a PPA?",
+            "a": "The Ft is reviewed every four months, so it never settles for good. It is better to test the contract under several tariff cases."
           }
         ],
         "cta": "Send your bill, get a free assessment"

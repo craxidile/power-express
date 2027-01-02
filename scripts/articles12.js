@@ -61,16 +61,16 @@ module.exports = [
     path: 'guides/rooftop-solar-permits-overview',
     kind: 'guide',
     published,
-    updated,
+    updated: '2027-01-02',
     text: {
       th: {
-        title: 'กฎหมายและใบอนุญาตโซลาร์รูฟท็อปโรงงาน: ต้องขออะไรบ้าง',
+        title: 'กฎหมายโซลาร์รูฟท็อปโรงงาน 2570: ใบอนุญาตที่ต้องขอ',
         description: 'โซลาร์รูฟท็อปโรงงานไม่ต้องขอ รง.4 และไม่ต้องขออนุญาตดัดแปลงอาคารถ้าน้ำหนักไม่เกิน 20 กก./ตร.ม. แต่ยังต้องขอเชื่อมต่อกับ MEA หรือ PEA',
         intro: 'โซลาร์รูฟท็อปโรงงานในไทยไม่ต้องมีใบอนุญาตโรงงาน (รง.4) และไม่ต้องขออนุญาตดัดแปลงอาคาร หากน้ำหนักติดตั้งรวมไม่เกิน 20 กิโลกรัมต่อตารางเมตร ระบบที่ต่ำกว่า 1,000 kVA ได้รับยกเว้นใบอนุญาตผลิตไฟฟ้า สิ่งที่ยังต้องทำคือขอเชื่อมต่อกับการไฟฟ้า (MEA หรือ PEA) และระบบตั้งแต่ 200 kVA แต่ต่ำกว่า 1,000 kVA ต้องมีใบอนุญาตผลิตพลังงานควบคุม (พค.2)',
         sections: [
           {
             heading: 'สรุปกฎที่ใช้กับโซลาร์รูฟท็อปโรงงาน',
-            body: ['ตรวจสอบเมื่อ 24 ธันวาคม 2569'],
+            body: ['ตรวจสอบเมื่อ 2 มกราคม 2570'],
             table: {
               head: ['เรื่อง', 'กฎปัจจุบัน', 'หน่วยงาน'],
               rows: [
@@ -140,7 +140,7 @@ module.exports = [
             heading: 'ใครเป็นผู้ยื่นเอกสารภายใต้ PPA',
             body: ['โดยทั่วไปผู้ให้บริการ PPA เตรียมและยื่นเอกสาร ส่วนโรงงานให้ข้อมูลและหนังสือยินยอม สัญญาควรระบุว่าใครรับความเสี่ยงหากการอนุมัติล่าช้า ดู [คู่มือ Private PPA](guides/private-ppa-complete-guide)'],
           },
-          { heading: 'ข้อสงวน', body: [reviewTh] },
+          { heading: 'ข้อสงวน', body: [reviewTh.replace('24 ธันวาคม 2569', '2 มกราคม 2570')] },
         ],
         faq: [
           { q: 'ติดโซลาร์รูฟท็อปโรงงานต้องขอ รง.4 หรือไม่', a: 'ไม่ต้อง ตั้งแต่ธันวาคม 2567 โซลาร์บนหลังคาไม่ถือเป็นโรงงานที่ต้องขอใบอนุญาต ไม่ว่าระบบจะมีขนาดเท่าใด' },
@@ -151,13 +151,13 @@ module.exports = [
         cta: cta.th,
       },
       en: {
-        title: 'Rooftop Solar Regulations in Thailand: Factory Permit Guide',
+        title: 'Rooftop Solar Regulations in Thailand 2027: Factory Guide',
         description: 'Thailand’s rooftop solar rules for factories: no factory licence, no building permit up to 20 kg per sq m, and which systems still need ERC, MEA or PEA approval.',
-        intro: 'Factory rooftop solar in Thailand no longer needs a factory licence, and it needs no building modification permit if the installation weighs 20 kg per square metre or less. Systems below 1,000 kVA are exempt from the electricity generation licence. You still need approval from the utility (MEA or PEA) to connect, and systems from 200 kVA to below 1,000 kVA need a controlled energy production licence.',
+        intro: 'Rooftop solar regulations in Thailand have eased since 2024. Factory rooftop solar no longer needs a factory licence, and it needs no building modification permit if the installation weighs 20 kg per square metre or less. Systems below 1,000 kVA are exempt from the electricity generation licence. You still need approval from the utility (MEA or PEA) to connect, and systems from 200 kVA to below 1,000 kVA need a controlled energy production licence.',
         sections: [
           {
             heading: 'Thailand’s rooftop solar rules at a glance',
-            body: ['Checked on 24 December 2026.'],
+            body: ['Checked on 2 January 2027.'],
             table: {
               head: ['Subject', 'Current rule', 'Authority'],
               rows: [
@@ -227,12 +227,14 @@ module.exports = [
             heading: 'Who files the paperwork under a PPA',
             body: ['Under a PPA the provider usually prepares and files the documents, and the factory supplies information and consents. The contract should say who carries the risk if approvals are late. See the [private PPA guide](guides/private-ppa-complete-guide).'],
           },
-          { heading: 'Disclaimer', body: [reviewEn] },
+          { heading: 'Disclaimer', body: [reviewEn.replace('24 December 2026', '2 January 2027')] },
         ],
         faq: [
           { q: 'Does factory rooftop solar in Thailand need a factory licence?', a: 'No. Since December 2024 rooftop solar no longer counts as a factory that needs a licence, whatever the system size.' },
           { q: 'Do I need a building permit to put solar on a factory roof?', a: 'Not if the installation weighs 20 kg per square metre or less, under Ministerial Regulation No. 72, in effect since 19 November 2025.' },
           { q: 'What size of system needs an ERC licence?', a: 'Systems below 1,000 kVA are exempt from the electricity generation licence. Systems from 200 kVA to below 1,000 kVA still need a controlled energy production licence (Por.Kor.2).' },
+          { q: 'Does factory solar need approval from MEA or PEA?', a: 'Yes. The utility must inspect and approve a system before it runs in parallel with the grid. Bangkok, Nonthaburi and Samut Prakan come under the MEA, and other provinces under the PEA.' },
+          { q: 'Does the building permit exemption cover ground-mounted or carport solar?', a: 'No. It covers panels on building roofs. Check new structures such as a solar carport with the local authority.' },
           { q: 'How long does it take?', a: 'It depends on system size, area and how complete the documents are. Ask your provider for a written timeline.' },
         ],
         cta: cta.en,
