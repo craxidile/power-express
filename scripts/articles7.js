@@ -481,13 +481,15 @@ module.exports = [
     path: 'guides/solar-ppa-contract-checklist-factories',
     kind: 'guide',
     published,
+    updated: '2027-01-02',
     hero: ph(5, 'banner', 'โรงงานบรรจุภัณฑ์ที่ใช้สัญญา PPA ติดตั้งโซลาร์รูฟท็อป 999.6 kW สมุทรปราการ', 'A packaging plant with a 999.6 kW rooftop solar system, Samut Prakan'),
     text: {
       th: {
-        title: 'เช็กลิสต์สัญญา Solar PPA สำหรับโรงงาน: 12 ข้อที่ต้องอ่านก่อนเซ็น',
+        title: 'Solar PPA สำหรับโรงงาน: เช็กลิสต์สัญญา 12 ข้อก่อนเซ็น',
         description: 'สิบสองข้อสำคัญของสัญญา Solar PPA ที่ฝ่ายกฎหมายและการเงินของโรงงานควรตรวจ ได้แก่ ราคาและการปรับราคา อายุสัญญา การรับประกันผลผลิต ประกันภัย การยกเลิก และการโอนกรรมสิทธิ์',
         intro: 'สัญญา PPA ผูกพันโรงงานหลายปี จึงควรอ่านให้ครบก่อนเซ็น เช็กลิสต์นี้สรุปสิบสองหัวข้อที่ฝ่ายกฎหมายและการเงินควรตรวจ เขียนจากมุมของผู้ใช้ไฟ เพื่อให้คุณเปรียบเทียบข้อเสนอของผู้ให้บริการทุกรายได้อย่างเป็นธรรม',
         sections: [
+          { heading: 'Solar PPA สำหรับโรงงานคืออะไร', body: ['Solar PPA คือสัญญาที่ผู้ให้บริการลงทุน ติดตั้ง และดูแลโซลาร์บนหลังคาโรงงาน โรงงานจ่ายเฉพาะค่าไฟที่ผลิตได้ตามอัตราในสัญญา ดูวิธีทำงาน ตัวอย่างโครงการ และขนาดที่เหมาะได้ที่ [Solar PPA สำหรับโรงงาน](solar-ppa) ส่วนหน้านี้สรุปสิ่งที่ต้องตรวจในสัญญา'] },
           { heading: '1. ราคาต่อหน่วยและกลไกปรับราคา', body: ['ราคาคงที่หรือปรับตามอะไร ปรับปีละเท่าไร อ้างอิงอัตราค่าไฟของการไฟฟ้าหรือไม่ และมีเพดานหรือไม่ เทียบกับราคาไฟที่ทดแทนจริง ดู [ค่า Ft คืออะไร](guides/ft-electricity-tariff-explained)'] },
           { heading: '2. อายุสัญญาและวันเริ่มนับ (COD)', body: ['สัญญายาวกี่ปี นับจากวันใด ใครเป็นผู้รับรองว่าระบบพร้อมเดินเครื่อง และถ้าล่าช้ามีผลอย่างไร ดู [ศัพท์ PPA](guides/solar-ppa-glossary-thailand)'] },
           { heading: '3. การรับประกันผลผลิต (Performance guarantee)', body: ['ผู้ให้บริการรับประกันผลผลิตขั้นต่ำเท่าไร วัดอย่างไร และมีมาตรการชดเชยหรือปรับเมื่อต่ำกว่าอย่างไร'] },
@@ -519,6 +521,7 @@ module.exports = [
         description: 'Twelve key items in a solar PPA that a factory’s legal and finance teams should check: price and escalation, term, output guarantee, insurance, termination and transfer of ownership.',
         intro: 'A PPA binds a factory for many years, so read it fully before signing. This checklist summarises twelve items your legal and finance teams should check, written from the power user’s side, so you can compare every provider’s offer fairly.',
         sections: [
+          { heading: 'What a solar PPA for factories is', body: ['In a solar PPA the provider funds, installs and maintains solar on the factory roof, and the factory pays only for the power it produces at the contract rate. See how it works, real projects and typical sizes in [solar PPA for factories](solar-ppa). This page covers what to check in the contract.'] },
           { heading: '1. Price per unit and escalation', body: ['Is the price fixed or does it move, and with what? How much each year? Is it linked to the utility tariff, and is there a cap? Compare with the price actually displaced. See [What is the Ft charge?](guides/ft-electricity-tariff-explained)'] },
           { heading: '2. Term and start date (COD)', body: ['How many years, counted from when, who certifies that the system is ready to operate, and what happens if it is late. See the [PPA glossary](guides/solar-ppa-glossary-thailand).'] },
           { heading: '3. Performance guarantee', body: ['What minimum output does the provider guarantee, how is it measured, and what remedy or penalty applies if it falls short?'] },

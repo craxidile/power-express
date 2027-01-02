@@ -5,12 +5,13 @@
 // tariff 3.78 -> 3.69), Kaohoon 18 Dec 2026 (3.88 / 3.95 / 3.86 averages for the three 2026 periods).
 // 2026-12-24: NEPC ordered the ERC on 23 Dec 2026 to recalculate Jan-Apr 2027 (Krungthep Turakij, Thai Post). The
 // 103.34 satang / THB 4.73 figures are the 27 Nov announcement: replace them everywhere when the ERC announces new ones.
+// 2027-01-02: searched again, still no new rate from the ERC.
 // Ft change for factories: 103.34 - 16.23 = 87.11 satang a unit. VAT is not included anywhere here.
 const published = '2026-11-01';
-const updated = '2026-12-24';
+const updated = '2027-01-02';
 const cta = { th: 'ส่งบิลค่าไฟ รับรายงานประเมินฟรี', en: 'Send your bill, get a free assessment' };
-const reviewTh = 'เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 24 ธันวาคม 2569 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก';
-const reviewEn = 'This is general information, not legal, accounting or tax advice. Last checked on 24 December 2026. This page is not an official notice, so rely on the ERC announcement and your own bill.';
+const reviewTh = 'เนื้อหานี้เป็นข้อมูลทั่วไป ไม่ใช่คำแนะนำทางกฎหมาย บัญชี หรือภาษี ตรวจสอบล่าสุดเมื่อ 2 มกราคม 2570 หน้านี้ไม่ใช่ประกาศของหน่วยงานรัฐ ให้ใช้ประกาศของ กกพ. และบิลจริงของคุณเป็นหลัก';
+const reviewEn = 'This is general information, not legal, accounting or tax advice. Last checked on 2 January 2027. This page is not an official notice, so rely on the ERC announcement and your own bill.';
 const ph = (project, index, th, en) => ({ project, index, alt: { th, en } });
 const ERC = 'https://www.erc.or.th/th/news-release/3532';
 const MEA = 'https://www.mea.or.th/public-relations/corporate-news-activities/announcement/mea-ft-electricity-tariff-jan-apr-2570';
@@ -35,7 +36,8 @@ module.exports = [
             heading: 'ล่าสุด: กพช. ให้คำนวณค่าไฟอุตสาหกรรมใหม่',
             body: [
               'การประชุมเมื่อ 23 ธันวาคม 2569 มีมติให้ กกพ. คำนวณค่า Ft งวด ม.ค.-เม.ย. 2570 ใหม่ด้วยราคาพลังงานปัจจุบัน หลังภาคอุตสาหกรรมกังวลเรื่องต้นทุน [กรุงเทพธุรกิจ](https://www.bangkokbiznews.com/economics/1265965) รายงานว่าอัตรามีแนวโน้มลดลงจาก 4.73 บาทต่อหน่วย และ [ไทยโพสต์](https://www.thaipost.net/economy-news/1133971/) รายงานว่าจะชัดเจนก่อนออกบิลเดือนมกราคม',
-              'ณ วันที่ 24 ธันวาคม 2569 เรายังไม่พบตัวเลขใหม่จาก กกพ. ตัวเลขด้านล่างคืออัตราเดิมที่ประกาศเมื่อ 27 พฤศจิกายน ใช้เป็นกรณีสูงสำหรับวางงบไปก่อนได้',
+              'ณ วันที่ 2 มกราคม 2570 เรายังไม่พบตัวเลขใหม่จาก กกพ. ตัวเลขด้านล่างคืออัตราเดิมที่ประกาศเมื่อ 27 พฤศจิกายน ใช้เป็นกรณีสูงสำหรับวางงบไปก่อนได้',
+              'ไม่ต้องรออัตราใหม่ก็รู้ได้ว่าโซลาร์ช่วยโรงงานคุณได้แค่ไหน [ส่งบิลค่าไฟ 1 ใบ รับรายงานประเมินฟรี](free-assessment)',
             ],
           },
           {
@@ -71,7 +73,7 @@ module.exports = [
             body: [
               'ไฟโซลาร์ทุกหน่วยที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายทั้งค่าพลังงานและค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ไฟโซลาร์แต่ละหน่วยจึงมีค่ามากขึ้น',
               'โซลาร์ไม่ได้ลดทั้งบิล ค่าความต้องการพลังไฟฟ้าและไฟที่ใช้ตอนกลางคืนยังต้องจ่ายตามเดิม ดู [วิธีอ่านบิลโรงงาน](guides/how-to-read-your-factory-electricity-bill-for-solar)',
-              'ใน [Private PPA](guides/private-ppa-complete-guide) ผู้ให้บริการลงทุนให้ และคุณจ่ายตามอัตราในสัญญา ถ้าสัญญาอ้างอิงค่าไฟของการไฟฟ้า ให้ตรวจว่าอัตราจะปรับตามค่า Ft อย่างไร',
+              'ใน [Private PPA](guides/private-ppa-complete-guide) ผู้ให้บริการลงทุนให้ และคุณจ่ายตามอัตราในสัญญา ถ้าสัญญาอ้างอิงค่าไฟของการไฟฟ้า ให้ตรวจว่าอัตราจะปรับตามค่า Ft อย่างไร ดู [ถ้าค่าไฟลดลง PPA ยังคุ้มไหม](guides/solar-ppa-if-electricity-tariff-falls)',
             ],
           },
           {
@@ -93,7 +95,7 @@ module.exports = [
                 ['ม.ค.-เม.ย. 2569', '3.88'],
                 ['พ.ค.-ส.ค. 2569', '3.95'],
                 ['ก.ย.-ธ.ค. 2569', '3.86'],
-                ['ม.ค.-เม.ย. 2570', '4.73 สำหรับโรงงานและกิจการขนาดกลางขึ้นไป'],
+                ['ม.ค.-เม.ย. 2570', '4.73 สำหรับโรงงานและกิจการขนาดกลางขึ้นไป (ประกาศเดิม กำลังคำนวณใหม่)'],
               ],
             },
           },
@@ -102,7 +104,7 @@ module.exports = [
         faq: [
           { q: 'ค่า Ft โรงงานงวด ม.ค.-เม.ย. 2570 เท่าไร', a: 'อัตราที่ประกาศเมื่อ 27 พฤศจิกายน 2569 คือ 103.34 สตางค์ต่อหน่วยก่อน VAT เพิ่มจาก 16.23 สตางค์ แต่ กพช. ให้ กกพ. คำนวณใหม่เมื่อ 23 ธันวาคม 2569 คาดว่าจะประกาศภายในครึ่งแรกของเดือนมกราคม 2570' },
           { q: 'ค่าไฟโรงงานขึ้นกี่บาทต่อหน่วย', a: 'ตามประกาศเดิม ค่า Ft เพิ่ม 0.8711 บาทต่อหน่วยก่อน VAT โรงงานที่ใช้ไฟเดือนละ 100,000 หน่วยจะจ่ายเพิ่มประมาณ 87,000 บาทต่อเดือน ตัวเลขนี้อาจเปลี่ยนเมื่อ กกพ. ประกาศอัตราใหม่' },
-          { q: 'งวด พ.ค.-ส.ค. 2570 ค่าไฟจะเป็นเท่าไร', a: 'ณ วันที่ 24 ธันวาคม 2569 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน' },
+          { q: 'งวด พ.ค.-ส.ค. 2570 ค่าไฟจะเป็นเท่าไร', a: 'ณ วันที่ 2 มกราคม 2570 เรายังไม่พบการประกาศ กกพ. ทบทวนค่า Ft ทุกสี่เดือน' },
         ],
         cta: cta.th,
       },
@@ -115,7 +117,8 @@ module.exports = [
             heading: 'Latest: the industrial tariff is being recalculated',
             body: [
               'At its meeting on 23 December 2026 the council told the ERC to recalculate the Ft for January to April 2027 using current energy prices, after industry raised concerns about cost. [Krungthep Turakij](https://www.bangkokbiznews.com/economics/1265965) reports that the rate is likely to come down from THB 4.73 per unit, and [Thai Post](https://www.thaipost.net/economy-news/1133971/) reports that it should be clear before January bills go out (both in Thai).',
-              'We had found no new figure from the ERC by 24 December 2026. The figures below are the rate announced on 27 November. You can use them as the high case in your budget for now.',
+              'We had found no new figure from the ERC by 2 January 2027. The figures below are the rate announced on 27 November. You can use them as the high case in your budget for now.',
+              'You do not need to wait for the new rate to see what solar could do for your factory. [Send one bill for a free assessment](free-assessment).',
             ],
           },
           {
@@ -151,7 +154,7 @@ module.exports = [
             body: [
               'Every unit of solar power used in the factory is a unit you do not buy from the grid, so you avoid both its energy charge and its Ft. When the Ft rises, each unit of solar is worth more.',
               'Solar does not cut the whole bill. Demand charges and night-time power still have to be paid. See [how to read a factory bill](guides/how-to-read-your-factory-electricity-bill-for-solar).',
-              'In a [private PPA](guides/private-ppa-complete-guide) the provider funds the system and you pay the contract rate. If the contract follows the utility tariff, check how the rate moves with the Ft.',
+              'In a [private PPA](guides/private-ppa-complete-guide) the provider funds the system and you pay the contract rate. If the contract follows the utility tariff, check how the rate moves with the Ft. See [is a PPA still worth it if prices fall?](guides/solar-ppa-if-electricity-tariff-falls)',
             ],
           },
           {
@@ -173,7 +176,7 @@ module.exports = [
                 ['Jan-Apr 2026', '3.88'],
                 ['May-Aug 2026', '3.95'],
                 ['Sep-Dec 2026', '3.86'],
-                ['Jan-Apr 2027', '4.73 for factories and medium or large businesses'],
+                ['Jan-Apr 2027', '4.73 for factories and medium or large businesses (first announced, under review)'],
               ],
             },
           },
@@ -182,7 +185,7 @@ module.exports = [
         faq: [
           { q: 'What is the Ft charge for factories in January to April 2027?', a: 'The rate announced on 27 November 2026 is 103.34 satang per unit before VAT, up from 16.23. On 23 December 2026 the ERC was told to recalculate it, and a new rate is expected in the first half of January 2027.' },
           { q: 'How much does electricity rise for Thai factories in 2027?', a: 'Under the rate first announced, the Ft adds THB 0.8711 per unit before VAT, or about THB 87,000 a month for a factory using 100,000 units. This may change when the ERC announces the new rate.' },
-          { q: 'What will the tariff be for May to August 2027?', a: 'We had found no announcement by 24 December 2026. The ERC reviews the Ft every four months.' },
+          { q: 'What will the tariff be for May to August 2027?', a: 'We had found no announcement by 2 January 2027. The ERC reviews the Ft every four months.' },
         ],
         cta: cta.en,
       },
@@ -196,8 +199,8 @@ module.exports = [
     updated,
     text: {
       th: {
-        title: 'ค่า Ft คืออะไร และทำไมค่าไฟโรงงานจึงขึ้นในปี 2570',
-        description: 'ค่า Ft คือส่วนของค่าไฟที่ปรับตามต้นทุนเชื้อเพลิง ทบทวนทุก 4 เดือน งวด ม.ค.-เม.ย. 2570 ของโรงงานกำลังคำนวณใหม่ ดูวิธีคิดและผลต่อบิล',
+        title: 'ค่า Ft มกราคม 2570 ของโรงงาน และค่า Ft คืออะไร',
+        description: 'ค่า Ft มกราคม 2570 ของโรงงานกำลังคำนวณใหม่ ประกาศเดิมคือ 103.34 สตางค์ต่อหน่วย ดูอัตราล่าสุด วิธีคิดค่า Ft ในบิล และผลต่อโรงงาน',
         intro: 'ค่า Ft (ค่าไฟฟ้าผันแปรอัตโนมัติ) คือส่วนของค่าไฟที่ขึ้นลงตามต้นทุนเชื้อเพลิงและค่าซื้อไฟ กกพ. ทบทวนทุกสี่เดือน งวดมกราคมถึงเมษายน 2570 ประกาศไว้ที่ 103.34 สตางค์ต่อหน่วยสำหรับโรงงานขนาดกลางและใหญ่ และ 16.23 สตางค์สำหรับบ้านและกิจการขนาดเล็ก (ก่อน VAT) แต่ กกพ. กำลังคำนวณใหม่',
         sections: [
           {
@@ -211,7 +214,7 @@ module.exports = [
               head: ['งวด', 'โรงงานขนาดกลางและใหญ่', 'บ้านและกิจการขนาดเล็ก'],
               rows: [
                 ['ก.ย.-ธ.ค. 2569', '16.23 สตางค์', '16.23 สตางค์'],
-                ['ม.ค.-เม.ย. 2570', '103.34 สตางค์', '16.23 สตางค์'],
+                ['ม.ค.-เม.ย. 2570 (ประกาศเดิม กำลังคำนวณใหม่)', '103.34 สตางค์', '16.23 สตางค์'],
               ],
             },
           },
@@ -229,12 +232,12 @@ module.exports = [
           },
           {
             heading: 'ค่า Ft มีผลต่อโซลาร์อย่างไร',
-            body: ['ไฟโซลาร์ที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ผลประหยัดจากโซลาร์ก็มากขึ้น และเมื่อค่า Ft ลง ผลประหยัดก็ลดลง', 'ใน PPA อัตราค่าไฟจากโซลาร์เป็นไปตามสัญญา ส่วนไฟที่ยังซื้อจากการไฟฟ้ายังขึ้นลงตามค่า Ft ลองประมาณด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator)'],
+            body: ['ไฟโซลาร์ที่ใช้ในโรงงานคือหน่วยที่ไม่ต้องซื้อจากการไฟฟ้า จึงไม่ต้องจ่ายค่า Ft ของหน่วยนั้น เมื่อค่า Ft ขึ้น ผลประหยัดจากโซลาร์ก็มากขึ้น และเมื่อค่า Ft ลง ผลประหยัดก็ลดลง ดู [ถ้าค่าไฟลดลง PPA ยังคุ้มไหม](guides/solar-ppa-if-electricity-tariff-falls)', 'ใน PPA อัตราค่าไฟจากโซลาร์เป็นไปตามสัญญา ส่วนไฟที่ยังซื้อจากการไฟฟ้ายังขึ้นลงตามค่า Ft ลองประมาณด้วย [เครื่องคำนวณโซลาร์](solar-savings-calculator)'],
           },
           {
             heading: 'โรงงานควรทำอะไร',
             body: [],
-            bullets: ['เก็บบิลย้อนหลังอย่างน้อย 12 เดือนเพื่อดูแนวโน้ม', 'ประเมินผลโซลาร์ด้วยหลายสมมติฐานของค่าไฟ ไม่ใช่ค่าเดียว', 'ติดตามประกาศ กกพ. เมื่อมีการปรับอัตรา'],
+            bullets: ['[ส่งบิลค่าไฟ 1 ใบ รับรายงานประเมินโซลาร์ฟรี](free-assessment)', 'เก็บบิลย้อนหลังอย่างน้อย 12 เดือนเพื่อดูแนวโน้ม', 'ประเมินผลโซลาร์ด้วยหลายสมมติฐานของค่าไฟ ไม่ใช่ค่าเดียว', 'ติดตามประกาศ กกพ. เมื่อมีการปรับอัตรา'],
           },
           { heading: 'ข้อสงวน', body: [reviewTh] },
         ],
@@ -261,7 +264,7 @@ module.exports = [
               head: ['Period', 'Medium and large factories', 'Homes and small businesses'],
               rows: [
                 ['Sep-Dec 2026', '16.23 satang', '16.23 satang'],
-                ['Jan-Apr 2027', '103.34 satang', '16.23 satang'],
+                ['Jan-Apr 2027 (first announced, under review)', '103.34 satang', '16.23 satang'],
               ],
             },
           },
@@ -279,12 +282,12 @@ module.exports = [
           },
           {
             heading: 'How Ft affects solar',
-            body: ['Solar power used in the factory is power you do not buy from the grid, so you pay no Ft on it. When the Ft rises, solar saves more. When it falls, solar saves less.', 'Under a PPA the solar rate is set by the contract, while the grid power you still buy keeps moving with the Ft. Try the [solar calculator](solar-savings-calculator).'],
+            body: ['Solar power used in the factory is power you do not buy from the grid, so you pay no Ft on it. When the Ft rises, solar saves more. When it falls, solar saves less. See [what happens to a PPA if prices fall](guides/solar-ppa-if-electricity-tariff-falls).', 'Under a PPA the solar rate is set by the contract, while the grid power you still buy keeps moving with the Ft. Try the [solar calculator](solar-savings-calculator).'],
           },
           {
             heading: 'What a factory should do',
             body: [],
-            bullets: ['keep at least 12 months of bills to see the trend', 'test the solar case under several tariff assumptions, not one', 'follow ERC announcements when rates change'],
+            bullets: ['[send one bill for a free solar assessment](free-assessment)', 'keep at least 12 months of bills to see the trend', 'test the solar case under several tariff assumptions, not one', 'follow ERC announcements when rates change'],
           },
           { heading: 'Disclaimer', body: [reviewEn] },
         ],

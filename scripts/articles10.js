@@ -23,7 +23,7 @@ module.exports = [
           {
             heading: 'โรงงานขนาดเล็กและกลางทำ PPA ได้หรือไม่',
             body: [
-              'ได้ ถ้าโรงงานมีหลังคาที่แข็งแรงพอ ใช้ไฟช่วงกลางวันอย่างสม่ำเสมอ และมีสิทธิ์ใช้หลังคาตลอดอายุสัญญา สิ่งที่ต่างจากโครงการใหญ่คือผู้ให้บริการแต่ละรายมีขนาดโครงการขั้นต่ำและวิธีประเมินความเสี่ยงไม่เหมือนกัน จึงควรขอข้อเสนอจากผู้ให้บริการที่ทำระบบขนาดใกล้เคียงกับของท่านมาแล้วจริง',
+              'ได้ ถ้าโรงงานมีหลังคาที่แข็งแรงพอ ใช้ไฟช่วงกลางวันอย่างสม่ำเสมอ และมีสิทธิ์ใช้หลังคาตลอดอายุสัญญา ดูภาพรวมที่ [Solar PPA สำหรับโรงงาน](solar-ppa) สิ่งที่ต่างจากโครงการใหญ่คือผู้ให้บริการแต่ละรายมีขนาดโครงการขั้นต่ำและวิธีประเมินความเสี่ยงไม่เหมือนกัน จึงควรขอข้อเสนอจากผู้ให้บริการที่ทำระบบขนาดใกล้เคียงกับของท่านมาแล้วจริง',
             ],
           },
           {
@@ -75,7 +75,7 @@ module.exports = [
           {
             heading: 'Can a small or mid-size factory use a PPA?',
             body: [
-              'Yes, if the roof is sound, the plant uses power steadily during the day, and you have the right to use the roof for the whole term. What differs from large projects is that providers set different minimum project sizes and assess risk differently, so ask for proposals from providers that have built systems close to your size.',
+              'Yes, if the roof is sound, the plant uses power steadily during the day, and you have the right to use the roof for the whole term. What differs from large projects is that providers set different minimum project sizes and assess risk differently, so ask for proposals from providers that have built systems close to your size. For the overview, see [solar PPA for factories](solar-ppa).',
             ],
           },
           {
